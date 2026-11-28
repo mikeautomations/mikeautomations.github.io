@@ -4277,7 +4277,7 @@ The [consultant vs freelancer vs DIY comparison](https://mikeautomations.github.
 | Best for | Larger firms with many processes | A one-page spec you already wrote | One process that touches clients or money | Internal tasks where a mistake is cheap |
 
 ### Checklist: questions to ask before hiring anyone
-Copy these into your first call or email. The [full list of questions to ask an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/) covers the general ones; these are the AI-specific ones.
+Copy these into your first call or email. The guide on [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/) covers the general ones; these are the AI-specific ones.
 AI automation hiring questions (copy and paste):
 ```
 1. Which steps use AI, and which are ordinary rules?
@@ -4371,7 +4371,7 @@ Checked on HubSpot's Sales Hub pricing page on 11 November 2026, in US dollars. 
 | You'd upgrade only to get one or two follow-ups | Price both | Per-seat upgrades are paid every month; a connected automation is built once |
 
 ### A checklist before you hire anyone for HubSpot
-Ask these of any consultant, freelancer or agency. There are more in [questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/) helps you pick the kind of help.
+Ask these of any consultant, freelancer or agency. There are more in [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/) helps you pick the kind of help.
 HubSpot automation hiring checklist (copy into a note):
 ```
 HubSpot automation hiring checklist
@@ -4451,7 +4451,7 @@ A rough guide. For a broader view, [automation consultant vs freelancer vs DIY](
 | Supplier bill approvals | Workflows, if you're on Advanced | Yes on Simple Start, Essentials or Plus |
 
 ### Checklist before you hire anyone for QuickBooks automation
-More questions, with what a good answer sounds like, are in [questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/).
+More questions, with what a good answer sounds like, are in [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/).
 Questions to ask (copy and send before a call):
 ```
 1. Will everything be built in our own QuickBooks, email and connector accounts, not yours?
@@ -4542,7 +4542,7 @@ Checked on 11 November 2026. Xero often runs introductory discounts for new cust
 | Nobody in the business wants to own it | No | Yes, with optional support |
 
 ### Questions to ask before you hire anyone
-Copy this checklist into your notes for every call. The longer version is in [questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and the trade-offs between a consultant, a freelancer and doing it yourself are in [this comparison](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/).
+Copy this checklist into your notes for every call. The longer version is in [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and the trade-offs between a consultant, a freelancer and doing it yourself are in [this comparison](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/).
 Hiring checklist for Xero automation help:
 ```
 [ ] Will it be built in our own Xero, email and automation accounts, so we own it?
@@ -4632,7 +4632,7 @@ Airtable charges per seat. Its pricing page says that on Team and Business plans
 - Exports are CSV, one table at a time. You can't export a whole base as one file, so keep that in mind for backups.
 
 ### Questions to ask any Airtable consultant before you hire
-Copy this list into an email or keep it next to you on the call. More on this in [questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and if you're still weighing up who to hire, [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/).
+Copy this list into an email or keep it next to you on the call. More on this in [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and if you're still weighing up who to hire, [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/).
 Airtable consultant checklist (copy and paste):
 ```
 [ ] Will the base be built in our own Airtable account and workspace, so we own it?
@@ -4723,7 +4723,7 @@ A good provider designs around these before writing a line of code. All from Goo
 | A script nobody understands has stopped | Hire help | Finding the cause takes longer than writing it |
 
 ### What to check before you hire anyone
-Ask these questions on the first call. For a longer list, see [questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and for the trade-offs between options, [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/).
+Ask these questions on the first call. For a longer list, see [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and for the trade-offs between options, [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/).
 Checklist for hiring Google Workspace automation help (copy into your notes):
 ```
 [ ] Will it be built in our own Google account, owned by a business account, not yours or an employee's?
@@ -4806,7 +4806,7 @@ Microsoft says its listed prices are for marketing purposes and the final price 
 | The process isn't agreed yet | Neither, yet | Map the steps on paper first; a flow can't fix an unclear process |
 
 ### Questions to ask any Power Automate consultant before they start
-Our [questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/) go further, and [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/) compares the options.
+Our [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/) go further, and [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/) compares the options.
 1. Will the flows be built in our Microsoft 365 tenant, inside a solution, with one of our staff as co-owner?
 2. Which connectors will each flow use, which are premium, and which licence does each flow need? Put it in writing.
 3. Whose account will the connections run under, and what happens when that person leaves?
@@ -4886,7 +4886,7 @@ For the wider comparison, read [consultant vs freelancer vs DIY](https://mikeaut
 | A DIY workflow that keeps failing | Worth one more evening | Yes, if it's still failing after that |
 
 ### Questions to ask any n8n consultant before you hire
-There are more questions, with the answers to listen for, in [questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/). At the end of any project, use the [automation handover checklist](https://mikeautomations.github.io/en/blog/automation-handover-checklist/).
+There are more questions, with the answers to listen for, in [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/). At the end of any project, use the [automation handover checklist](https://mikeautomations.github.io/en/blog/automation-handover-checklist/).
 Checklist to copy into your first email or call:
 ```
 1. Will you build in my own n8n account, so I own the workflows and logins?
@@ -4964,7 +4964,7 @@ Make bills in credits. Its pricing FAQ, checked on 11 November 2026, says most a
 - Who owns what. Make's help centre says all scenarios, users and data belong to an organization, each organization has its own plan and billing and one owner, and only the owner can transfer ownership. If a consultant builds in their own organization, you don't own the work.
 
 ### What to check before you hire anyone
-The same questions apply to a freelancer, an agency or a one-person specialist. The longer list is in [questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/) compares the options. Copy this checklist into your first email:
+The same questions apply to a freelancer, an agency or a one-person specialist. The longer list is in [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/) compares the options. Copy this checklist into your first email:
 Checklist to send any Make.com consultant:
 ```
 1. Will you build in our own Make organization, with us as the owner and you invited as an admin or member?
@@ -5076,7 +5076,7 @@ This is Zapier's bill, which you pay to Zapier directly, whoever builds your Zap
 A good helper tells you when Zapier isn't the right fit. For workflows with many branches, read [is Make.com worth it for a small business](https://mikeautomations.github.io/en/blog/is-make-com-worth-it-small-business/). For high volumes or data on your own server, see [n8n cloud vs self-hosted](https://mikeautomations.github.io/en/blog/n8n-cloud-vs-self-hosted-small-business/). On Microsoft 365, compare [Power Automate vs Zapier](https://mikeautomations.github.io/en/blog/power-automate-vs-zapier-small-business/) first.
 
 ### What to check before you hire anyone
-Ask these whoever you're talking to: a freelancer, an agency or Mike Automations. There's a longer list in [questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and the trade-offs between options in [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/).
+Ask these whoever you're talking to: a freelancer, an agency or Mike Automations. There's a longer list in [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and the trade-offs between options in [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/).
 - Will the Zaps be built in my Zapier account, and will I own them and every app connection?
 - Do I get a fixed price and a written definition of "working" before you start?
 - How will you test it with real examples, including the awkward ones?
@@ -21925,7 +21925,7 @@ Rates for freelancers and agencies vary a lot, so we don't quote a range for the
 | Mike Automations | Fixed $2,000 per workflow, paid once it's running and you're happy | Platform subscription, paid by you to the vendor |
 
 ### What to ask any provider before you get a quote
-Not sure which process to automate first? Read [what to automate first](https://mikeautomations.github.io/en/blog/what-to-automate-first-small-business/), then see our [services](https://mikeautomations.github.io/en/services/).
+The full list is in [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/). Not sure which process to automate first? Read [what to automate first](https://mikeautomations.github.io/en/blog/what-to-automate-first-small-business/), then see our [services](https://mikeautomations.github.io/en/services/).
 - Is the price fixed, and what exactly is included?
 - Which of my software plans need upgrading for the connection to work?
 - Will it be built in my own accounts?
@@ -22599,7 +22599,7 @@ Source: https://mikeautomations.github.io/en/blog/how-to-brief-an-automation-pro
 To brief an automation project, write one page that covers the process as it happens today step by step, who does each step and how often, the tools and accounts it may use, what "done" looks like in a sentence you could test, what must stay manual, and who approves anything sent to clients. The "done means" line matters most, because it is how you and the builder will judge the result.
 
 Knowing how to brief an automation project is the cheapest way to make one succeed. Most automation projects that disappoint weren't built badly. They were briefed vaguely. "Automate our onboarding" can mean ten different things, and the builder will pick one. A one-page brief fixes that, and it takes about twenty minutes.
-Below: what a good brief covers, a template to copy, a filled-in example, [the questions to ask whoever builds it](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and the warning signs in a proposal.
+Below: what a good brief covers, a template to copy, a filled-in example, the questions to ask when you [hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/), and the warning signs in a proposal.
 
 ### Why vague briefs fail
 - The builder automates [the tidy version of the process](https://mikeautomations.github.io/en/blog/process-map-template-small-business/), and the messy cases (the client who emails photos, the job that needs a second quote) break it in week one
@@ -24179,7 +24179,7 @@ Agree three things before work starts: whose accounts the automation runs in, [w
 
 ### When to get an automation consultant
 A consultant earns their fee when the hard part is deciding what to build. That's common when a process crosses several tools, involves clients or money, has deadlines with penalties, or has grown up over years with workarounds nobody wrote down.
-The risk with consultants is scope, so take [these questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/) with you. Ask for a written plan with a fixed price before you commit, a date it will be live, and a clear answer on what happens after launch. If the first step is a paid discovery phase lasting weeks, ask whether a smaller first project would show you what they can do.
+The risk with consultants is scope, so take the questions in [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/) with you. Ask for a written plan with a fixed price before you commit, a date it will be live, and a clear answer on what happens after launch. If the first step is a paid discovery phase lasting weeks, ask whether a smaller first project would show you what they can do.
 
 ### A 6-question self-test
 Answer yes or no. Count the yeses.
@@ -24213,10 +24213,10 @@ Yes, some. Connections expire, apps change their forms and fields, and your proc
 ### What's the difference between a freelancer and a consultant?
 A freelancer usually builds what you specify, paid by the hour or task. A consultant usually helps you decide what to build, then builds and supports it, paid by project or day rate. Many people do a bit of both, so ask what is included.
 
-## 20 questions to ask before hiring an automation expert
-Source: https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/ (2026-11-10)
+## Hire an automation consultant: 20 questions to ask first
+Source: https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/ (2026-11-28)
 
-The most important questions to ask before hiring an automation expert are: whose accounts will it run in, what happens when it breaks, what exactly is included for a fixed price, where will client data go, and what do I get if we stop working together. A good expert answers each one in writing, in plain words, before you pay anything. Vague answers on ownership and maintenance are the clearest warning sign.
+To hire an automation consultant well, get written answers to five questions before you pay: whose accounts will it run in, what happens when it breaks, what exactly is included for a fixed price, where will client data go, and what do I get if we stop working together. A good expert answers each one in writing, in plain words, before you pay anything. Vague answers on ownership and maintenance are the clearest warning sign.
 
 These are the questions to ask before hiring an automation expert, whether you call them [a consultant, a freelancer](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/) or a Zapier or Make specialist. They are grouped into five areas: scope, data and GDPR, ownership, maintenance, and price and payment. Under each question is what a good answer sounds like, so you can tell a careful builder from a confident one.
 You don't need to ask all 20 on a first call. Pick the ones that matter for your process, and ask for the answers in the written proposal. Anything that isn't written down is easy to remember differently later. The questions also guard against the [usual automation pitfalls](https://mikeautomations.github.io/en/blog/small-business-automation-mistakes/), such as a workflow that fails without anyone noticing.
@@ -24265,7 +24265,24 @@ Ownership is worth putting in writing. In the UK, the Copyright, Designs and Pat
 | 19. When do I pay, and is there a deposit? | Clear stages tied to things you can check. Be wary of paying in full before anything works. |
 | 20. What happens if it doesn't do what we agreed? | A plain answer: they fix it at no charge, or you don't pay for that part. |
 
-### Warning signs in the answers
+### Pricing models: fixed project, retainer or hourly
+For a first project, a fixed price for one clearly written process is usually the easiest to compare and the safest to agree. [What automation costs](https://mikeautomations.github.io/en/blog/business-automation-cost/) breaks down the platform subscriptions that come on top.
+| Model | How it works | Where the risk sits |
+| --- | --- | --- |
+| Fixed project price | One agreed price for a written scope. With Mike Automations: $2,000 one-off for one process ($1,500 for the first 3 clients), custom systems from $5,000, paid once it is running and you are happy | With the builder: if it takes longer, that is their cost |
+| Monthly retainer | A monthly fee for fixes and small changes. Ours is optional: $150 a month, cancel with 30 days' notice, small fixes in the first 60 days included | With you, if the retainer has no defined deliverables |
+| Hourly or day rate | You pay for time spent. Rates vary a lot between providers, so ask for the rate and an hours estimate in writing | With you: overruns are yours |
+
+### When to hire an automation consultant, and when to do it yourself
+The full comparison is in [consultant vs freelancer vs DIY](https://mikeautomations.github.io/en/blog/automation-consultant-vs-freelancer-vs-diy/). If you are still deciding what to automate, the free [plan builder](https://mikeautomations.github.io/en/plan/) suggests where to start, with no email needed.
+- Hire when the process touches client data, money or anything a client sees, when a mistake would be costly, or when you would rather have it working this month than learn a new tool.
+- Do it yourself when the job is small and low-risk, you enjoy tinkering and someone on your team can keep looking after it.
+- A freelancer sits in between: cheaper per hour, but ask who fixes it when an app changes.
+
+### Red flags when you hire an automation consultant
+- A price with no written scope, or a scope that lists tools instead of steps.
+- Promises of results or savings with no way to check them.
+- Reluctance to say who will actually do the work.
 - "We'll set it up in our account to make things easier."
 - No written scope, or a scope that only lists tools, not steps.
 - No answer to "how will we know if it stops working?"
@@ -26252,7 +26269,7 @@ Thanks,
 ```
 
 ### When to use this checklist
-- Before you hire anyone: ask whether they will hand over everything on this list. It belongs alongside the other [questions to ask before hiring an automation expert](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/).
+- Before you hire anyone: ask whether they will hand over everything on this list. It belongs alongside the questions in [how to hire an automation consultant](https://mikeautomations.github.io/en/blog/questions-to-ask-before-hiring-an-automation-expert/).
 - At the end of a build, before you pay.
 - When a team member who built your automations is leaving.
 - Once a year, to check nothing has drifted back into one person's account.
