@@ -21997,7 +21997,7 @@ Only for software you choose to use, such as an automation platform, paid direct
 Prices are set in US dollars and invoiced in pounds or euros at the equivalent rate.
 
 ## How to stop chasing clients for VAT records every quarter
-Source: https://mikeautomations.github.io/en/blog/vat-quarter-records-chasing/ (2026-11-27)
+Source: https://mikeautomations.github.io/en/blog/vat-quarter-records-chasing/ (2026-11-28)
 
 A UK VAT return and payment are usually due 1 month and 7 days after the VAT period ends, so a quarter ending 31 December is due by 7 February. To stop chasing, set your own cut-off two weeks after the quarter, send each client a personal list of what is missing the next day, and remind weekly until it is complete.
 
@@ -22064,6 +22064,28 @@ The return and payment are due to HMRC by [7 February]. Late returns now earn pe
 Thanks,
 [your name]
 ```
+
+### Stop chasing clients for tax documents: one fixed deadline and an escalating schedule
+Chasing never ends while the deadline is vague. The fix is one rule, written into your engagement terms and every message: you set a document deadline, and the delivery date you promise depends on it. Records in by the deadline means the return goes in on time. Records after the deadline means it moves to the next free slot, and if that is after the filing date, you say so in advance. This works for VAT quarters, Self Assessment and any other tax paperwork.
+Then let a reminder schedule do the asking, so you do not have to remember to chase.
+| When | Who sends it | Tone and content |
+| --- | --- | --- |
+| Day 0: the request | Automatic | A personal list of what you need, one upload link, the document deadline and the delivery rule |
+| Halfway to the deadline | Automatic, only if items are missing | A short note listing only the missing items |
+| 3 days before the deadline | Automatic | Names the date and what it means for delivery if the items arrive late |
+| Deadline day | Automatic, plus a task for you | Last call. Your task list shows who is still missing items |
+| After the deadline | A person | A personal email or call: you explain the new delivery date and the next step |
+
+### A reminder you can copy: deadline first, delivery conditional
+Reminder with the fixed deadline rule (edit the brackets):
+```
+Hi [first name], a reminder that I still need [list of missing items] for [VAT quarter / tax return] by [document deadline]. I can only promise your [VAT return / tax return] by [filing date] if they reach me by then. After that date it moves to the next free slot, which could be [later date]. Upload here: [link]. If something is hard to find, tell me which item and I will help. [your name]
+```
+
+### A status tracker layout
+| Client | Period or return | Document deadline | Items missing | Last reminder | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Client name] | [Quarter ending 31 Dec] | [date] | [bank statements, purchase invoices] | [date sent] | Waiting / partly received / complete / escalated |
 
 ### What makes clients send records on time
 - A personal list, not a generic "please send your VAT records"
