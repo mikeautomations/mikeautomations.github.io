@@ -1,5 +1,5 @@
 Short-term rental guest messaging automation, from booking to review
-Free templates from Mike Automations: https://mikeautomations.github.io/en/short-term-rental-guest-messages/
+Free templates from Mike Automations: https://mikeautomations.com/en/short-term-rental-guest-messages/
 Edit the words in [brackets] before you send. A person should read every message before it goes out.
 
 ----------------------------------------
@@ -31,4 +31,4 @@ Review request, the day after checkout
 Hi [first name], thanks for staying at [property name]. We hope the trip went well. If you have a minute, a review would help other guests know what to expect. And if anything wasn't right, please tell us here so we can fix it. [your name]
 
 ----------------------------------------
-Want this running on its own? Book a free 15-minute call: https://mikeautomations.github.io/call/
+Want this running on its own? Book a free 15-minute call: https://mikeautomations.com/call/

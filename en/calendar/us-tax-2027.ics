@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//mikeautomations.com//us-tax-2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US tax deadlines 2027 (IRS dates)
+X-WR-CALDESC:Dates from https://mikeautomations.com/en/blog/tax-season-clie
+ nt-email-calendar/ (checked on irs.gov on 2026-11-10 against the draft of 
+ IRS Publication 509 (2027)). A guide\, not advice: check the IRS before re
+ lying on a date.
+BEGIN:VEVENT
+UID:2027-01-15-final-2026-estimated-tax-payment-form-1040-es@mikeautomation
+ s.com
+DTSTAMP:20261110T080000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Final 2026 estimated tax payment (Form 1040-ES)
+DESCRIPTION:Final 2026 estimated tax payment (Form 1040-ES). Self-employed 
+ and other clients who pay estimates. Check the IRS before relying on this 
+ date. Source: https://mikeautomations.com/en/blog/tax-season-client-email-
+ calendar/
+URL:https://mikeautomations.com/en/blog/tax-season-client-email-calendar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Final 2026 estimated tax payment (Form 1040-ES)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-w-2s-1099-nec-and-most-other-1099s@mikeautomations.com
+DTSTAMP:20261110T080000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:W-2s\, 1099-NEC and most other 1099s
+DESCRIPTION:W-2s to employees\; 1099-NEC filed and given to recipients\; mo
+ st other 1099s given to recipients (January 31 falls on a Sunday). Check t
+ he IRS before relying on this date. Source: https://mikeautomations.com/en
+ /blog/tax-season-client-email-calendar/
+URL:https://mikeautomations.com/en/blog/tax-season-client-email-calendar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:W-2s\, 1099-NEC and most other 1099s
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-forms-1099-b-and-1099-s-to-recipients@mikeautomations.com
+DTSTAMP:20261110T080000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Forms 1099-B and 1099-S to recipients
+DESCRIPTION:Forms 1099-B and 1099-S\, and certain 1099-MISC boxes\, due to 
+ recipients. Check the IRS before relying on this date. Source: https://mik
+ eautomations.com/en/blog/tax-season-client-email-calendar/
+URL:https://mikeautomations.com/en/blog/tax-season-client-email-calendar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forms 1099-B and 1099-S to recipients
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-partnership-and-s-corporation-returns-k-1s-form-7004@mikeaut
+ omations.com
+DTSTAMP:20261110T080000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Partnership and S corporation returns\, K-1s\, Form 7004
+DESCRIPTION:Partnership (Form 1065) and S corporation (Form 1120-S) returns
+  and K-1s\; Form 7004 for a 6-month extension. Check the IRS before relyin
+ g on this date. Source: https://mikeautomations.com/en/blog/tax-season-cli
+ ent-email-calendar/
+URL:https://mikeautomations.com/en/blog/tax-season-client-email-calendar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Partnership and S corporation returns\, K-1s\, Form 7004
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-15-form-1040-and-tax-due-form-4868-first-2027-estimate@mikeauto
+ mations.com
+DTSTAMP:20261110T080000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Form 1040 and tax due\, Form 4868\, first 2027 estimate
+DESCRIPTION:Form 1040 and payment of tax due\; Form 4868 for a 6-month exte
+ nsion\; first 2027 estimated payment\; calendar-year C corporations (Form 
+ 1120). Check the IRS before relying on this date. Source: https://mikeauto
+ mations.com/en/blog/tax-season-client-email-calendar/
+URL:https://mikeautomations.com/en/blog/tax-season-client-email-calendar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Form 1040 and tax due\, Form 4868\, first 2027 estimate
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-15-extended-partnership-and-s-corporation-returns@mikeautomatio
+ ns.com
+DTSTAMP:20261110T080000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Extended partnership and S corporation returns
+DESCRIPTION:Extended partnership and S corporation returns. Check the IRS b
+ efore relying on this date. Source: https://mikeautomations.com/en/blog/ta
+ x-season-client-email-calendar/
+URL:https://mikeautomations.com/en/blog/tax-season-client-email-calendar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Extended partnership and S corporation returns
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-15-extended-form-1040@mikeautomations.com
+DTSTAMP:20261110T080000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Extended Form 1040
+DESCRIPTION:Extended Form 1040. Check the IRS before relying on this date. 
+ Source: https://mikeautomations.com/en/blog/tax-season-client-email-calend
+ ar/
+URL:https://mikeautomations.com/en/blog/tax-season-client-email-calendar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Extended Form 1040
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

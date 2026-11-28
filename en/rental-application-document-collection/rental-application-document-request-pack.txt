@@ -1,5 +1,5 @@
 Rental application document collection for property managers, without the inbox chase
-Free templates from Mike Automations: https://mikeautomations.github.io/en/rental-application-document-collection/
+Free templates from Mike Automations: https://mikeautomations.com/en/rental-application-document-collection/
 Edit the words in [brackets] before you send. A person should read every message before it goes out.
 
 ----------------------------------------
@@ -24,4 +24,4 @@ Checklist: what to collect from each adult applicant
 [ ] Signed permission for screening
 
 ----------------------------------------
-Want this running on its own? Book a free 15-minute call: https://mikeautomations.github.io/call/
+Want this running on its own? Book a free 15-minute call: https://mikeautomations.com/call/
