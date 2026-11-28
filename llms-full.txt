@@ -22083,6 +22083,7 @@ Hi [first name], a reminder that I still need [list of missing items] for [VAT q
 ```
 
 ### A status tracker layout
+Keep one row per client in a sheet or your practice software, so you can see at a glance who needs a call:
 | Client | Period or return | Document deadline | Items missing | Last reminder | Status |
 | --- | --- | --- | --- | --- | --- |
 | [Client name] | [Quarter ending 31 Dec] | [date] | [bank statements, purchase invoices] | [date sent] | Waiting / partly received / complete / escalated |
