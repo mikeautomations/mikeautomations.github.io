@@ -515,7 +515,7 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 ## Hebrew site (Israel)
 The Hebrew site serves businesses in Israel, in shekels: יצירת פעולות אוטומטיות החל מ-5,500 ₪; יצירת מערכת ייחודית לעסק החל מ-9,000 ₪; ליווי חודשי החל מ-900 ₪ לחודש. Contact on the Hebrew site: WhatsApp +972546980558, mikelgershman@gmail.com.
 
-- [האתר בעברית](https://mikeautomations.github.io/he/): אוטומציות, מערכות פנימיות וסוכני AI לעסקי שירות: פניות, מסמכים, חשבוניות ותזכורות שקורים לבד. מחיפה לכל הארץ. שיחת מיפוי של 15 דקות בחינם.
+- [האתר בעברית](https://mikeautomations.github.io/he/): אוטומציה לעסקים קטנים: בניית אוטומציות, מערכות פנימיות וסוכני AI לפניות, מסמכים, חשבוניות ותזכורות. מחיפה לכל הארץ. שיחת מיפוי של 15 דקות בחינם.
 - [אודות](https://mikeautomations.github.io/he/about/): קוראים לי מיכאל, ואני בונה אוטומציות, מערכות פנימיות וסוכני AI לעסקי שירות קטנים. יושב בחיפה ועובד מרחוק עם עסקים בכל הארץ. מחירים כתובים מראש.
 - [כל המדריכים](https://mikeautomations.github.io/he/guides/)
 - [אוטומציה למשרד רואי חשבון](https://mikeautomations.github.io/he/automation-accountants/): אוטומציה למשרד רואי חשבון: קליטת לקוח חדש, ייפוי כוח, תזכורות חודשיות ומוכנות לדוח שנתי. תהליך אחד החל מ-5,500 ₪, מוכן תוך יום-יומיים.
