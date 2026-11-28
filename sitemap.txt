@@ -321,6 +321,7 @@ https://mikeautomations.github.io/en/purchase-order-generator/
 https://mikeautomations.github.io/en/delivery-note-maker/
 https://mikeautomations.github.io/en/work-order-maker/
 https://mikeautomations.github.io/en/timesheet-generator/
+https://mikeautomations.github.io/en/missed-call-text-generator/
 https://mikeautomations.github.io/en/nursery-waiting-list-template/
 https://mikeautomations.github.io/en/spa-consent-form-generator/
 https://mikeautomations.github.io/en/privacy-policy-generator/
@@ -543,6 +544,7 @@ https://mikeautomations.github.io/he/purchase-order/
 https://mikeautomations.github.io/he/delivery-note/
 https://mikeautomations.github.io/he/work-order/
 https://mikeautomations.github.io/he/timesheet/
+https://mikeautomations.github.io/he/missed-call-text/
 https://mikeautomations.github.io/he/waiting-list/
 https://mikeautomations.github.io/he/consent-form/
 https://mikeautomations.github.io/he/payment-confirmation/

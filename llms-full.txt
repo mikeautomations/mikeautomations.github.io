@@ -1209,7 +1209,7 @@ Fees are set by the registry and carriers and passed on by your texting provider
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how calls come in today and where leads drop off. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", for example "every missed call gets a text within a minute and lands in the lead list". It's built on what you already use (your business phone line, calendar, Google Sheets or your field service software), so there's nothing new to learn. I set up the 10DLC registration with you. It goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it.
 
 ### Free tools for missed calls
-The free [auto-reply message generator](https://mikeautomations.github.io/en/auto-reply-message-generator/) writes the text that goes out after a missed call, and the [quote generator](https://mikeautomations.github.io/en/free-quote-generator/) builds the quote once the job is clear.
+The free [missed call text generator](https://mikeautomations.github.io/en/missed-call-text-generator/) writes five ready texts for a plumber, electrician, roofer or painter, with a PECR note. The [auto-reply message generator](https://mikeautomations.github.io/en/auto-reply-message-generator/) covers email and web forms, and the [quote generator](https://mikeautomations.github.io/en/free-quote-generator/) builds the quote once the job is clear.
 
 ### What is missed call text back?
 A text that goes to a caller automatically when you miss their call, saying you saw it and will get back to them. For a contractor on a job it catches the customer before they ring the next firm. It should be short, come from a named person, and stop when you reply.
@@ -20299,7 +20299,7 @@ Anything promised on the call: [should be "nothing"]
 ```
 
 ### A cheaper first step for many businesses
-If the real problem is calls you can't answer, you may not need a voice AI at all. A [missed-call text back](https://mikeautomations.github.io/en/missed-call-text-back-contractors/) sends the caller a text with a booking link or a short form, and you reply when you're free. It runs on simple rules: no AI voice, nothing to mishear. The same idea works for web forms and email, and our post on how to [reply to new enquiries fast](https://mikeautomations.github.io/en/blog/reply-to-new-enquiries-fast/) has templates.
+If the real problem is calls you can't answer, you may not need a voice AI at all. A [missed-call text back](https://mikeautomations.github.io/en/missed-call-text-back-contractors/) (our free [missed call text generator](https://mikeautomations.github.io/en/missed-call-text-generator/) writes the wording) sends the caller a text with a booking link or a short form, and you reply when you're free. It runs on simple rules: no AI voice, nothing to mishear. The same idea works for web forms and email, and our post on how to [reply to new enquiries fast](https://mikeautomations.github.io/en/blog/reply-to-new-enquiries-fast/) has templates.
 AI then earns its place behind the scenes, drafting replies and summaries you approve. See our guide to an [AI agent for small business](https://mikeautomations.github.io/en/ai-agent-for-small-business/).
 
 ### How Mike Automations would approach it
