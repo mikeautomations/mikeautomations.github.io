@@ -632,7 +632,7 @@ If you only do one thing this month, do 7 (reminders that stop by themselves) to
 ## Automation statistics 2026 (Mike Automations): Small business automation statistics 2026
 Source: https://mikeautomations.com/en/small-business-automation-statistics/
 
-Small business automation statistics for 2026 show a wide gap between official and vendor figures: government surveys put AI use at about 20% of US businesses and 35% of UK businesses with 10 or more employees, while vendor surveys of small business owners report 47% to 77%. This page lists 45 statistics from 38 sources, each with its publisher, year and link.
+Small business automation statistics for 2026 show a wide gap between official and vendor figures: government surveys put AI use at about 20% of US businesses and 35% of UK businesses with 10 or more employees, while vendor surveys of small business owners report 47% to 77%. This page lists 46 statistics from 38 sources, each with its publisher, year and link.
 Every number was read on the publisher's own page or in the paper itself on 28 November 2026, and is worded as that source words it. Vendor surveys are labelled as vendor surveys. These are other people's figures, not results from Mike Automations, which has no client results to report yet.
 
 ### Key takeaways
@@ -716,7 +716,7 @@ Several of the best-known figures here are old or come from vendors. They are in
 You are welcome to quote any figure here. Please cite the original source linked in the entry, and link to this page if it helped you find it. A suggested citation:
 Suggested citation:
 ```
-Gershman, M. (2026). Small business automation statistics 2026. Mike Automations. https://mikeautomations.com/en/small-business-automation-statistics/ (compiled 28 November 2026; 45 statistics from 38 linked sources).
+Gershman, M. (2026). Small business automation statistics 2026. Mike Automations. https://mikeautomations.com/en/small-business-automation-statistics/ (compiled 28 November 2026; 46 statistics from 38 linked sources).
 ```
 
 ### How this page was compiled
@@ -7206,6 +7206,9 @@ Your screening criteria, the decision on every application, the wording of appro
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.com/call/) about how applications reach you today and where they stall. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your listing inbox, a form, Google Drive or OneDrive, email and texts, and your property management software where it allows a connection), so your team doesn't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under a [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your rentals first, [build your plan here](https://mikeautomations.com/en/plan/?g=rental-application-document-collection), or [try the demo](https://mikeautomations.com/en/try/).
 
+### Free tools for rental paperwork
+The free [client document request generator](https://mikeautomations.com/en/client-document-request-generator/) writes a document request and reminders you can adapt for applicants, and the [short-term rental guest message generator](https://mikeautomations.com/en/short-term-rental-message-generator/) writes guest messages for holiday lets.
+
 ### How do landlords collect rental application documents?
 Send each applicant one list of what is needed and one secure upload link, remind them every couple of days about only what is missing, and save every file to the applicant's record. Review the complete application yourself before deciding.
 
@@ -7789,6 +7792,9 @@ Document checklists start once a client has signed up, so the step before is [cl
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.com/call/) about how documents reach your firm today and where cases wait. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your email, case management software where it allows a connection, a shared drive and a spreadsheet), so nobody learns a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under our [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your firm first, [build your plan here](https://mikeautomations.com/en/plan/?g=immigration-law-firm-document-checklists).
 
+### Free tools for document checklists
+The free [client document request generator](https://mikeautomations.com/en/client-document-request-generator/) writes a document request and reminders you can adapt, and the [probate document checklist](https://mikeautomations.com/en/probate-document-checklist/) shows how a sourced checklist can change with the client's answers.
+
 ### Can the workflow check whether a document is good enough?
 No. It records that a file arrived and who confirmed it. Whether it meets the rules is a judgement for your solicitor, attorney or registered adviser.
 
@@ -7873,6 +7879,9 @@ Every legal judgement: who can apply, whether the estate is excepted, the Inheri
 
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.com/call/) about how you open probate matters and collect papers today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your case management software, Outlook or Gmail, OneDrive or Google Drive, an online form), so your team doesn't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, as set out in the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your firm first, [build your plan here](https://mikeautomations.com/en/plan/?g=probate-document-collection). If you also take on wills, the [will writing client questionnaire](https://mikeautomations.com/en/will-writing-client-questionnaire/) runs the same way, and new enquiries can start from the [client intake workflow for small law firms](https://mikeautomations.com/en/law-firm-client-intake/).
+
+### Free tool for probate documents
+The free [probate document checklist](https://mikeautomations.com/en/probate-document-checklist/) lists what GOV.UK says you need to apply for probate in England and Wales, with a source for each item, and the [client document request generator](https://mikeautomations.com/en/client-document-request-generator/) writes the request and reminders you send to the family.
 
 ### How do I get executors to send documents faster?
 Send one clear list with an upload link, explain in a sentence why each item is needed, and remind them gently every week or so about only what is missing. A phone call after the second reminder is kinder than a fourth email.
@@ -8546,7 +8555,7 @@ Pricing, refunds, damage claims, complaints and every decision about a guest. Th
 A [free 15-minute call](https://mikeautomations.com/call/) about how bookings, messages and cleaning work for you today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your booking platforms' calendars or your property management software, a spreadsheet, email, texts or WhatsApp), so you and your cleaner don't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, as set out in the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your cleaning team is your own business, the [cleaning business guide](https://mikeautomations.com/en/cleaning-business-automation/) covers the rota from their side. To see the steps for your properties first, [build your plan here](https://mikeautomations.com/en/plan/?g=short-term-rental-guest-messages).
 
 ### Free tools for guest messages
-The free [auto-reply message generator](https://mikeautomations.com/en/auto-reply-message-generator/) writes instant replies to booking questions, and the [Google review link generator](https://mikeautomations.com/en/google-review-link-generator/) makes the link to send after check-out.
+The free [auto-reply message generator](https://mikeautomations.com/en/auto-reply-message-generator/) writes instant replies to booking questions, and the [Google review link generator](https://mikeautomations.com/en/google-review-link-generator/) makes the link to send after check-out. The [short-term rental guest message generator](https://mikeautomations.com/en/short-term-rental-message-generator/) fills in your property details and writes all six messages, from booking confirmation to review request.
 
 ### Can't I just use Airbnb's scheduled messages?
 If all your bookings are on Airbnb and you have one or two listings, yes, start there. A wider workflow helps when bookings come from several channels, you run several properties or the cleaning schedule needs to follow every change.
