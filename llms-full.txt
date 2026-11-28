@@ -1479,6 +1479,9 @@ You or your insurance agent decide whether the coverage meets your contract. You
 ### How it works
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how you collect COIs today and where it breaks. Within 48 hours you get a [written plan with a fixed price](https://mikeautomations.github.io/en/how-it-works/) and a clear definition of "working". It's built on what you already use (your email, Google Drive or Dropbox, Google Sheets or your project management software), so there's nothing new to learn. Live in 2-3 days. You pay once it's running and you're happy with it.
 
+### Free tools for subcontractor paperwork
+The free [work order maker](https://mikeautomations.github.io/en/work-order-maker/) writes a printable work order to give a subcontractor with the job details and a signature line.
+
 ### Is a certificate of insurance proof that we're an additional insured?
 Not on its own. The ACORD 25 says a statement on the certificate doesn't give the holder rights in place of an endorsement, so ask for the additional insured endorsement where your contract requires one.
 
@@ -2065,7 +2068,7 @@ Your plans, your prices and your terms. You decide what each agreement covers, w
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how you sell and track maintenance agreements today. Within 48 hours you get a [written plan with a fixed price](https://mikeautomations.github.io/en/how-it-works/) and a clear definition of "working". It's built on the tools you already use (your field service software, spreadsheet, email, texting and payment tools, where they allow a connection), so your team doesn't learn a new system. Live in 2-3 days. You pay once it's running and you're happy with it.
 
 ### Free tools for renewals
-The free [price increase letter generator](https://mikeautomations.github.io/en/price-increase-letter-generator/) writes the notice when the agreement price goes up, and the [appointment reminder generator](https://mikeautomations.github.io/en/appointment-reminder-generator/) writes the service visit reminders.
+The free [price increase letter generator](https://mikeautomations.github.io/en/price-increase-letter-generator/) writes the notice when the agreement price goes up, and the [appointment reminder generator](https://mikeautomations.github.io/en/appointment-reminder-generator/) writes the service visit reminders. The [work order maker](https://mikeautomations.github.io/en/work-order-maker/) writes a printable work order for each service visit.
 
 ### We track agreements in a spreadsheet. Is that enough?
 Yes. The workflow can start from the spreadsheet you have, or from your field service software if it allows a connection.
@@ -6733,6 +6736,9 @@ Writing the questions, reviewing a sub's drawings before they go out, deciding w
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how you handle RFIs and submittals today and where items get lost. Within 48 hours you get a [written plan with a fixed price](https://mikeautomations.github.io/en/how-it-works/) and a clear definition of "working". It's built on the tools you already use (email, a spreadsheet, your job folders), so your team doesn't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it, under a [pay-when-happy agreement](https://mikeautomations.github.io/en/agreement/). To see the steps for your jobs first, [build your plan here](https://mikeautomations.github.io/en/plan/?g=construction-rfi-and-submittal-tracking) or [try the demo](https://mikeautomations.github.io/en/try/).
 
+### Free tools for orders and deliveries
+The free [purchase order generator](https://mikeautomations.github.io/en/purchase-order-generator/) writes a purchase order with VAT and a delivery date, and the [delivery note maker](https://mikeautomations.github.io/en/delivery-note-maker/) makes the matching delivery note.
+
 ### How do you track RFIs on a small construction project?
 Keep one log with a number, date sent, question, who must answer, the date an answer is due, the answer and the date it came back. Remind the responder before the due date, and show the project manager every RFI that is overdue.
 
@@ -6901,7 +6907,7 @@ Checking documents and the register, and deciding who works where, stay with a p
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how you track licences and confirm shifts today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", which you can turn into a [pay-when-happy agreement](https://mikeautomations.github.io/en/agreement/). It's built on the tools you already use (your rota or a spreadsheet, email, texts or WhatsApp), so your officers don't learn a new app. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it. If your officers also send hours for payroll, the [timesheet chasing workflow](https://mikeautomations.github.io/en/recruitment-timesheet-chasing/) works the same way. To see the steps for your company first, [build your plan here](https://mikeautomations.github.io/en/plan/?g=security-company-licence-and-shift-confirmations), or [try the demo](https://mikeautomations.github.io/en/try/).
 
 ### Free tools for licence dates
-The free [working days calculator](https://mikeautomations.github.io/en/working-days-calculator/) counts the working days before each SIA licence expires, and the [appointment reminder generator](https://mikeautomations.github.io/en/appointment-reminder-generator/) writes shift confirmation messages.
+The free [working days calculator](https://mikeautomations.github.io/en/working-days-calculator/) counts the working days before each SIA licence expires, and the [appointment reminder generator](https://mikeautomations.github.io/en/appointment-reminder-generator/) writes shift confirmation messages. The [timesheet generator](https://mikeautomations.github.io/en/timesheet-generator/) makes a printable weekly timesheet with hours worked.
 
 ### How early can an officer renew an SIA licence?
 Gov.uk says 4 months before the current licence expires. Time left on the old licence is added to the new one, so renewing early loses nothing.
@@ -6983,7 +6989,7 @@ Hi [first name], your tattoo with [artist] is on [day, date] at [time]. Before t
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how you take bookings, deposits and consent forms today. Within 48 hours you get a written plan with a fixed price. It's built on the tools you already use (your booking app, card payments, a form tool, email, texts or WhatsApp), so you don't move to a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it, as set out in the [pay-when-happy agreement](https://mikeautomations.github.io/en/agreement/). To see the steps for your studio first, [build your plan here](https://mikeautomations.github.io/en/plan/?g=tattoo-studio-consent-and-deposits). For deposits in a salon, see the [salon cancellation policy and deposits](https://mikeautomations.github.io/en/salon-cancellation-policy-and-deposits/) page, and for health forms in a clinic, [patient intake forms](https://mikeautomations.github.io/en/physio-clinic-patient-intake-forms/).
 
 ### Free tools for tattoo studios
-The free [cancellation and no-show policy generator](https://mikeautomations.github.io/en/cancellation-policy-generator/) writes your deposit and rescheduling terms, and the [appointment reminder generator](https://mikeautomations.github.io/en/appointment-reminder-generator/) writes the reminder before each session.
+The free [cancellation and no-show policy generator](https://mikeautomations.github.io/en/cancellation-policy-generator/) writes your deposit and rescheduling terms, and the [appointment reminder generator](https://mikeautomations.github.io/en/appointment-reminder-generator/) writes the reminder before each session. The [spa consent form generator](https://mikeautomations.github.io/en/spa-consent-form-generator/) makes a printable treatment consent and health form with signature lines, which you can edit to fit your own questions.
 
 ### Can someone under 18 get a tattoo in the UK with a parent's consent?
 Not in Great Britain. The Tattooing of Minors Act 1969 makes it an offence to tattoo anyone under 18, except for medical reasons by a qualified doctor or someone under their direction. Parental consent isn't an exception. The Act doesn't extend to Northern Ireland.
@@ -7301,7 +7307,7 @@ Who is offered a place, in what order and on what terms. Fees, funded hours clai
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how your waiting list and enrolment work today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your nursery software's exports, a spreadsheet, email, online forms, texts), so your staff don't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it, as set out in the [pay-when-happy agreement](https://mikeautomations.github.io/en/agreement/). To see the steps for your nursery first, [build your plan here](https://mikeautomations.github.io/en/plan/?g=nursery-enrolment-and-waiting-list). If you also bill termly, see how [tutoring centres send termly invoices](https://mikeautomations.github.io/en/tutoring-centre-enrolment-and-termly-invoices/) and how to [chase unpaid invoices](https://mikeautomations.github.io/en/invoice-payment-reminders/).
 
 ### Free tools for nursery fees
-The free [payment reminder email generator](https://mikeautomations.github.io/en/payment-reminder-email-generator/) writes polite fee reminders, and the [price increase letter generator](https://mikeautomations.github.io/en/price-increase-letter-generator/) writes the notice when fees change.
+The free [payment reminder email generator](https://mikeautomations.github.io/en/payment-reminder-email-generator/) writes polite fee reminders, and the [price increase letter generator](https://mikeautomations.github.io/en/price-increase-letter-generator/) writes the notice when fees change. The [nursery waiting list template](https://mikeautomations.github.io/en/nursery-waiting-list-template/) makes a printable waiting list or a CSV for Excel and Google Sheets.
 
 ### What should a nursery waiting list include?
 The child's name and date of birth, parent contact details, the date they joined the list, the start date and days wanted, whether they expect funded hours, any sibling priority under your admissions policy, and a log of every message sent. Add a review date so the list stays accurate.
@@ -7496,7 +7502,7 @@ The estimate, the repair method, every price and every decision about the car st
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how jobs move through your shop today and where customers and insurers get stuck. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your shop management system or job board, a spreadsheet, email, texts or WhatsApp), so your team doesn't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it, under a [pay-when-happy agreement](https://mikeautomations.github.io/en/agreement/). To see the steps for your shop first, [build your plan here](https://mikeautomations.github.io/en/plan/?g=body-shop-repair-updates), or [try the demo](https://mikeautomations.github.io/en/try/).
 
 ### Free tools for body shops
-The free [quote generator](https://mikeautomations.github.io/en/free-quote-generator/) builds the repair estimate PDF, and the [Google review link generator](https://mikeautomations.github.io/en/google-review-link-generator/) makes the link to send when the car goes home.
+The free [quote generator](https://mikeautomations.github.io/en/free-quote-generator/) builds the repair estimate PDF, and the [Google review link generator](https://mikeautomations.github.io/en/google-review-link-generator/) makes the link to send when the car goes home. The [work order maker](https://mikeautomations.github.io/en/work-order-maker/) writes the job sheet for each repair, and the [purchase order generator](https://mikeautomations.github.io/en/purchase-order-generator/) writes the order for parts.
 
 ### Does this replace our shop management system?
 No. It reads the job stage from your system, a job board or a spreadsheet and sends the right message when the stage changes. Your system stays the record of the job.
@@ -7683,6 +7689,9 @@ The site lead writes what happened, in their own words. You decide what goes to 
 
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how your site reports work today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (a phone form, Google Drive or OneDrive, a spreadsheet, email, WhatsApp or your job software), so your crews don't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it, as set out in the [pay-when-happy agreement](https://mikeautomations.github.io/en/agreement/). To see the steps for your jobs first, [build your plan here](https://mikeautomations.github.io/en/plan/?g=construction-daily-site-reports). More ideas for building firms are on the [contractors page](https://mikeautomations.github.io/en/contractors/).
+
+### Free tools for site paperwork
+The free [delivery note maker](https://mikeautomations.github.io/en/delivery-note-maker/) makes a printable delivery note with a signature box, the [work order maker](https://mikeautomations.github.io/en/work-order-maker/) writes a job sheet, and the [timesheet generator](https://mikeautomations.github.io/en/timesheet-generator/) makes a weekly timesheet.
 
 ### How do you do multi-site reporting for construction?
 Give every site the same short daily form, collect the answers in one shared list, and send the office a single morning summary: reports received, reports missing and anything flagged. Late reports trigger a reminder to the site lead, so the office does not chase them by hand.
@@ -7965,7 +7974,7 @@ Workflow automation is a fixed $2,000, paid once it's running and you're happy w
 ## Rent arrears reminder letters for letting agents, from the first missed day to the landlord's decision
 Source: https://mikeautomations.github.io/en/rent-arrears-reminders-letting-agents/
 
-Rent arrears reminder letters for letting agents are a set sequence of messages that go to a tenant from the day after rent is missed, each one firmer than the last, with an offer to talk and agree a repayment plan. Since 1 May 2026 in England, gov.uk says a landlord can only use the mandatory rent arrears ground (Ground 8) once the tenant owes at least 3 months' rent, and must give 4 weeks' notice on Form 3A before going to court. A workflow can send the reminders and keep the record, while a person decides every legal step.
+Rent arrears reminder letters are a set sequence of messages sent from the day after rent is missed, each firmer than the last, with an offer to agree a repayment plan. In England, since 1 May 2026, gov.uk says Ground 8 needs at least 3 months' rent owed and 4 weeks' notice on Form 3A. A person decides every legal step.
 
 Rent arrears reminder letters are where a lot of agencies lose time and goodwill at once. Someone has to spot the missed payment in the bank feed, write to the tenant, remember to follow up, update the landlord and keep notes good enough to rely on months later. When the team is busy, the first reminder goes out on day 12 instead of day 2, and the arrears are already harder to clear. This page covers the rules in England as gov.uk states them today, a chasing schedule, two templates you can copy and what a workflow can do without ever taking a legal step on its own.
 
@@ -8253,7 +8262,7 @@ Every clinical decision: what the forms ask, reading the answers, every conversa
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how new clients reach you and how you send reminders today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your practice software, email, forms and calendar, where they allow a connection), so you don't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it, as set out in the [pay-when-happy agreement](https://mikeautomations.github.io/en/agreement/). To see the steps for your practice first, [build your plan here](https://mikeautomations.github.io/en/plan/?g=therapy-practice-client-intake-and-session-reminders).
 
 ### Free tools for therapy practices
-The free [appointment reminder generator](https://mikeautomations.github.io/en/appointment-reminder-generator/) writes session reminders, and the [cancellation and no-show policy generator](https://mikeautomations.github.io/en/cancellation-policy-generator/) writes a clear late-cancellation policy.
+The free [appointment reminder generator](https://mikeautomations.github.io/en/appointment-reminder-generator/) writes session reminders, and the [cancellation and no-show policy generator](https://mikeautomations.github.io/en/cancellation-policy-generator/) writes a clear late-cancellation policy. The [nursery waiting list template](https://mikeautomations.github.io/en/nursery-waiting-list-template/) also works as a waiting list for a clinic: pick the columns you need and print it or download a CSV.
 
 ### Does it replace our practice management software?
 No. Many practice systems already send reminders. On the call we check what yours does on its own and only automate the gaps, such as form chasing and missed-session tasks.
@@ -12470,7 +12479,7 @@ Examining the hire's documents, completing Section 2 and every hiring decision. 
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how you onboard a new hire today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (a spreadsheet, an online form, your payroll provider's forms and email or text), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.github.io/en/agreement/). If your payroll provider's onboarding already sends the forms and chases what's missing, you don't need this, and we'll say so on the call.
 
 ### Free tools for start dates
-The free [working days calculator](https://mikeautomations.github.io/en/working-days-calculator/) counts business days to a new hire's start date, so paperwork requests go out with enough time.
+The free [working days calculator](https://mikeautomations.github.io/en/working-days-calculator/) counts business days to a new hire's start date, so paperwork requests go out with enough time. Once they start, the [timesheet generator](https://mikeautomations.github.io/en/timesheet-generator/) makes a printable weekly timesheet.
 
 ### When does Form I-9 have to be completed?
 The employee completes Section 1 no later than the first day of work. The employer examines the documents and completes Section 2 within three business days of that day. See the USCIS page for Form I-9 for the details.
@@ -12661,7 +12670,7 @@ Workflow automation is a fixed $2,000, paid once it's running and you're happy w
 ## Corporation Tax payment reminders: every client told what to pay, and by when
 Source: https://mikeautomations.github.io/en/corporation-tax-payment-reminders-for-clients/
 
-Corporation Tax payment reminders work when each client company has its own row: the accounting period end, the payment date, the amount once you've agreed it and the payment reference. For companies with taxable profits up to £1.5 million, the payment is due 9 months and 1 day after the period ends, which is before the return is due. A simple workflow emails each director ahead of the date and lists who hasn't confirmed they've paid.
+A company's Corporation Tax payment deadline is 9 months and 1 day after its accounting period ends (for taxable profits up to £1.5 million), which is before the return is due. Payment reminders work when each client company has its own row with the period end, payment date, amount and reference, and a workflow emails each director ahead of the date.
 
 Self Assessment has one payment date that every client half remembers. Corporation Tax doesn't. Each company pays on its own date, set by its year end, and that date falls before the return has to be filed. So a practice with sixty limited company clients has sixty payment dates spread across the year. The director hears the figure once, in a long email with the accounts attached, and then nothing. A few months later a letter about interest arrives, and they ring you.
 
@@ -12717,8 +12726,8 @@ Working out the tax, deciding whether an estimate is safe to send, and every con
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how you tell clients what to pay today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (a spreadsheet or your practice software's client list, and your own email), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.github.io/en/agreement/). If your practice software already sends these reminders with the amount and tracks replies, you don't need this, and we'll say so on the call.
 
-### Free tool: a company's deadlines
-The free [company deadlines calculator](https://mikeautomations.github.io/en/company-deadlines/) works out a company's accounts filing date, Corporation Tax payment date and confirmation statement date from its year end. No sign-up.
+### Corporation tax deadline calculator for each client company
+The free [corporation tax deadline calculator](https://mikeautomations.github.io/en/company-deadlines/) works out a company's accounts filing date, Corporation Tax payment date and confirmation statement date from its year end. No sign-up.
 
 ### Free tools for tax dates
 The free [UK company deadlines calculator](https://mikeautomations.github.io/en/company-deadlines/) gives the Corporation Tax payment and filing dates from a year end, and the [working days calculator](https://mikeautomations.github.io/en/working-days-calculator/) counts the working days left before each one.
@@ -20273,7 +20282,7 @@ Often not. For emails sent by a system, a parser such as Email Parser by Zapier 
 ## How long does business automation take? Realistic timelines and what slows them down
 Source: https://mikeautomations.github.io/en/blog/how-long-does-business-automation-take/ (2026-11-27)
 
-How long business automation takes depends on the size of the job. One workflow, such as document chasing or invoice reminders on tools you already use, can go from first call to live in under a week: a written plan within 48 hours and a build of 2-3 days. A custom system with its own logins and data takes weeks (at Mike Automations, a first version in 3-4 weeks), and most delays come from waiting for access, decisions and approvals, not from the build itself.
+One business workflow, such as document chasing or invoice reminders on tools you already use, can go from first call to live in under a week: a written plan within 48 hours and a 2-3 day build. A custom system takes weeks (3-4 weeks for a first version with us). Most delays come from waiting for access, decisions and approvals.
 
 How long does business automation take? Less than most owners expect for one workflow, and longer than they hope for a whole new system. The build is rarely the slow part. The slow parts are deciding exactly what should happen, getting access to the right accounts, and agreeing the wording of anything that goes to a client.
 This guide gives realistic timelines by type of project, the steps every project goes through, the things that add days or weeks, and a short checklist you can use to keep your own project moving. If you haven't picked a process yet, the [small business automation overview](https://mikeautomations.github.io/en/small-business-automation/) shows the common ones.
@@ -21114,7 +21123,7 @@ No. Make's pricing FAQ says credits expire at the end of the term. On yearly bil
 ## Business automation mistakes small businesses make, and how to avoid them
 Source: https://mikeautomations.github.io/en/blog/small-business-automation-mistakes/ (2026-11-22)
 
-The most common business automation mistakes are automating a process nobody has written down, automating too much at once, letting an automation fail without anyone noticing, and letting it send things to clients with no person checking first. Most are avoided by mapping the job before building, starting with one workflow, turning on error alerts, naming one owner, and keeping a human approval step for anything a client sees.
+The most common business automation mistakes are automating a process nobody has written down, doing too much at once, letting failures go unnoticed, and sending client messages without a person checking. Avoid them by mapping the job first, starting with one workflow, turning on error alerts, naming one owner and keeping a human approval step.
 
 Business automation mistakes are rarely about the tool. They come from what happens before the build (what you chose to automate and how well you understood it) and after it (who watches it, who owns it, and what happens when something changes). The good news is that almost all of them are cheap to avoid if you know them in advance. If you're new to the subject, our [business automation guide for small firms](https://mikeautomations.github.io/en/small-business-automation/) covers the basics first.
 Below are ten mistakes that come up again and again in vendor help pages, forums and project briefs, what each one looks like in a small service business, and the fix. At the end there's a pre-launch checklist you can copy. We haven't included any "X% of automations fail" figures, because we couldn't find one with a checkable source.
@@ -21240,7 +21249,7 @@ One. Pick a job that repeats often and follows the same steps, get it working an
 ## ChatGPT for small business admin: what to use it for, and what never to paste in
 Source: https://mikeautomations.github.io/en/blog/chatgpt-for-small-business-admin/ (2026-11-28)
 
-ChatGPT for small business admin works best as a drafting assistant: first drafts of emails, policies, checklists and replies to common questions, plus tidying rough notes. Write prompts with placeholders such as [customer name] instead of real customer details, never paste in passwords, card or bank details, ID numbers or health information, and read every draft before it goes out. On individual ChatGPT plans (Free, Plus, Pro), OpenAI says your content may be used to train its models unless you turn off "Improve the model for everyone" in Settings > Data controls.
+ChatGPT works best for small business admin as a drafting assistant: first drafts of emails, policies and checklists. Use placeholders like [customer name], never paste passwords, bank details, ID numbers or health information, and check every draft. On Free, Plus and Pro, OpenAI says your content may train its models unless you turn off "Improve the model for everyone".
 
 ChatGPT for small business admin is useful for one thing above all: getting you past the blank page. The reply to a tricky customer, the late-payment email, the cancellation policy you keep meaning to write. It drafts those in seconds. It doesn't know your customers, your prices or the law that applies to you, and it can be confidently wrong, so you stay the editor.
 This post covers the admin jobs it does well, the ones to keep away from it, six prompts you can copy, the data settings to check before you start, and the point where copying and pasting into a chat window stops being the right tool. If you run an accounting practice, there's a separate set of [ChatGPT prompts for accountants](https://mikeautomations.github.io/en/blog/chatgpt-prompts-for-accountants/).
@@ -21374,7 +21383,7 @@ Not safely on its own. For repeated admin jobs, it's better to build a workflow 
 ## Google Apps Script for small business: what it can do, its limits, and when to skip it
 Source: https://mikeautomations.github.io/en/blog/google-apps-script-for-small-business/ (2026-11-27)
 
-Google Apps Script for small business is Google's built-in way to automate Sheets, Gmail, Calendar, Drive, Docs and Forms with short JavaScript programs that run on Google's servers, with nothing to install. It suits small, internal jobs such as drafting reminder emails from a spreadsheet or filing form responses, but Google's daily quotas apply: a gmail.com account can email 100 recipients a day from a script and a Google Workspace account 1,500, and one run stops after 6 minutes.
+Google Apps Script is Google's built-in way to automate Sheets, Gmail, Calendar, Drive, Docs and Forms with short JavaScript programs, with nothing to install. It suits small internal jobs such as emailing reminders from a spreadsheet. Daily quotas apply: a gmail.com account can email 100 recipients a day, Google Workspace 1,500, and one run stops after 6 minutes.
 
 Google Apps Script for small business is the automation tool most owners already have and never open. If your business runs on Google Sheets, Gmail and Google Drive, it's sitting in the Extensions menu of every spreadsheet, and it costs nothing extra on top of your Google account.
 This guide covers what it's good at, the limits Google publishes, a short script you can copy and adapt, and the cases where a different tool, or no automation at all, is the better choice. Every limit below comes from Google's own developer documentation, checked on 11 November 2026.
