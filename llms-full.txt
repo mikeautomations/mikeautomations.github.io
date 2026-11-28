@@ -1329,6 +1329,71 @@ One follow-up the same day that helps them book the job they called about is sti
 ### Do the US 10DLC rules apply in the UK?
 No. A2P 10DLC is a US carrier registration system for texts to US numbers. In the UK the rules are PECR and the UK GDPR. Your texting provider may still have its own sender checks, so ask them what they need before you go live.
 
+## Open home follow-up for real estate agents, done the same day
+Source: https://mikeautomations.github.io/en/open-home-follow-up-real-estate-agents/
+
+Open home follow-up works best when every attendee signs in digitally, ticks whether they want updates, and gets a short thank-you the same afternoon with the property details and one feedback question. Their answer decides the next message: an offer conversation, similar listings, or nothing. In Australia and New Zealand, marketing messages need consent, must identify you and must honour an unsubscribe within 5 working days.
+
+A busy Saturday can mean five open homes and dozens of names on paper sign-in sheets. By Monday the sheets are in the car, half the handwriting is unreadable, and the buyers who were keen have already heard from the agent down the road. Open home follow-up automation fixes the gap between the sign-in and the first call. This page is written for agents in Australia and New Zealand. For US showings and portal inquiries, see [real estate lead follow-up](https://mikeautomations.github.io/en/real-estate-agent-lead-follow-up/).
+
+### What happens after an open home today
+- Names, phone numbers and emails sit on a paper sheet or a tablet nobody exports
+- The thank-you goes out on Monday, or not at all, and it's the same text for everyone
+- Feedback for the vendor is collected by phone, one buyer at a time
+- Buyers who said "not for us" still get the next three campaign emails
+- Nobody can tell which attendee agreed to hear about other listings
+
+### The follow-up, step by step
+1. At the door, each attendee signs in on a QR code form or a tablet: name, mobile, email, and two tick boxes, one for updates on this property and one for other listings. Nothing is pre-ticked.
+2. Within an hour of the open home closing, everyone gets a short thank-you with the property address, the price guide or method of sale, and a link to the documents you share.
+3. The same message asks one question: "What did you think? Reply 1 if you're interested, 2 if you'd like to see similar homes, 3 if it's not for you."
+4. A 1 goes straight to you as a call to make that day. A 2 adds them to similar listings, only if they ticked the box for other listings. A 3 gets a thank-you and nothing more about this property.
+5. Anyone who doesn't reply gets one reminder two days later, then nothing until there's news on the property, such as a price change or an auction date, and only if they asked for updates.
+6. Every Monday, the vendor gets a short report: how many groups came through, what buyers said, and how many want to talk. You check and send it.
+
+### Messages you can copy
+Three messages (edit the wording; you approve each one before it goes live):
+```
+1. Thank-you, within an hour of the open home:
+Hi [first name], thanks for coming through [address] today. Here are the details and documents: [link]. What did you think? Reply 1 if you're interested, 2 for similar homes, 3 if it's not for you. [Agent name], [Agency]. Reply STOP to unsubscribe.
+
+2. Reminder, two days later, only if there was no reply:
+Hi [first name], [Agent name] from [Agency] here. Any thoughts on [address]? Happy to answer questions on the contract or the building report. Reply STOP to unsubscribe.
+
+3. Property update, only for people who ticked updates on this property:
+Hi [first name], an update on [address]: [the price guide has changed / the auction is on date / offers close on date]. Call me on [number] if you'd like to talk. [Agency]. Reply STOP to unsubscribe.
+```
+
+### The rules in Australia: the Spam Act 2003
+The ACMA, which enforces the Spam Act, says commercial emails and texts need the person's consent, must identify you as the sender with your contact details, and must offer an easy unsubscribe that you honour within 5 working days. It also says you, the sender, have to be able to prove consent, and that a message with any promotional content counts as commercial even if most of it is factual. Business.gov.au explains that consent can be express (the person ticked a box or agreed) or inferred from an existing relationship, and that you should keep a record of who agreed, when and how. A tick box on the open home sign-in form gives you express consent and that record in one step. If you send texts under your agency name instead of a number, business.gov.au says the SMS Sender ID Register applies from 1 July 2026, so check that your texting provider has registered your sender name.
+
+### The rules in New Zealand: the Unsolicited Electronic Messages Act 2007
+New Zealand's Department of Internal Affairs enforces the Unsolicited Electronic Messages Act 2007. Commercial electronic messages need the recipient's consent, must say who sent them and how to contact you, and must include an unsubscribe that you action within 5 working days. Under section 9(3) of the Act, the sender has to show that the recipient consented. The same sign-in form, with an unticked box and a record of the answer, covers this too.
+
+### What stays with you
+- Every conversation about price, offers and conditions
+- Which buyers to call first, and what you tell the vendor
+- The wording of every message and the vendor report before it's sent
+- Anything AI drafts is approved by you before it goes out
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.github.io/call/) about how your open homes run and where names get lost. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", for example "every attendee who signs in gets the thank-you within an hour, every reply of 1 reaches you as a call to make, and nobody without consent gets other listings". It's built on what you already use (your CRM or a spreadsheet, your email, your texting provider), so there's nothing new to learn. It goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it.
+
+### How do I automate open home follow-up?
+Replace the paper sign-in sheet with a QR code form that asks for consent, send a thank-you with one feedback question within an hour of closing, and let the answer decide the next step: a call, similar listings or nothing. Send one reminder to people who don't reply, then stop.
+
+### When should I follow up after an open home?
+The same day, while the buyer still remembers the home. An hour after closing works for most agents. A second message two days later catches people who were busy, and after that only real news, such as a price change or auction date, is worth sending.
+
+### Is an open home sign-in consent to send marketing?
+Not on its own. Signing in tells you who came through. To send other listings or ongoing updates, ask with an unticked box on the form and keep the answer. Australian and New Zealand rules both put the onus on the sender to prove consent.
+
+### Do I need an unsubscribe in every text?
+In every commercial message, yes, under both the Australian Spam Act and the New Zealand Act, and you must act on it within 5 working days. In practice it's simplest to add "Reply STOP to unsubscribe" to every automatic message.
+
+### Can it send the vendor report automatically?
+It can prepare it: groups through, feedback answers and who wants to talk. You read it and send it, because what you say to a vendor about buyer interest is your judgement, not the system's.
+
 ## Subcontractor COI tracking for general contractors, without the spreadsheet
 Source: https://mikeautomations.github.io/en/subcontractor-coi-tracking/
 
@@ -6077,7 +6142,7 @@ Hi [first name], this is [agent name] with [brokerage]. Thanks for asking about 
 5. If they liked it, you get a task to call. If not, they move to the monthly listing emails with their new notes.
 
 ### Follow-ups based on the homes each buyer saw
-Generic follow-ups get ignored. The workflow can use what you already know: which properties the buyer viewed or inspected, and what they said afterwards. Each showing or open home is saved on the lead with the address, price and the buyer's answer to the feedback question. The next message then refers to it. A buyer who liked the garden but not the price gets similar homes with outdoor space in a lower range. A buyer who said the commute was too long gets listings closer to their work. For open homes, the sign-in sheet or QR form feeds the same record, so everyone who walked through gets a thank-you that names the property, the next open time, and one question about what they're looking for.
+Generic follow-ups get ignored. The workflow can use what you already know: which properties the buyer viewed or inspected, and what they said afterwards. Each showing or open home is saved on the lead with the address, price and the buyer's answer to the feedback question. Agents in Australia and New Zealand can see the same idea for [open home follow-up](https://mikeautomations.github.io/en/open-home-follow-up-real-estate-agents/), from the sign-in form to the local consent rules. The next message then refers to it. A buyer who liked the garden but not the price gets similar homes with outdoor space in a lower range. A buyer who said the commute was too long gets listings closer to their work. For open homes, the sign-in sheet or QR form feeds the same record, so everyone who walked through gets a thank-you that names the property, the next open time, and one question about what they're looking for.
 
 ### How to stop automated follow-ups at the right time
 Automated follow-ups should stop on their own as soon as they stop being useful. Set these stop rules before you switch anything on.
@@ -7883,7 +7948,7 @@ The return itself, any answer to a client's question, the decision to file, and 
 A [free 15-minute call](https://mikeautomations.github.io/call/) about how returns go out for approval today and where they wait. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your practice software, e-signature tool, email and a spreadsheet), so your team doesn't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.github.io/en/agreement/). To see the steps for your practice first, [build your plan here](https://mikeautomations.github.io/en/plan/?g=tax-return-approval-chasing).
 
 ### Free tools for tax returns
-The free [Self Assessment checklist](https://mikeautomations.github.io/en/self-assessment-checklist/) lists what UK clients need to send, and the [working days calculator](https://mikeautomations.github.io/en/working-days-calculator/) counts the working days left before the filing deadline.
+The free [client document request generator](https://mikeautomations.github.io/en/client-document-request-generator/) writes the request and the reminders, the [Self Assessment checklist](https://mikeautomations.github.io/en/self-assessment-checklist/) lists what UK clients need to send, and the [working days calculator](https://mikeautomations.github.io/en/working-days-calculator/) counts the working days left before the filing deadline.
 
 ### Do UK clients have to approve their Self Assessment return?
 Gov.uk says that when an agent submits the return, the client must check the information and confirm it's correct before it's submitted. An e-signature or portal approval gives you a dated record of it.
@@ -22130,7 +22195,7 @@ The same routine works for [MTD for Income Tax quarterly updates](https://mikeau
 It starts with a [free 15-minute call](https://mikeautomations.github.io/call/) about how your VAT chase works today. Within 48 hours you get a written plan with a fixed price. It's built on the tools you already use (Xero, QuickBooks or FreeAgent, your email and cloud storage, where they allow a connection) and is usually live in 2-3 days. [Workflow automation is $2,000 one-off](https://mikeautomations.github.io/en/pricing/) ($1,500 for the first 3 clients), and you pay only once it's running and you're happy with it.
 
 ### Free tool: UK VAT calculator
-For quick checks while you chase records, the free [UK VAT calculator](https://mikeautomations.github.io/en/uk-vat-calculator/) adds or removes VAT at 20%, 5% or any rate and shows the formula.
+To write the request itself, the free [client document request generator](https://mikeautomations.github.io/en/client-document-request-generator/) makes a checklist and five messages for a VAT return. For quick checks while you chase records, the free [UK VAT calculator](https://mikeautomations.github.io/en/uk-vat-calculator/) adds or removes VAT at 20%, 5% or any rate and shows the formula.
 
 ### How do I stop chasing clients for VAT records every quarter?
 Stop chasing by hand and set a schedule that runs itself: a personal list the day after the quarter ends, a reminder every week listing only what is missing, a phone call after the third unanswered reminder, and a stop when the records are complete. You only see the list of clients still missing items.
@@ -23273,6 +23338,10 @@ Each row is one email, or one batch of emails, sent on the Monday of that week. 
 | Apr 5 | Payment instructions and the first 2027 estimated payment | Clients with tax due or estimates |
 | Apr 12 | Final reminder: April 15 is Thursday; sign your e-file authorization | Clients with returns ready to sign |
 | Apr 19 | Thank-you and what happens next; extension clients get their new plan | All clients |
+
+### Add the IRS dates to your own calendar
+The seven IRS dates in the table above are also a free calendar file you can add to Google Calendar, Outlook or Apple Calendar, each with a reminder a week before. Download [the US tax deadlines 2027 calendar (.ics)](https://mikeautomations.github.io/en/calendar/us-tax-2027.ics) and import it, or subscribe to it by URL to keep the dates in a separate calendar you can switch off. The dates come from the draft of IRS Publication 509 (2027), so check the final version when the IRS publishes it.
+To keep a printed or PDF copy of this whole schedule, use your browser's Print and choose Save as PDF: the page prints without the menu and forms.
 
 ### After April 15: the extension track
 An extension gives more time to file, not more time to pay. The IRS "When to file" page says you should pay any tax owed by the original due date to avoid possible penalties, and its extension page says Form 4868 gives until October 15 to file. Extension clients need their own short schedule, or they go quiet until October. Our [tax extension email templates](https://mikeautomations.github.io/en/blog/tax-extension-client-email-templates/) cover the four emails that schedule needs.
@@ -28890,4 +28959,19 @@ Source: https://mikeautomations.github.io/he/revive-old-leads/ (2026-11-27)
 Source: https://mikeautomations.github.io/he/processes-to-automate-before-hiring/ (2026-11-27)
 
 לפני שמגייסים עובד אדמיניסטרטיבי, כדאי לבדוק אילו משימות חוזרות אפשר להעביר לאוטומציה: קליטת פניות, תזכורות לתורים, מעקב אחרי הצעות מחיר, איסוף מסמכים, תזכורות תשלום, בקשות לביקורות ודוח חודשי. משימה שחוזרת כל שבוע, הולכת באותם צעדים ולא דורשת שיקול דעת אנושי מתאימה לאוטומציה. משימה שדורשת שיחה, החלטה או יחס אישי, זה בדיוק מה שעובד אמיתי עושה טוב.
+
+### חשבונית עסקה, חשבונית מס וחשבונית מס קבלה: מה ההבדל ומה מוציאים מתי
+Source: https://mikeautomations.github.io/he/invoice-types-difference/ (2026-11-28)
+
+חשבונית עסקה היא דרישת תשלום שלא יוצרת חבות במע"מ, ולכן לקוח עוסק מורשה לא יכול לקזז ממנה מע"מ תשומות. חשבונית מס כן יוצרת חבות כזו ומאפשרת קיזוז, וקבלה מאשרת שהכסף התקבל. חשבונית מס קבלה משלבת את השניים במסמך אחד, ומוציאים אותה כשהתשלום מתקבל ברגע החשבונית. עוסק פטור מוציא קבלות בלבד.
+
+### מענה ללידים: מה לשלוח ללקוח פוטנציאלי, באיזה ערוץ ובאיזה זמן
+Source: https://mikeautomations.github.io/he/reply-to-leads-fast/ (2026-11-28)
+
+מענה ללידים הוא הודעה ראשונה קצרה שיוצאת תוך דקות מהרגע שמישהו פנה: תודה, שאלה אחת שמקדמת, ושעה שבה חוזרים אליו. את ההודעה הראשונה אפשר לשלוח אוטומטית, גם בערב ובשבת, ומשם אדם ממשיך את השיחה. זה מוקם אצלי החל מ-5,500 ₪, אבל אם גיליון והודעה מוכנה מספיקים לכם, אין סיבה לשלם.
+
+### כמה ימי עבודה יש בשנה בישראל, ואיך סופרים ימי עסקים
+Source: https://mikeautomations.github.io/he/working-days-in-a-year-israel/ (2026-11-28)
+
+שנה היא 52 שבועות ועוד יום או יומיים, ולכן בשבוע של 5 ימי עבודה יוצא קצת יותר מ-260 ימים לפני חגים, ובשבוע של 6 ימים קצת יותר מ-310. מכאן מורידים את החגים שנופלים ביום חול, והמספר הסופי משתנה משנה לשנה כי תאריכי החגים זזים. כדי לספור טווח תאריכים מסוים בדיוק, משתמשים ב[מחשבון ימי עבודה](https://mikeautomations.github.io/he/working-days-calculator/).
 

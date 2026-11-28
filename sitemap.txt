@@ -8,6 +8,7 @@ https://mikeautomations.github.io/en/invoice-payment-reminders/
 https://mikeautomations.github.io/en/limited-company-year-end-records/
 https://mikeautomations.github.io/en/missed-call-text-back-contractors/
 https://mikeautomations.github.io/en/missed-call-text-back-uk-rules-trades/
+https://mikeautomations.github.io/en/open-home-follow-up-real-estate-agents/
 https://mikeautomations.github.io/en/subcontractor-coi-tracking/
 https://mikeautomations.github.io/en/letting-agent-maintenance-requests/
 https://mikeautomations.github.io/en/law-firm-client-intake/
@@ -322,6 +323,7 @@ https://mikeautomations.github.io/en/purchase-order-generator/
 https://mikeautomations.github.io/en/delivery-note-maker/
 https://mikeautomations.github.io/en/work-order-maker/
 https://mikeautomations.github.io/en/timesheet-generator/
+https://mikeautomations.github.io/en/client-document-request-generator/
 https://mikeautomations.github.io/en/missed-call-text-generator/
 https://mikeautomations.github.io/en/nursery-waiting-list-template/
 https://mikeautomations.github.io/en/spa-consent-form-generator/
@@ -506,6 +508,9 @@ https://mikeautomations.github.io/he/website-form-to-google-sheets-notification/
 https://mikeautomations.github.io/he/customer-messages-spam-law/
 https://mikeautomations.github.io/he/revive-old-leads/
 https://mikeautomations.github.io/he/processes-to-automate-before-hiring/
+https://mikeautomations.github.io/he/invoice-types-difference/
+https://mikeautomations.github.io/he/reply-to-leads-fast/
+https://mikeautomations.github.io/he/working-days-in-a-year-israel/
 https://mikeautomations.github.io/he/guides/
 https://mikeautomations.github.io/he/about/
 https://mikeautomations.github.io/he/tools/
