@@ -1379,6 +1379,9 @@ New Zealand's Department of Internal Affairs enforces the Unsolicited Electronic
 ### How Mike Automations builds it
 A [free 15-minute call](https://mikeautomations.com/call/) about how your open homes run and where names get lost. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", for example "every attendee who signs in gets the thank-you within an hour, every reply of 1 reaches you as a call to make, and nobody without consent gets other listings". It's built on what you already use (your CRM or a spreadsheet, your email, your texting provider), so there's nothing new to learn. It goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it.
 
+### Free tool for follow-up wording
+The free [real estate follow-up message generator](https://mikeautomations.com/en/real-estate-follow-up-message-generator/) writes a five-message sequence for property enquiries, including a note to send after a showing.
+
 ### How do I automate open home follow-up?
 Replace the paper sign-in sheet with a QR code form that asks for consent, send a thank-you with one feedback question within an hour of closing, and let the answer decide the next step: a call, similar listings or nothing. Send one reminder to people who don't reply, then stop.
 
@@ -6183,7 +6186,7 @@ Every real conversation, pricing advice, offers and negotiation. The workflow se
 A [free 15-minute call](https://mikeautomations.com/call/) about where your leads come from and how you follow up today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your CRM or a spreadsheet, email, texts, your calendar and booking link), so you don't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, as set out in the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=real-estate-agent-lead-follow-up).
 
 ### Free tool: an instant reply to new leads
-The free [auto-reply message generator](https://mikeautomations.com/en/auto-reply-message-generator/) writes a reply for new enquiries, out-of-hours messages and busy periods, for email, WhatsApp or your website form.
+The free [auto-reply message generator](https://mikeautomations.com/en/auto-reply-message-generator/) writes a reply for new enquiries, out-of-hours messages and busy periods, for email, WhatsApp or your website form. The [real estate follow-up message generator](https://mikeautomations.com/en/real-estate-follow-up-message-generator/) writes the whole sequence after that first reply: day 2, day 5, a note after a showing and a closing message with an easy opt-out.
 
 ### How fast should a real estate agent reply to a new lead?
 As fast as you can, ideally within minutes, because the person is often asking several agents at once. An automated first reply gets a personal message out while you're busy, then hands the conversation to you.
@@ -6295,7 +6298,7 @@ Every piece of training, nutrition or injury advice. The workflow sends forms, c
 A [free 15-minute call](https://mikeautomations.com/call/) about how you book sessions and keep in touch with clients today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your booking app, a spreadsheet, Google or Microsoft Forms, email, texts or WhatsApp), so you don't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under a [simple pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=personal-trainer-client-check-ins).
 
 ### Free tools for trainers
-The free [hourly rate calculator](https://mikeautomations.com/en/hourly-rate-calculator/) works out what to charge per session, and the [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes session reminders.
+The free [hourly rate calculator](https://mikeautomations.com/en/hourly-rate-calculator/) works out what to charge per session, and the [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes session reminders. The [client check-in message generator](https://mikeautomations.com/en/client-check-in-message-generator/) writes a weekly check-in, a nudge after a missed one, a progress note, a renewal message and one for a client who has gone quiet.
 
 ### Can I use Google Forms or Microsoft Forms for check-ins?
 Yes. Either works. The workflow sends the link, notices who hasn't answered and collects the answers into one sheet or summary for you.
@@ -8179,7 +8182,7 @@ Your classes, your prices and every conversation about which plan suits someone.
 A [free 15-minute call](https://mikeautomations.com/call/) about how you sell intro offers and packs today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on the tools you already use (your booking or studio software's exports, a spreadsheet, email, texts or WhatsApp), so your team doesn't learn a new system. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under a [simple pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your studio first, [build your plan here](https://mikeautomations.com/en/plan/?g=fitness-studio-intro-offer-follow-up).
 
 ### Free tool: a WhatsApp chat link
-The free [WhatsApp link generator](https://mikeautomations.com/en/whatsapp-link-generator/) makes a chat link and website button with a ready message, so people can ask about the intro offer in one tap.
+The free [WhatsApp link generator](https://mikeautomations.com/en/whatsapp-link-generator/) makes a chat link and website button with a ready message, so people can ask about the intro offer in one tap. For messages after the intro session, the [client check-in message generator](https://mikeautomations.com/en/client-check-in-message-generator/) writes a check-in, a progress note and a renewal message.
 
 ### How do I turn intro offer clients into members?
 Help them come back for a second and third class in the first two weeks, because that is when the habit forms. Send a message after the first class, a nudge if nothing is booked within five days, and one email with the membership and pack options before the offer ends. Stop the moment they buy.

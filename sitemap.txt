@@ -330,6 +330,8 @@ https://mikeautomations.com/en/delivery-note-maker/
 https://mikeautomations.com/en/work-order-maker/
 https://mikeautomations.com/en/timesheet-generator/
 https://mikeautomations.com/en/probate-document-checklist/
+https://mikeautomations.com/en/real-estate-follow-up-message-generator/
+https://mikeautomations.com/en/client-check-in-message-generator/
 https://mikeautomations.com/en/short-term-rental-message-generator/
 https://mikeautomations.com/en/client-document-request-generator/
 https://mikeautomations.com/en/missed-call-text-generator/
@@ -561,6 +563,8 @@ https://mikeautomations.com/he/purchase-order/
 https://mikeautomations.com/he/delivery-note/
 https://mikeautomations.com/he/work-order/
 https://mikeautomations.com/he/timesheet/
+https://mikeautomations.com/he/lead-follow-up-messages/
+https://mikeautomations.com/he/client-check-in-messages/
 https://mikeautomations.com/he/guest-messages/
 https://mikeautomations.com/he/missed-call-text/
 https://mikeautomations.com/he/waiting-list/
