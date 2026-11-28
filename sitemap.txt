@@ -7,6 +7,7 @@ https://mikeautomations.github.io/en/bookkeeper-document-collection/
 https://mikeautomations.github.io/en/invoice-payment-reminders/
 https://mikeautomations.github.io/en/limited-company-year-end-records/
 https://mikeautomations.github.io/en/missed-call-text-back-contractors/
+https://mikeautomations.github.io/en/missed-call-text-back-uk-rules-trades/
 https://mikeautomations.github.io/en/subcontractor-coi-tracking/
 https://mikeautomations.github.io/en/letting-agent-maintenance-requests/
 https://mikeautomations.github.io/en/law-firm-client-intake/

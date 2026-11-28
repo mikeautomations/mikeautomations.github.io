@@ -1215,7 +1215,7 @@ The free [missed call text generator](https://mikeautomations.github.io/en/misse
 A text that goes to a caller automatically when you miss their call, saying you saw it and will get back to them. For a contractor on a job it catches the customer before they ring the next firm. It should be short, come from a named person, and stop when you reply.
 
 ### Does missed call text back work for UK tradespeople?
-Yes, the idea is the same. The registration rules on this page are for US business texting, so a UK business should ask its provider what sender registration and consent rules apply to it. Keep the message a reply to the customer's own call, not marketing.
+Yes, the idea is the same. The registration rules on this page are for US business texting, so a UK business should ask its provider what sender registration and consent rules apply to it. Keep the message a reply to the customer's own call, not marketing. The UK rules (PECR and UK GDPR) are set out in [missed call text back: UK rules](https://mikeautomations.github.io/en/missed-call-text-back-uk-rules-trades/).
 
 ### Will the texts sound like a robot?
 The wording is yours. You approve every message before it goes live. If AI drafts a reply to a customer, a person always approves it first.
@@ -1228,6 +1228,87 @@ It depends on the registry and the carriers, not on me, so I won't promise a dat
 
 ### Does it work with my field service software?
 It connects to the tools you already have where they allow it, so leads can go straight into your job list. Once an estimate is sent, the estimate follow-up workflow can take over.
+
+## Missed call text back in the UK: what PECR allows
+Source: https://mikeautomations.github.io/en/missed-call-text-back-uk-rules-trades/
+
+In the UK, a text that only answers someone's missed call is usually a service message, so PECR's consent rule for marketing texts doesn't apply. Add an offer, a discount or a sales pitch and the ICO treats it as direct marketing, which needs consent or the soft opt-in, your business name and a way to opt out. The caller's number is personal data, so UK GDPR applies as well.
+
+Missed call text back is simple: you can't answer while you're on a job, so the caller gets a text saying you saw the call and will ring back. The rules question comes up because UK texting law is about marketing, and it's easy to slip from a helpful reply into a sales message without noticing. This page sets out the UK rules for the text and for what you send afterwards. The workflow itself, and the US registration rules, are on [missed call text back for contractors](https://mikeautomations.github.io/en/missed-call-text-back-contractors/). This is general information, not legal advice.
+
+### Service message or marketing: the line that matters
+The Privacy and Electronic Communications Regulations (PECR) treat a text message as "electronic mail", and regulation 22 limits unsolicited direct marketing sent that way to individuals. The ICO's guidance on identifying direct marketing says messages sent for administrative or customer service purposes, with no advertising or promotion in them, are service messages, and PECR's marketing rules don't apply to them. It also says that if a service message contains any marketing, even when that isn't its main purpose, the whole message counts as direct marketing. A logo or your business name on its own doesn't. So the test for every text you send is what is in it, not why you meant to send it.
+| Text | Usually | Why |
+| --- | --- | --- |
+| "Sorry we missed your call, we're on a job. What do you need help with?" | Service message | It answers the caller's own contact and promotes nothing |
+| "Here's the link to pick a time for us to come and look" | Service message | It does what the caller asked for: booking the visit |
+| "Sorry we missed you. 10% off boiler services this month!" | Direct marketing | The offer makes the whole text marketing |
+| "Still need a hand? We also fit EV chargers and solar" | Direct marketing | It promotes services the caller didn't ask about |
+| A text weeks later to people who called but never booked | Direct marketing | It's no longer a reply; it's a reminder to buy |
+
+### When PECR's marketing rules apply
+If a text is direct marketing and it goes to an individual, regulation 22 says you need their consent first, unless the soft opt-in applies. Individuals include sole traders and some partnerships, which matters for trades because many of your callers are other small firms. The ICO's guidance says the email and text rules in regulation 22 don't cover corporate subscribers such as limited companies, but regulation 23 still applies to every marketing text: you must not hide who is sending it, and you must give a valid address the person can use to ask you to stop.
+- Consent means the person agreed to marketing texts from you, in a clear and specific way, before you send them
+- A missed call is not consent to marketing. The caller wanted help with a job, not offers
+- Every marketing text names your business and gives a simple way to stop, such as "Reply STOP to opt out"
+- When someone opts out, they get no more marketing texts from you. Service messages about a job they booked can carry on
+
+### The soft opt-in: marketing to people who asked for a quote
+The soft opt-in in regulation 22(3) lets a business send marketing texts without separate consent, but only when all three conditions are met. The ICO stresses that it doesn't cover bought-in lists or people who have never dealt with you. For a tradesperson, it can cover a customer you quoted for, if you gave them the chance to say no at the time.
+1. You got their number in the course of a sale, or negotiations for a sale, of your product or service. A caller you quoted for or did a job for can count; a caller who only asked for directions doesn't.
+2. The marketing is about your own similar products and services. A boiler service reminder to a boiler customer fits; a stranger's offer doesn't.
+3. You gave them a simple way to refuse marketing when you collected the number, and you give it again in every marketing message. If the first text didn't offer an opt-out, add it before any follow-up marketing goes out.
+
+### Rules to build into the text-back
+- Keep the first text a reply: who you are, that you saw the call, what you need to know about the job
+- No offers, discounts or other services in any automatic reply, so it stays a service message
+- Send from a number that identifies your business, and sign the text with a name
+- Stop the automatic texts the moment you call back or the caller replies
+- Keep marketing in a separate list, only for people who gave consent or meet the soft opt-in, with an opt-out in every text
+- Record each opt-out the day it arrives, and check that list before any marketing goes out
+
+### UK GDPR: the caller's number is personal data
+PECR covers how you send texts. The UK GDPR covers the data itself. A phone number linked to a name, an address or a job is personal data, so you need a lawful basis for keeping it (usually taking steps towards a contract the caller asked for), a privacy notice that says what you do with it, and a sensible retention period, for example deleting callers who never booked after a set time. If a texting or software company stores the numbers for you, they act as your processor and you need a written contract with them under Article 28. Our [UK GDPR checklist for automating client data](https://mikeautomations.github.io/en/blog/gdpr-checklist-automating-client-data/) covers each step.
+
+### What happens if you get it wrong
+The ICO enforces PECR and can fine businesses that send marketing texts without consent. The Data (Use and Access) Act 2025 gave the ICO power to fine up to £17.5 million or 4% of global turnover under PECR. Small firms rarely face numbers like that, but complaints to the ICO, and customers blocking your number, are real costs. A text-back that stays a plain reply avoids both.
+
+### Texts you can copy
+A service reply, and a separate marketing text for people who said yes (edit the wording; you approve each one before it goes live):
+```
+1. Automatic reply to a missed call (service message, no offers):
+Hi, it's [Name] at [Business]. Sorry I missed your call, I'm on a job. What do you need help with, and what's the postcode? I'll ring you back by [time].
+
+2. After they reply (still a service message):
+Thanks. You can pick a time for me to come and look here: [booking link]. If it's urgent, reply URGENT and I'll call as soon as I can.
+
+3. Marketing, only for people with consent or the soft opt-in:
+Hi [first name], it's [Business]. Your boiler was serviced in [month] last year, so it's due again. Reply BOOK and I'll send some times. Reply STOP to opt out of these reminders.
+```
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.github.io/call/) about how calls come in today and what you send now. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", for example "every missed call gets a service-only text within a minute and lands in the lead list, and marketing texts only go to people on the consent list". It's built on what you already use (your business phone line, calendar and a spreadsheet or your job software), so there's nothing new to learn. It goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.github.io/en/pricing/), and you pay once it's running and you're happy with it. The wording of every message is yours, and anything AI drafts is approved by a person before it goes out.
+
+### Write the reply text in a minute
+The free [auto-reply message generator](https://mikeautomations.github.io/en/auto-reply-message-generator/) writes a short reply for missed calls and messages. Before you text clients about documents or appointments, read [text or WhatsApp clients for documents](https://mikeautomations.github.io/en/blog/text-or-whatsapp-clients-for-documents/) for the same service-message rules in another setting.
+
+### Is missed call text back legal in the UK?
+Yes, as long as the text only answers the call. The ICO's guidance says administrative and customer service messages with no promotion in them are not direct marketing, so PECR's consent rule for marketing texts doesn't apply. Once a text includes an offer or promotes other services, it's marketing and the consent or soft opt-in rules apply.
+
+### Do I need consent to text back a missed call?
+Not for a plain reply that helps the caller with what they rang about. You do need consent, or the soft opt-in, for any marketing text to an individual, and a missed call on its own doesn't give you either.
+
+### Do I need to add "Reply STOP" to a service text?
+PECR only requires an opt-out in marketing texts. Adding "Reply STOP" to the automatic reply does no harm, and it means the person's choice is recorded from the first message if you ever send them marketing later.
+
+### Do the rules apply if the caller is another business?
+Regulation 22's consent rule covers individual subscribers, which includes sole traders and some partnerships. It doesn't cover corporate subscribers such as limited companies, but regulation 23 still requires every marketing text to say who it's from and give a way to opt out. If you can't tell which kind of caller it is, treat them as an individual.
+
+### Can I follow up callers who never booked?
+One follow-up the same day that helps them book the job they called about is still a reply. Texts weeks later reminding them to buy are marketing, so send them only to people who gave consent or meet the soft opt-in conditions.
+
+### Do the US 10DLC rules apply in the UK?
+No. A2P 10DLC is a US carrier registration system for texts to US numbers. In the UK the rules are PECR and the UK GDPR. Your texting provider may still have its own sender checks, so ask them what they need before you go live.
 
 ## Subcontractor COI tracking for general contractors, without the spreadsheet
 Source: https://mikeautomations.github.io/en/subcontractor-coi-tracking/
@@ -19959,7 +20040,7 @@ Meta's developer pricing page says the Platform has charged per message since 1 
 - Opt-in. The WhatsApp Business Messaging Policy says you may only message people who have given you opt-in permission to receive messages from you, and that you must respect any request to stop, on or off WhatsApp.
 - A route to a person. The same policy allows automation, but says businesses must have "prompt, clear, and direct escalation paths" to a human, such as a handover in the chat, phone or email.
 - AI chatbots. The Meta Terms for WhatsApp Business Platform (section 4.7) bar providers whose main product is AI, such as a general-purpose chatbot, from using the Platform. An AI feature that is incidental to your own business, like drafting a reply to a booking question, is outside that ban, but Meta decides what counts as primary. Keep AI to drafts a person approves; see [ChatGPT for small business admin](https://mikeautomations.github.io/en/blog/chatgpt-for-small-business-admin/).
-- Data. Customer names, numbers and chat history are personal data under UK GDPR and similar laws. Our [GDPR checklist for automating client data](https://mikeautomations.github.io/en/blog/gdpr-checklist-automating-client-data/) covers what to record before you connect anything.
+- Data. Customer names, numbers and chat history are personal data under UK GDPR and similar laws. Our [GDPR checklist for automating client data](https://mikeautomations.github.io/en/blog/gdpr-checklist-automating-client-data/) covers what to record before you connect anything. For UK texts, the line between a service message and marketing is explained in [missed call text back: UK rules](https://mikeautomations.github.io/en/missed-call-text-back-uk-rules-trades/).
 
 ### Can you keep the app and use the API on the same number?
 Yes, in most cases. Meta calls it onboarding WhatsApp Business app users, and providers often call it coexistence. You keep using the app on your phone, and the same number is connected to the Platform through a provider. Meta's developer guide says the last 6 months of individual chats and your contacts with a WhatsApp number can be synchronised, as long as you do it within 24 hours of connecting.
