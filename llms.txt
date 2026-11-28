@@ -597,6 +597,8 @@ The Hebrew site serves businesses in Israel, in shekels: יצירת פעולות
 - [חשבונית עסקה, חשבונית מס וחשבונית מס קבלה](https://mikeautomations.com/he/invoice-types-difference/): מה ההבדל בין חשבונית עסקה, חשבונית מס, קבלה וחשבונית מס קבלה, מי מוציא מה, דוגמה להמחשה, ומה בוחרים לפני ואחרי תשלום.
 - [מענה ללידים: מה שולחים ומתי](https://mikeautomations.com/he/reply-to-leads-fast/): מענה ללידים לפי ערוץ: טופס, וואטסאפ, שיחה שלא נענתה, פייסבוק ומייל. תבניות מוכנות, לוח זמנים למעקב, ומה לא לשלוח.
 - [כמה ימי עבודה יש בשנה](https://mikeautomations.com/he/working-days-in-a-year-israel/): כמה ימי עבודה יש בשנה בישראל, איך סופרים ימי עסקים לפי שבוע של 5 או 6 ימים, מה עושים עם חגים, ואיך מחשבים תאריך יעד, שוטף+30 ושכר יומי.
+- [דוגמאות לאוטומציות לעסקים](https://mikeautomations.com/he/business-automation-examples/): דוגמאות לאוטומציות לעסקים לפי תחום: מתווך, קליניקה, רואה חשבון, קבלן, צלם ועוד. מה מתחיל, מה קורה, מי מאשר ומה נשאר ידני.
+- [כלים לאוטומציה לעסק](https://mikeautomations.com/he/business-automation-tools/): כלים לאוטומציה לעסק קטן לפי משימה: מה כבר יש לכם בחינם, מתי צריך Make או Zapier, תוכנת חשבוניות, CRM, וואטסאפ, בינה מלאכותית, ושאלות לפני שבוחרים.
 
 ## Optional
 - [Terms](https://mikeautomations.com/en/terms/)
