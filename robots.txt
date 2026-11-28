@@ -37,8 +37,8 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://mikeautomations.github.io/sitemap.xml
-Sitemap: https://mikeautomations.github.io/sitemap_index.xml
-Sitemap: https://mikeautomations.github.io/sitemap-all.xml
-Sitemap: https://mikeautomations.github.io/sitemap.txt
-Sitemap: https://mikeautomations.github.io/en/feed.xml
+Sitemap: https://mikeautomations.com/sitemap.xml
+Sitemap: https://mikeautomations.com/sitemap_index.xml
+Sitemap: https://mikeautomations.com/sitemap-all.xml
+Sitemap: https://mikeautomations.com/sitemap.txt
+Sitemap: https://mikeautomations.com/en/feed.xml
