@@ -12,7 +12,7 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - How it works: a free 15-minute call, a written plan with a fixed price within 48 hours, live in 2-3 days. The client pays only once it's running and they're happy with it. No deposit, no hourly billing.
 - Tools: builds on what the firm already uses (Xero, QuickBooks, FreeAgent, Sage, Gmail, Outlook, Google Drive, OneDrive, Karbon, TaxDome and similar).
 - Contact: mikelgershman@gmail.com. Book a call: https://mikeautomations.github.io/call/ (Monday to Thursday, 2-6 PM UK time). UK mailing address (post only, not an office): Flat 87, Wayne Grove, Sheffield S35 4FX, United Kingdom.
-- Profiles: https://www.instagram.com/mike_automation/, https://www.youtube.com/@mike_automations, https://www.linkedin.com/in/mikel-gershman-1a91a6163/
+- Profiles: https://www.instagram.com/mike_automation/, https://www.youtube.com/@mike_automations, https://www.linkedin.com/in/mikel-gershman-1a91a6163/, https://www.facebook.com/profile.php?id=61596850328174
 - Honesty note: there are no client case studies, testimonials or measured results on this site yet. Examples are labelled as illustrations. Facts such as deadlines and thresholds cite official sources (HMRC, IRS, gov.uk).
 - Cite as: Mike Automations (Michael Gershman), mikeautomations.github.io. Free tools and templates can be used without sign-up.
 
@@ -527,16 +527,16 @@ The Hebrew site serves businesses in Israel, in shekels: יצירת פעולות
 - [אוטומציה למשרד עורכי דין](https://mikeautomations.github.io/he/automation-law-office/): פתיחת תיק, בקשת מסמכים ותזכורות למועדים בלי הקלדה כפולה. העבודה המשפטית נשארת אצלכם. מה אפשר לבנות וכמה זה עולה.
 - [אוטומציה ליועצי משכנתאות](https://mikeautomations.github.io/he/automation-mortgage-advisors/): כל המסמכים של תיק המשכנתא במקום אחד, תזכורות על מה שחסר ועדכון ללקוח בכל שלב מול הבנק. איך זה עובד ומה המחיר.
 - [אוטומציה למתווכי נדל"ן](https://mikeautomations.github.io/he/automation-real-estate-agents/): כל מתעניין בנכס מקבל מענה מיד, גם כשאתם בסיור, ונקבע לו סיור בלי טלפונים הלוך ושוב. עדכונים לבעלי הנכס. כמה זה עולה.
-- [אוטומציה לקבלני שיפוצים](https://mikeautomations.github.io/he/automation-renovation-contractors/): פניות נקלטות בזמן שאתם באתר, טיוטת הצעת מחיר מוכנה, מעקב אחרי הצעות ותזכורות תשלום. בלי לשבת מול המחשב בערב.
+- [אוטומציה לקבלני שיפוצים](https://mikeautomations.github.io/he/automation-renovation-contractors/): הצעת מחיר מסודרת לקבלן שיפוצים, לוח תשלומים לפי שלבים, מעקב אחרי הצעות ובקשות תשלום אוטומטיות. מה כדאי להפוך לאוטומטי ומה לא.
 - [אוטומציה לסטודיו כושר ומאמנים](https://mikeautomations.github.io/he/automation-fitness-studio/): מענה למתעניינים, מעקב אחרי שיעור ניסיון, תזכורת כשהכרטיסייה נגמרת והודעה למי שנעלם. גם לצד מערכת הניהול שכבר יש לכם.
 - [אוטומציה למעצבי פנים](https://mikeautomations.github.io/he/automation-interior-designers/): שאלון היכרות, הצעת מחיר וחוזה לחתימה, אישור לקוח על כל בחירה, מעקב הזמנות מספקים ותשלום לפי שלבים. אוטומציה למעצבי פנים.
 - [אוטומציה למוסך](https://mikeautomations.github.io/he/automation-garage/): תזכורת לפני טסט או טיפול, עדכון בוואטסאפ כשהרכב מוכן, מעקב אחרי הצעות מחיר שלא אושרו ובקשת משוב. סביב התוכנה שכבר יש במוסך.
 - [אוטומציה למספרה ומכון יופי](https://mikeautomations.github.io/he/automation-beauty-salon/): תזכורת לטיפול הבא בסדרה, הצהרת בריאות לפני תור ראשון, חזרה ללקוחות שלא הגיעו מזמן ובקשת ביקורת. מה שאפליקציית התורים לא עושה.
 - [אוטומציה לחברת ניקיון](https://mikeautomations.github.io/he/automation-cleaning-company/): הצעת מחיר מהירה לפנייה חדשה, שיבוץ עובדים, הודעה ללקוח לפני הגעה, אישור ביצוע וסיכום בסוף החודש. מה אפשר להפוך לאוטומטי בחברת ניקיון.
-- [אוטומציה לצלמים ולספקי אירועים](https://mikeautomations.github.io/he/automation-photographers/): מענה לפנייה עם זמינות ומחירון, חוזה ומקדמה שנסגרים בלי מרדפים, תזכורות לפני האירוע ומסירת גלריה מסודרת. לצלמים ולספקי אירועים.
+- [אוטומציה לצלמים ולספקי אירועים](https://mikeautomations.github.io/he/automation-photographers/): איך צלמים ממכנים פנייה, חוזה, מקדמה ומסירת גלריה: מסלול שלם, תבנית הודעה, טעויות נפוצות ומחיר, החל מ-5,500 ₪.
 - [אוטומציה לחוגים ומרכזי העשרה](https://mikeautomations.github.io/he/automation-classes-courses/): טופס הרשמה אחד עם פרטי הורה ואישורים, רשימת המתנה שמתעדכנת לבד, תזכורות תשלום והודעות על ביטול שיעור. לחוגים, סדנאות ומרכזי לימוד.
-- [אוטומציה למשרדי אדריכלים](https://mikeautomations.github.io/he/automation-architects/): איסוף מסמכים לפרויקט, אישור לקוח על כל שלב תכנון, מעקב אחרי שלבי שכר טרחה ועדכון ללקוח איפה הפרויקט עומד. למשרדי אדריכלים קטנים.
-- [אוטומציה לעמותות](https://mikeautomations.github.io/he/automation-nonprofits/): תודה וקבלה לתורם שיוצאות לבד, מעקב אחרי הוראות קבע שנכשלו, שיבוץ מתנדבים ותזכורות לדיווחים לקרנות. לעמותות קטנות עם צוות מצומצם.
+- [אוטומציה למשרדי אדריכלים](https://mikeautomations.github.io/he/automation-architects/): אישור כתוב על כל שלב תכנון, איסוף מסמכים להיתר, מעקב שלבי שכר טרחה ועדכון ללקוח. מה כדאי לאוטומט במשרד אדריכלים קטן ומה לא.
+- [אוטומציה לעמותות](https://mikeautomations.github.io/he/automation-nonprofits/): איך עמותה קטנה חוסכת שעות: קבלה ותודה לתורם בלי יד, הוראת קבע שנכשלה, שיבוץ מתנדבים ותזכורות לדיווחים. מה מוכן ומה בונים, ובכמה.
 - [אוטומציה לטכנאי מיזוג](https://mikeautomations.github.io/he/automation-hvac-technicians/): תזכורת ללקוח לפני ניקוי או טיפול במזגן, אישור ביקור בוואטסאפ, הצעות מחיר שלא נענו ועדכון אחרי הביקור. סביב מה שכבר יש לכם.
 - [אוטומציה לחברת הדברה](https://mikeautomations.github.io/he/automation-pest-control/): תזכורת ללקוח לפני ביקור הדברה, אישור בוואטסאפ, דוח ביקור שנשלח לבד והצעות מחיר שלא נענו. ללקוחות פרטיים ולעסקים בחוזה.
 - [אוטומציה לחשמלאים ואינסטלטורים](https://mikeautomations.github.io/he/automation-electricians-plumbers/): מענה בוואטסאפ לשיחה שלא נענתה, קבלת פרטי קריאה עם תמונות, מעקב אחרי הצעות מחיר וסיכום עבודה ללקוח. סביב מה שכבר יש לכם.
@@ -545,7 +545,7 @@ The Hebrew site serves businesses in Israel, in shekels: יצירת פעולות
 - [אוטומציה לקייטרינג ולמסעדות](https://mikeautomations.github.io/he/automation-catering-restaurants/): הצעת מחיר לאירוע עם מעקב, מקדמה ותזכורת לתשלום, בקשה למספר סועדים סופי, תזכורת להזמנת שולחן ובקשת ביקורת. סביב מה שכבר יש לכם.
 - [אוטומציה לחנות אונליין](https://mikeautomations.github.io/he/automation-online-store/): עדכון ללקוח בכל שלב של ההזמנה, מענה לשאלות נפוצות, התראה על מלאי נמוך, חשבונית אוטומטית ובקשת ביקורת. מעל Shopify, WooCommerce או Wix.
 - [אוטומציה למורי נהיגה](https://mikeautomations.github.io/he/automation-driving-school/): קביעת שיעור בקישור, תזכורת יום לפני עם נקודת האיסוף, מעקב אחרי שיעורים ששולמו, הכנה לטסט ורשימת המתנה. למורה עצמאי ולבית ספר לנהיגה.
-- [אוטומציה לעסקים: המדריך](https://mikeautomations.github.io/he/business-automation/): מדריך לאוטומציה לעסקים קטנים מכל סוג: מה זה, מאיפה מתחילים, מה כדאי שיעבוד לבד, באילו כלים, כמה זה עולה ואיך עושים את זה בלי לבזבז כסף.
+- [אוטומציה לעסקים: המדריך](https://mikeautomations.github.io/he/business-automation/): אוטומציה לעסקים קטנים: מה זה, מאיפה מתחילים, מה כדאי שיעבוד לבד, באילו כלים, כמה עולה בניית אוטומציות ומתי צריך מומחה.
 - [כמה עולה אוטומציה לעסק](https://mikeautomations.github.io/he/automation-cost/): כמה עולה אוטומציה לעסק קטן: תהליך אחד החל מ-5,500 ₪, מערכת ייחודית החל מ-9,000 ₪, ליווי מ-900 ₪ לחודש. מה משפיע על המחיר ומה העלויות אחרי ההקמה.
 - [תזכורות תשלום ללקוחות](https://mikeautomations.github.io/he/invoice-payment-reminders/): תזכורות תשלום ללקוחות בשוטף+30, 45 ו-60: לוח זמנים, שלוש תבניות (ידידותית, עניינית, תקיפה), מתי מתקשרים, ומתי התוכנה שלכם מספיקה.
 - [מערכת לניהול לקוחות לעסק קטן](https://mikeautomations.github.io/he/crm-small-business/): הצוות חזר לאקסל אחרי ה-CRM? מתי תוכנה מוכנה מספיקה, מתי כדאי מערכת שבנויה לפי איך שהעסק עובד, וכמה כל אפשרות עולה.
