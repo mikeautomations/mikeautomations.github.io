@@ -716,7 +716,7 @@ Several of the best-known figures here are old or come from vendors. They are in
 You are welcome to quote any figure here. Please cite the original source linked in the entry, and link to this page if it helped you find it. A suggested citation:
 Suggested citation:
 ```
-Gershman, M. (2026). Small business automation statistics 2026. Mike Automations. https://mikeautomations.github.io/en/small-business-automation-statistics/ (compiled 28 November 2026; 45 statistics from 38 linked sources).
+Gershman, M. (2026). Small business automation statistics 2026. Mike Automations. https://mikeautomations.com/en/small-business-automation-statistics/ (compiled 28 November 2026; 45 statistics from 38 linked sources).
 ```
 
 ### How this page was compiled

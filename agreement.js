@@ -168,7 +168,7 @@
     const h = document.createElement("h3"); h.className = "agr-doc-title"; h.id = "agr-doc-title";
     h.textContent = "Workflow automation agreement" + (S.client ? ": " + S.client : "");
     const meta = document.createElement("p"); meta.className = "lx-fine";
-    meta.textContent = "Prepared from the template at mikeautomations.github.io/en/agreement/. Date: " + today + ".";
+    meta.textContent = "Prepared from the template at mikeautomations.com/en/agreement/. Date: " + today + ".";
     nodes.push(note, h, meta);
     for (const c of D.clauses) {
       const box = document.createElement("div"); box.className = "agr-clause";

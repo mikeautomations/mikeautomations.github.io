@@ -301,7 +301,7 @@
    * UIDs come from the deadline and its date, so downloading again updates the same events.
    * `stamp` is the DTSTAMP in UTC, e.g. "20261112T090000Z".
    */
-  function toIcs(events, stamp, source = "https://mikeautomations.github.io/en/1099-checker/") {
+  function toIcs(events, stamp, source = "https://mikeautomations.com/en/1099-checker/") {
     const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Mike Automations//1099 checker//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
     for (const e of events) {
       const uid = `${hash(["1099", e.id, e.regular].join("|"))}@mikeautomations.github.io`;

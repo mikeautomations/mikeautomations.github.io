@@ -212,7 +212,7 @@
     return out.join("\r\n ");
   }
 
-  function toIcs(results, stamp, source = "https://mikeautomations.github.io/en/company-deadlines/") {
+  function toIcs(results, stamp, source = "https://mikeautomations.com/en/company-deadlines/") {
     const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Mike Automations//Company deadlines//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
     for (const r of results) {
       for (const e of r.events) {
