@@ -19546,6 +19546,191 @@ No. It tells the office manager who is due and when, so one class can cover seve
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Chiropractic care plan reminders: notice who stopped booking before they're gone
+Source: https://mikeautomations.com/en/chiropractic-care-plan-and-re-exam-reminders/
+
+Chiropractic care plan reminders work when your schedule is checked every day for patients who still have visits left in their plan but no next appointment. A simple workflow texts them a booking link a few days after their last visit, reminds re-exams before they're due, and gives the front desk a short call list for anyone who doesn't reply. The doctor still decides the care plan, and nothing clinical is sent automatically.
+
+A patient agrees to a plan of visits, comes for a few, feels a bit better and stops booking. Nobody notices until weeks later, when the gap shows up on a report, if anyone runs it. Re-exams slip the same way. The front desk is busy with the people in the room, not the ones who quietly didn't come back. The data is already in your practice software. A daily check that turns it into a short list and one friendly text keeps those patients from falling through the cracks.
+
+### Where chiropractic patients slip away
+- A patient cancels, says they'll rebook, and doesn't
+- Visits left in the plan, but no future appointment on the schedule
+- Re-exams due after a set number of visits that nobody books ahead
+- Patients who finished a plan and were told to come back for maintenance
+- Reactivation lists run once a quarter, when it's already been months
+- Reminders sent to every patient alike, so the important ones get lost
+
+### What the workflow checks each day
+It reads your schedule and patient list, either through your practice software's export or connection, or from a shared sheet the front desk keeps. It doesn't change the plan or the notes; it only looks for gaps.
+| Check | What happens |
+| --- | --- |
+| Visits left in the plan, no next appointment | A booking text two to three days after the last visit |
+| Cancelled, not rebooked | A short "want to pick a new time?" text |
+| Re-exam due within two weeks | A reminder with re-exam times |
+| Plan finished, maintenance agreed | A check-in at the interval the doctor set |
+| No reply after two messages | The patient goes on the front desk call list |
+
+### A text you can copy
+Text to a patient with visits left (edit the words in brackets):
+```
+Hi [first name], it's [name] at [practice]. We noticed you don't have your next visit booked yet. You can pick a time here: [booking link]. Or reply with a day that suits you and we'll find a slot. If you'd like to talk to Dr. [name] about your plan first, just reply CALL.
+```
+
+### How the workflow runs
+1. Each evening it checks the next day's schedule and the patient list for gaps.
+2. Patients with visits left and nothing booked get one text with your booking link.
+3. Re-exams due soon get a reminder with times, and booked re-exams get a reminder the day before.
+4. If there's no reply after a second message, the patient goes on a short call list for the front desk.
+5. Anyone who books, replies STOP or says they're done leaves the sequence straight away.
+6. Questions about pain, symptoms or the plan go to a person. If AI drafts a reply, a person reads and approves it before it's sent.
+
+### What stays with you
+The exam, the care plan and every clinical decision, including whether a patient needs more visits. The workflow doesn't decide care; it notices gaps and sends friendly, non-clinical reminders that your team wrote and approved. Your team also decides what goes in texts, so nothing sensitive is shared. For a similar flow in physio clinics, see [physio rebooking reminders](https://mikeautomations.com/en/physio-rebooking-reminders/). For new patient forms, see [physio clinic patient intake forms](https://mikeautomations.com/en/physio-clinic-patient-intake-forms/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your practice software, how you book today and who works the front desk. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your practice software where it allows an export or connection, your booking link, text and email), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your software's own recall feature already does this and your team uses it, you don't need this, and we'll say so on the call.
+
+### Free tools for chiropractic reminders
+The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes the booking and re-exam texts, and the [QR code generator](https://mikeautomations.com/en/qr-code-generator/) puts your booking link on the front desk counter.
+
+### Does it decide how many visits a patient needs?
+No. The doctor sets the plan. The workflow only reads how many visits are left and whether the next one is booked.
+
+### Will patients get lots of texts?
+No. Two messages at most for each gap, then a person calls. Anyone who books or replies STOP leaves the sequence.
+
+### Does it work with our practice software?
+Usually, through an export, a connection where the software allows it, or a shared sheet. We check on the call before you commit to anything.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Notary signing agent confirmations: every signing confirmed, nothing chased by hand
+Source: https://mikeautomations.com/en/notary-signing-agent-appointment-confirmations/
+
+Notary signing agent appointment confirmations work when every new order starts the same short sequence. A simple workflow texts or emails the signer to confirm the time, place and names on the documents, checks that the documents have arrived, reminds the signer the day before about ID and who must attend, and sends the hiring company a status update when it's done. You still check ID, complete every notarial act and ship the package.
+
+Orders come in from title companies, signing services and lenders, often for the next day. Each one needs the same calls and texts: confirm the time with the signer, check the address, make sure every borrower will be there with ID, chase the documents, and tell the company it's confirmed. Doing that by hand between signings is how a wrong address or a missing co-signer gets missed. A short, consistent sequence does the routine part and leaves the exceptions to you.
+
+### Where signings go wrong
+- The signer wasn't told the time changed, or never confirmed it
+- A co-borrower or spouse who must sign isn't planning to be there
+- Names on the ID don't match the names on the documents
+- Documents arrive late, or not at all, and nobody notices until the evening before
+- The hiring company asks for an update you meant to send
+- Details live across emails, texts and a calendar, so one order gets missed
+
+### What the workflow keeps for each order
+One row per signing, in a sheet or the scheduling tool you already use. Orders can be added from the company's email or by you in one form.
+| Field | Why it matters |
+| --- | --- |
+| Hiring company, contact and order number | Updates go to the right person |
+| Signers' names, phone and email | Every signer is confirmed, not just one |
+| Date, time and address | What the signer confirms |
+| Documents received: yes or no | You know before the evening if they're missing |
+| Status: confirmed, docs in, signed, shipped | The company gets the update without asking |
+
+### A confirmation you can copy
+Text to a signer (edit the words in brackets):
+```
+Hi [first name], this is [name], the notary for your [loan signing / closing] with [company]. I have you down for [day] at [time] at [address]. Please reply YES to confirm, or reply with a better time.
+
+All signers named on the loan need to be there: [names]. Each person should have a current government-issued photo ID with their name as it appears on the documents.
+```
+
+### How the workflow runs
+1. A new order goes into the list from the company's email or your form.
+2. The signer gets a confirmation text and email straight away, with the time, address and who must attend.
+3. When they reply YES, the order is marked confirmed and the hiring company gets a short update.
+4. If documents haven't arrived by the time you set, you get an alert so you can ask the company.
+5. The day before, the signer gets a reminder about ID and the people who need to be there.
+6. After the signing, you mark it signed and shipped, and the company gets the update and tracking number. Any reply you didn't expect comes to you. If AI drafts a reply, you read and approve it before it's sent.
+
+### What stays with you
+Checking ID, deciding whether you can notarize, every notarial act, your journal and the package. The workflow doesn't give legal advice or explain the loan documents; questions about the loan go to the lender or title company. It handles confirmations and updates so they're never forgotten. For other closing deadlines, see [real estate contract contingency deadline tracking](https://mikeautomations.com/en/real-estate-contract-contingency-deadline-tracking/). For document chasing before a loan, see [mortgage broker document collection](https://mikeautomations.com/en/mortgage-broker-document-collection/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how orders reach you and what the companies you work with ask for. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (email, your calendar, text and a sheet or your scheduling tool), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If the signing platforms you work through already handle confirmations the way you want, you don't need this, and we'll say so on the call.
+
+### Free tools for signing agents
+The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes the confirmation and day-before texts, and the [invoice generator](https://mikeautomations.com/en/free-invoice-generator/) makes the invoice for each signing.
+
+### Does it check the signer's ID?
+No. You check ID in person and decide whether you can notarize. The reminder only tells signers what to bring.
+
+### Can it read orders from signing services?
+Often, if the order arrives by email in a regular format. If not, you add it in one short form on your phone.
+
+### Will it answer signers' questions about the loan?
+No. Loan questions go to the lender or title company. Other replies come to you, and anything AI drafts is approved by you before it's sent.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Elevator certificate reminders: book the inspection before the certificate expires
+Source: https://mikeautomations.com/en/elevator-certificate-of-operation-renewal-reminders/
+
+Elevator inspection and certificate of operation reminders work when every elevator in your portfolio has its expiration date and inspection due date on one list. A simple workflow reminds the person responsible well before each date, asks the elevator contractor or inspector for a visit, tracks any violations to be fixed, and files the new certificate when it arrives. Your local authority's rules set the dates; the workflow only follows them.
+
+Each building has one or more elevators, and each one has its own certificate of operation and inspection date. The rules and renewal notices differ by state and city, and notices often go to an old address or a former manager. When a certificate lapses, you can face late fees or an elevator taken out of service, with tenants asking why. The dates are already on your certificates and inspection reports. A reminder built from them, months ahead, keeps the renewal on your schedule instead of the authority's.
+
+### Why elevator certificates lapse
+- Expiration dates differ by building, city and state
+- Renewal notices go to a former owner, manager or email address
+- The inspection must be booked with a contractor or inspector who is busy too
+- Violations found at inspection need fixing and proof sent back
+- Fees are paid, but the new certificate isn't posted or filed
+- A new building joins the portfolio and its dates never make the list
+
+### What the workflow keeps for each elevator
+One row per elevator, grouped by building. The dates come from your certificate, the last inspection report and your local authority's rules, which differ by place. Check your state or city's requirements; the workflow follows the dates you enter and doesn't set them.
+| Field | Why it matters |
+| --- | --- |
+| Building, elevator ID and state or city number | Matches the authority's records |
+| Certificate expiration date | When the reminders start |
+| Last inspection and next due date | Inspection is booked in time |
+| Elevator contractor or inspector and contact | Who gets asked for a visit |
+| Open violations and fix-by date | Nothing found at inspection is left open |
+| Status: reminded, booked, inspected, renewed, filed | You see what's open across the portfolio |
+
+### A reminder you can copy
+Email to the elevator contractor (edit the words in brackets):
+```
+Hi [first name], it's [name] from [company]. The certificate of operation for [building], elevator [ID], expires on [date], and the annual inspection is due before then. Could you let us know two dates in the next [number] weeks when you can do the inspection and any required tests?
+
+The last report listed [violations or "no open items"]. If anything else needs doing before the inspection, please tell us so we can approve it in time.
+```
+
+### How the workflow runs
+1. Every elevator and its dates go on one list, from your certificates and reports.
+2. A few months before each expiration date, the property manager gets a reminder and the contractor gets a request for inspection dates.
+3. When a date is agreed, it goes in the calendar and the building's site contact gets a note about access.
+4. After the inspection, any violations are listed with fix-by dates and followed up until they're closed.
+5. When the fee is paid and the new certificate arrives, it's saved to the building's folder and the dates roll forward.
+6. If a date gets close with nothing booked, the reminder goes to the manager's boss. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+Knowing your local rules, choosing the contractor, approving repairs and paying fees. The workflow doesn't inspect anything or decide whether an elevator is safe; licensed inspectors and contractors do. It makes sure dates are seen in time and paperwork is filed. For UK lifting equipment, see [LOLER thorough examination reminders](https://mikeautomations.com/en/loler-thorough-examination-reminders/). For another building system, see [fire sprinkler inspection reminders](https://mikeautomations.com/en/fire-sprinkler-inspection-reminders/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your buildings, where the certificates live today and who books inspections. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (a spreadsheet, email, your calendar and shared folders), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your property software already tracks these dates and your team acts on it, you don't need this, and we'll say so on the call.
+
+### Free tools for building compliance
+The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes the inspection reminders and access notes for site contacts.
+
+### Does it know my state's elevator rules?
+No. Rules differ by state and city. You enter the dates from your certificates and reports, and the workflow follows them.
+
+### Can elevator service companies use it for their customers?
+Yes. The same list works per customer building, so each customer gets one reminder for all their elevators due around the same time.
+
+### What happens to violations found at inspection?
+Each one gets a fix-by date and stays on the list until someone marks it closed, with a reminder before the date.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 
