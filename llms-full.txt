@@ -457,6 +457,25 @@ Pick a job that happens often, follows the same steps each time, costs you money
 - Data entry from emails and PDFs details read from an email or attachment and written into your system.
 - Weekly summary one email with what came in, what's done and what's still waiting.
 
+### A quick table: automate it now, later, or never
+Score each job on how often it happens, how fixed the steps are, and what it costs when it slips. This table shows how the same test sorts ten common jobs. It is a rule of thumb, not a measurement.
+| Job | How often | Same steps every time? | Cost when it slips | Verdict |
+| --- | --- | --- | --- | --- |
+| Reply to a new enquiry | Daily | Yes | A lost customer | Automate now |
+| Chase an unpaid invoice | Weekly | Yes | Late cash | Automate now |
+| Chase missing client documents | Weekly | Yes | A missed deadline | Automate now |
+| Appointment reminder | Daily | Yes | A no-show | Automate now |
+| Weekly summary email | Weekly | Yes | Low | Automate soon |
+| Copy data between two tools | Daily | Yes | Errors and wasted time | Automate soon |
+| Quote for an unusual job | Occasional | No | Wrong price | Keep manual, use a template |
+| Reply to an upset customer | Rare | No | A lost relationship | Keep manual |
+| Hiring and firing decisions | Rare | No | High | Keep manual |
+| Anything that sends money or signs a contract | Any | Varies | High | A person approves every time |
+
+### What not to automate
+Leave a job manual when it needs judgement, when the steps change every time, or when one mistake is expensive and hard to undo. Handling a complaint, pricing an unusual job and deciding who to hire are all better done by a person, with automation preparing the background (the history, the checklist, the draft).
+Don't automate a messy process. If a job is done three different ways by three people, write down the one right way first, then automate that. Automating confusion just makes it faster.
+
 ### Automation for trades, contractors and construction
 
 ### Automation for clinics, health, beauty and fitness
