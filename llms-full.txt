@@ -20208,6 +20208,129 @@ It can keep a count of changeovers per cleaner for you to check. Paying them sta
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Retainer hours tracking for agencies: know before a client runs out
+Source: https://mikeautomations.com/en/agency-retainer-hours-tracking-alerts/
+
+Retainer hours tracking works when the hours your team logs are added up per client every day against that client's monthly allowance. The account manager gets an alert at thresholds you choose, with hours used, hours left and days left in the month. A short usage summary can go to the client, after a person has checked it, so any overage is agreed before the work is done.
+
+On a monthly retainer, the hours are tracked in one tool and the allowance sits in a contract or a spreadsheet. Nobody puts the two together until the invoice is due. By then the client has used more than they paid for, and the agency either writes it off or has an awkward conversation about work that's already done. A simple daily check of hours against each retainer turns that into an early, factual note.
+
+### Why retainers go over without anyone noticing
+- Time is logged in one tool, and the allowance lives in the contract
+- Small requests add up across designers, writers and developers
+- The account manager checks usage at month-end, when it's too late to plan
+- Unused hours, rollovers and extra work are handled differently per client
+- Clients are surprised by an overage line they never saw coming
+- The team keeps working because nobody said the hours were gone
+
+### What the workflow tracks for each retainer
+It reads logged hours from your time tracking or project tool and the retainer terms from one sheet. The thresholds, rollover rules and overage rate are yours; the workflow uses what you enter.
+| Field | Why it matters |
+| --- | --- |
+| Client, monthly hours and period dates | The allowance every check is measured against |
+| Hours logged so far, by person or task type | You see where the hours went |
+| Hours left and days left in the period | Whether the pace fits the month |
+| Your alert thresholds | The account manager hears early, at points you choose |
+| Rollover and overage terms | The note to the client matches the contract |
+| Status: on track, close, over, agreed | Every retainer's position on one screen |
+
+### A note you can copy
+Usage note to a client (edit the words in brackets):
+```
+Hi [first name], a quick update on this month's retainer. We've used [hours] of your [hours] hours, with [days] days left in the month. Most of it went on [main tasks].
+
+With the requests in the queue, we expect to need about [hours] more. Would you like us to go ahead at the agreed rate, move some of it to next month, or pause the lower-priority items?
+```
+
+### How the workflow runs
+1. Each retainer's hours, period and terms go on one sheet.
+2. Every day, logged hours are added up per client from your time tracking tool.
+3. When a client passes one of your thresholds, the account manager gets an alert with hours used, hours left and the main tasks.
+4. The account manager checks the figures and sends the usage note, or edits it first.
+5. When the client replies, their choice (go ahead, move or pause) is recorded on the sheet.
+6. At month-end, the summary feeds the invoice and any rollover. If AI drafts a note, a person reads and approves it before it's sent.
+
+### What stays with you
+The retainer terms, what counts against the hours and any overage rate. Which requests go ahead, and every conversation with the client. Your team's time logging. The workflow doesn't invoice or change any contract; it adds up hours, alerts you and keeps the record of what was agreed. For the monthly performance report, see [client reporting automation](https://mikeautomations.com/en/agency-client-reporting-automation/). For setting up new clients, see [client onboarding automation](https://mikeautomations.com/en/agency-client-onboarding-automation/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your retainers, where time is logged and how overages are handled today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your time tracking or project tool, a spreadsheet and email), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your project tool already alerts you on retainer usage and your team acts on it, you don't need this, and we'll say so on the call. More on [automation for agencies](https://mikeautomations.com/en/agencies/).
+
+### Which time tracking tools does it work with?
+Most time tracking and project tools can export logged hours or share them through a connection. We check yours on the call; if it can't share the data, we'll say so.
+
+### Does the client get alerts automatically?
+Only if you want that. By default, the account manager gets the alert and approves the usage note before it goes to the client.
+
+### Can it handle rollover hours and different terms per client?
+Yes. Each retainer's terms sit on its own row, so rollovers, caps and overage rates can differ by client.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Holiday lighting installation scheduling: every install, takedown and storage bin on one list
+Source: https://mikeautomations.com/en/holiday-lighting-installation-and-takedown-scheduling/
+
+Holiday lighting scheduling works when every accepted quote starts the same steps: deposit request, install date, a reminder to the customer the day before, a short note when it's done, and a takedown date agreed at the sale. Each customer's lights get a storage label tied to their row, so next season starts from a list instead of a pile of bins. Your crews still install; the workflow keeps the dates and messages moving.
+
+The holiday lighting season is short and packed. Quotes, deposits and install dates pile up in a few weeks, then takedowns come in January, and next fall someone has to find last year's customers and their lights. When it lives in texts and a notebook, installs get double-booked, customers aren't home for access, takedowns are forgotten and stored lights lose their labels. One list driving the messages keeps the season under control.
+
+### Where the season gets messy
+- Accepted quotes and deposits are tracked in texts and email
+- Install dates are moved for weather and nobody tells the customer
+- Customers aren't home or the gate is locked on install day
+- Takedown is never agreed, so January turns into phone calls
+- Stored lights and clips lose their labels between seasons
+- Last year's customers aren't asked back until a competitor already has
+
+### What the workflow keeps for each customer
+One row per customer and season, fed from your quotes and your calendar. Dates, deposits and storage rules are yours; the workflow follows what you enter.
+| Field | Why it matters |
+| --- | --- |
+| Address, access notes and contact | Crews know about gates, dogs and outlets before they arrive |
+| Quote accepted and deposit paid | Only confirmed jobs go on the schedule |
+| Install date and crew | Reminders go out on the right day |
+| Takedown date, agreed at the sale | January is booked before the lights go up |
+| Storage label and bin location | The same lights go back up next season |
+| Status: quoted, booked, installed, taken down, stored | You see the whole season at a glance |
+
+### A reminder you can copy
+Text the day before install (edit the words in brackets):
+```
+Hi [first name], it's [name] from [company]. Our crew is coming to install your lights on [day] between [time] and [time]. Please leave the gate unlocked and make sure the outdoor outlets are on.
+
+Your takedown is booked for [date]. Reply here if anything needs to change.
+```
+
+### How the workflow runs
+1. When a quote is accepted, the customer gets the deposit link and a choice of install and takedown dates.
+2. Once the deposit is paid, the install goes on the crew calendar with the address and access notes.
+3. The day before, the customer gets a reminder. If weather moves the date, the customer gets the new one the same day.
+4. After install, the crew sends a photo and the customer gets a short note with how to report a problem.
+5. Before takedown, the customer gets a reminder. The crew records the storage label and bin for each customer.
+6. Next fall, last season's customers get a rebooking message from the same list. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+Quotes, designs and prices. Safety on ladders and roofs, the electrical side and every install, done by your crews. Weather calls and which jobs move. The workflow doesn't install anything or take payments beyond the link you already use; it keeps dates, reminders and storage records in order. If you also run seasonal lawn contracts, see [lawn care seasonal renewals](https://mikeautomations.com/en/lawn-care-seasonal-renewals/). For winter storm-day updates, see [snow removal contract renewals and storm updates](https://mikeautomations.com/en/snow-removal-contract-renewals-and-storm-updates/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how you quote, book and store lights today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (a spreadsheet, your calendar, text messages and your payment link), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your field service software already books takedowns and tracks storage, you don't need this, and we'll say so on the call.
+
+### Free tools for service visits
+The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes install and takedown reminders you can send by text or email.
+
+### Can customers pick their own install and takedown dates?
+Yes. They can choose from the days you open, and only paid jobs go on the crew calendar.
+
+### What happens when weather moves an install?
+You change the date on the list, and the customer gets the new date and time window the same day.
+
+### Does it help with next season?
+Yes. Last season's customers, their designs and their storage labels stay on the list, so a rebooking message can go out when you open bookings.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 

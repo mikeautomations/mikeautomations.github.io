@@ -429,6 +429,8 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [TMV servicing reminders](https://mikeautomations.com/en/tmv-servicing-reminders/): Thermostatic mixing valve servicing reminders: every TMV on one list by site and room, visits booked before they're due, failed valves followed up.
 - [CPE tracking for CPA firms](https://mikeautomations.com/en/cpe-tracking-for-cpa-firms/): CPE tracking for small CPA firms: certificates saved as they arrive, hours counted per person, and reminders well before each license renewal.
 - [Changeover cleaning schedules](https://mikeautomations.com/en/holiday-let-changeover-cleaning-schedules/): Changeover cleaning schedules for holiday lets: cleaners told about every changeover, kept up to date when bookings change, and the property checked ready.
+- [Retainer hours alerts for agencies](https://mikeautomations.com/en/agency-retainer-hours-tracking-alerts/): Retainer hours tracking for agencies: hours used per client each week, alerts at your thresholds, and the overage talk before the month ends.
+- [Holiday lighting scheduling](https://mikeautomations.com/en/holiday-lighting-installation-and-takedown-scheduling/): Christmas light installation scheduling: deposit, install date, reminders, takedown booked at the sale and stored lights labeled for next year.
 
 ## Blog
 - [All articles](https://mikeautomations.com/en/blog/)
