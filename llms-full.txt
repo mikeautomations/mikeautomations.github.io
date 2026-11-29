@@ -20145,6 +20145,69 @@ Yes. Each license is its own row with its own dates and requirement, and a certi
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Janitorial inspection reports: what you check, fixed and shown to the client
+Source: https://mikeautomations.com/en/janitorial-inspection-reports-commercial-cleaning/
+
+Janitorial inspection reports work when every site has its own checklist, every failed item goes to someone to fix, and the client sees the results without asking. A simple workflow gives supervisors a short form on their phone, saves the scores and photos by site, sends missed items to the crew lead with a deadline, checks they were fixed, and sends each client a monthly summary that a person reviews first.
+
+Commercial cleaning contracts are often won on price and lost on small things: a restroom missed twice, a lobby that looks tired, a complaint the account manager hears about last. Supervisors do walk-throughs, but the results stay on paper or in someone's phone. Missed items aren't followed up, and when the client asks how things are going, there's nothing to show them. A simple inspection routine turns walk-throughs into a record you can act on and share.
+
+### Where inspections lose their value
+- Walk-throughs happen, but results are on paper or in one supervisor's head
+- Every site uses the same generic checklist
+- A failed item is noted but nobody is told to fix it
+- Scores mean different things to different supervisors
+- The client hears about problems from their staff, not from you
+- Nothing shows a site getting better or worse over time
+
+### What the workflow keeps for each site
+One checklist per site, built from your contract's scope, and one row per inspection. You decide the rating scale and how often each site is inspected.
+| Field | Why it matters |
+| --- | --- |
+| Site, area and checklist item | Inspections match what the contract covers |
+| Score for each area, with a photo for anything failed | Problems are clear, not argued about |
+| Who fixes it and by when | Missed items get a named person and a date |
+| Fixed: yes or no, with a photo | You know it was done before the client notices |
+| Next inspection date | No site goes months without a check |
+| Monthly summary sent | The client sees your work without having to ask |
+
+### A summary you can copy
+Monthly email to the client's facilities contact (edit the words in brackets):
+```
+Hi [first name], here's the cleaning inspection summary for [site] for [month]. We inspected [number] times, and the average score was [score] out of [scale].
+
+[Number] items were flagged and all were fixed within [number] days, including [short example]. The full report with photos is here: [link]. If anything at the site needs attention, reply to this email and [name] will look at it this week.
+```
+
+### How the workflow runs
+1. The supervisor opens a short form on their phone for the site, scores each area and adds a photo for anything that fails.
+2. Results are saved by site and date, and the scores are added to one sheet.
+3. Each failed item goes to the crew lead for that site with a deadline, and they reply with a photo once it's fixed.
+4. Items not fixed by the deadline go to the operations manager.
+5. At month end, each client gets a summary drafted from the inspections. A person reads and approves it before it's sent.
+6. Sites that score lower for two inspections in a row are flagged for a visit or extra training.
+
+### What stays with you
+The cleaning, the inspections themselves, the standards you agree with each client and how you handle staff. The workflow doesn't score anything on its own; it keeps the results, the follow-up and the reports moving. For quotes, bookings and payments, see [cleaning business automation](https://mikeautomations.com/en/cleaning-business-automation/). For signing off one-off jobs, see [job sign-off and completion photos](https://mikeautomations.com/en/job-sign-off-and-completion-photos/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your sites, how inspections work today and what clients ask for. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (phone forms, a shared sheet and email), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If you already use inspection software that does all of this, you don't need this, and we'll say so on the call.
+
+### Free tools for cleaning companies
+The free [QR code generator](https://mikeautomations.com/en/qr-code-generator/) makes a code for each site, so supervisors open the right checklist by scanning a sticker by the door.
+
+### Do supervisors need to install an app?
+Usually not. The form opens in the phone's browser from a link or a QR code at the site.
+
+### Can each site have its own checklist?
+Yes. Each site's checklist follows its contract scope, and you can change it when the scope changes.
+
+### Does the client get the report automatically?
+It's drafted automatically, and a person on your team reads and approves it before it goes out.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## Holiday let changeover cleaning: the right cleaner, the right day, every booking
 Source: https://mikeautomations.com/en/holiday-let-changeover-cleaning-schedules/
 
@@ -20204,6 +20267,65 @@ No. They get messages by text or WhatsApp and fill in the checklist from a link 
 
 ### Does it handle cleaner pay?
 It can keep a count of changeovers per cleaner for you to check. Paying them stays with you.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Time entry reminders for law firms: time logged daily, not rebuilt at month-end
+Source: https://mikeautomations.com/en/law-firm-time-entry-reminders/
+
+Time entry reminders for a law firm work when each lawyer gets a short nudge at the end of any day with little or no time entered, with that day's calendar events and sent emails listed as a memory aid. The billing person sees who is behind before the month's bills go out. Lawyers still write and approve every entry themselves; the workflow only reminds and lists what happened that day.
+
+Most firms ask lawyers to enter time every day. In practice, entries pile up until the end of the week or the night before billing, and then the day is rebuilt from memory. Calls, short emails and quick reviews are the first things to go missing. Chasing people by hand is awkward for the billing person and easy to ignore. A simple reminder tied to your practice management or billing software keeps entries current without anyone playing timekeeping police.
+
+### Why time goes unrecorded
+- Lawyers plan to enter time later, and later becomes Friday or month-end
+- Short calls and emails don't feel worth stopping for
+- Court days and travel days break the routine
+- The billing person only finds the gaps when the bills are being prepared
+- Chasing a partner for missing time is uncomfortable
+- Calendar and email show what happened, but nobody checks them against the time entries
+
+### What the workflow checks each day
+It reads the hours entered per lawyer from your practice management or billing software, and the day's calendar events and sent emails. It doesn't decide what is billable or write entries into your billing system. The expected hours per day come from your firm's own policy.
+| Check | Why it matters |
+| --- | --- |
+| Hours entered today against your daily target | The reminder goes only to people who need it |
+| Meetings and calls in the calendar with no matching entry | A memory aid while the day is fresh |
+| Sent emails grouped by client or matter | Short tasks don't disappear |
+| Days in the past week with nothing entered | Gaps are caught in days, not weeks |
+| Lawyers behind as billing day nears | The billing person knows who to ask, early |
+
+### A reminder you can copy
+End-of-day message to a lawyer (edit the words in brackets):
+```
+Hi [first name], you have [hours] hours entered for today. Your calendar shows [number] meetings or calls, and you sent [number] emails on [matter names].
+
+The list is below in case it helps. It takes a few minutes now and saves rebuilding the day later. [Link to time entry]
+```
+
+### How the workflow runs
+1. At a time you choose, the workflow compares each lawyer's entered hours with the firm's daily target.
+2. Anyone below the target gets a short message with that day's calendar events and sent emails by matter.
+3. The lawyer enters or corrects their own time in your billing software.
+4. Each Friday, anyone with an empty day that week gets a gentle second reminder.
+5. A few days before billing, the billing person gets a list of who is behind and by how much.
+6. If AI is used to suggest entry descriptions, the lawyer reads and approves every one before it's saved. Nothing is sent to a client.
+
+### What stays with you
+Every time entry, its description and whether it's billable, decided by the lawyer. Your billing rates, write-offs and what goes on each bill. Your firm's timekeeping policy and how it's enforced. The workflow doesn't bill anything; it reminds people and shows them what their day looked like. For asking clients to top up a retainer, see [retainer replenishment requests](https://mikeautomations.com/en/law-firm-retainer-replenishment-requests/). For the monthly trust account check, see [trust account reconciliation reminders](https://mikeautomations.com/en/trust-account-reconciliation-reminders-law-firms/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how your lawyers enter time today, which software you bill from and when bills go out. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your practice management software, Outlook or Gmail and your calendar), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your billing software already sends daily reminders that your lawyers act on, you don't need this, and we'll say so on the call. More on [automation for law firms](https://mikeautomations.com/en/law-firms/).
+
+### Does it write time entries for our lawyers?
+No. It lists the day's calendar events and sent emails as a memory aid. Each lawyer enters and approves their own time, and decides what is billable.
+
+### Will it read the content of our emails?
+It only needs the date, recipient and matter for each sent email, not the body. What it reads is agreed with you on the call and set up in your own accounts.
+
+### Which billing software does it work with?
+Most practice management and billing tools can export or share each lawyer's hours. We check yours on the call; if it can't share the data, we'll tell you.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
