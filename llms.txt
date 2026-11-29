@@ -424,6 +424,9 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Toolbox talk sign-off tracking](https://mikeautomations.com/en/toolbox-talk-sign-off-tracking/): Toolbox talk sign-off tracking: who attended, who signed, who missed it and still needs the talk, with every record filed by site and date.
 - [Deposition scheduling and confirmations](https://mikeautomations.com/en/deposition-scheduling-and-confirmations-law-firms/): Deposition scheduling for law firms: one list per case, confirmations to counsel, witness and court reporter, reminders, and follow-up on transcripts.
 - [Home inspector booking to report](https://mikeautomations.com/en/home-inspector-booking-agreement-and-report-delivery/): Home inspector workflow: the agreement sent at booking, signed and paid before you arrive, reminders to the buyer and agent, and the report sent on time.
+- [Fire suppression reminders](https://mikeautomations.com/en/kitchen-fire-suppression-inspection-reminders/): Hood fire suppression inspection reminders for fire protection companies and restaurant groups: one list of systems, visits booked early, reports sent.
+- [Trust reconciliation reminders](https://mikeautomations.com/en/trust-account-reconciliation-reminders-law-firms/): Trust account reconciliation reminders for small law firms: statements gathered, the three-way reconciliation done on time, reviewed, signed and filed.
+- [TMV servicing reminders](https://mikeautomations.com/en/tmv-servicing-reminders/): Thermostatic mixing valve servicing reminders: every TMV on one list by site and room, visits booked before they're due, failed valves followed up.
 
 ## Blog
 - [All articles](https://mikeautomations.com/en/blog/)

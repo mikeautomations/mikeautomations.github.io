@@ -19893,6 +19893,195 @@ Your client, and only the agents or others they've agreed should get it. You rel
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Kitchen fire suppression reminders: book the next inspection before the tag runs out
+Source: https://mikeautomations.com/en/kitchen-fire-suppression-inspection-reminders/
+
+Kitchen fire suppression inspection reminders work when every hood system you look after has its last inspection date and next due date on one list. A simple workflow contacts each restaurant a few weeks before the date, offers visit times outside service hours, sends the report and any deficiencies after the visit, and follows up quotes for repairs. Your local fire authority's rules set the interval; the workflow only follows the dates you enter.
+
+Restaurant hood suppression systems are commonly inspected every six months, and each one carries a tag with the date. For a fire protection company with hundreds of kitchens, those dates are scattered across tags, paper reports and a calendar someone has to remember to check. Restaurants change managers, kitchens close for refits, and a missed visit only shows up when the fire marshal or the insurer asks. The dates already exist. A reminder built from them keeps every kitchen booked on time.
+
+### Why suppression inspections get missed
+- Due dates live on tags in the kitchen, not in one list in the office
+- The manager who booked last time has left, and the new one doesn't know
+- Visits have to fit around service hours, so booking takes several messages
+- Deficiencies found on the visit need a quote, an approval and a second trip
+- Reports are emailed once and lost before the fire marshal or insurer asks
+- Multi-site groups have different dates for every location
+
+### What the workflow keeps for each system
+One row per suppression system, grouped by customer and location. The dates come from your last report and tag. Intervals and the standard that applies are set by your local fire authority; the workflow uses the dates you enter and doesn't decide them.
+| Field | Why it matters |
+| --- | --- |
+| Customer, location and system type | Who to contact and what to bring |
+| Last inspection and next due date | When the reminders start |
+| Site contact and best visit times | Visits fit around service |
+| Hood cleaning company and last cleaning date | Visits can be lined up with cleaning if the customer wants |
+| Deficiencies and quote status | Repairs don't wait for the next visit |
+| Status: reminded, booked, inspected, report sent | You see what's open across all customers |
+
+### A reminder you can copy
+Email to the restaurant (edit the words in brackets):
+```
+Hi [first name], it's [name] from [company]. The fire suppression system at [location] is due for its inspection by [date]. We can come on [day and time] or [day and time], before or after service. Which suits you?
+
+The visit takes about [time]. Please let us know if the kitchen layout or any cooking equipment under the hood has changed since our last visit on [date].
+```
+
+### How the workflow runs
+1. Every system and its dates go on one list, from your reports and tags.
+2. A few weeks before each due date, the site contact gets a reminder with two visit times.
+3. When they pick a time, it goes in the technician's calendar and the contact gets a confirmation and a reminder the day before.
+4. After the visit, the report goes to the customer, and any deficiencies go on a list with a quote to approve.
+5. Approved repairs are booked, and the next due date rolls forward from the inspection date.
+6. If a date gets close with nothing booked, the office manager gets an alert. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+The inspection, testing and every repair, done by your licensed technicians. Knowing which standard and edition your fire authority enforces, setting the interval for each kitchen and pricing work. The workflow doesn't inspect anything or say a system is compliant; it makes sure visits are booked and paperwork is sent. For grease cleaning of hoods and ducts, see [kitchen hood cleaning reminders](https://mikeautomations.com/en/kitchen-hood-cleaning-reminders/). For extinguishers, see [fire extinguisher service reminders](https://mikeautomations.com/en/fire-extinguisher-service-reminders/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your customers, where the due dates live today and how visits are booked. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (a spreadsheet or your field service software, email and your calendar), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your field service software already reminds customers and books visits for you, you don't need this, and we'll say so on the call.
+
+### Free tools for service visits
+The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes the visit reminders and day-before confirmations for site contacts.
+
+### Does it know how often my systems must be inspected?
+No. Your local fire authority sets the rules and the standard edition it enforces. You enter the due dates, and the workflow follows them.
+
+### Can a restaurant group use it for its own locations?
+Yes. The same list works per location, so the operations manager sees every kitchen's next date and who is booked to come.
+
+### Does it work with our field service software?
+Often, yes. If your software can export or share jobs and dates, the workflow can read them. If not, a shared spreadsheet works.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Trust account reconciliation: a monthly routine that doesn't depend on memory
+Source: https://mikeautomations.com/en/trust-account-reconciliation-reminders-law-firms/
+
+Trust account reconciliation reminders work when the routine is written down once: when the bank statement arrives, who reconciles, who reviews and where the signed copy is filed. A simple workflow collects the statement and ledger reports, reminds the bookkeeper, sends the finished reconciliation to the responsible attorney for sign-off, flags any difference that isn't explained, and files the packet by month. Your state bar's rules set how often; the workflow follows the schedule you choose.
+
+A three-way reconciliation matches the bank statement, the trust account ledger and the total of every client ledger. Many states expect it every month, and the work itself isn't hard. What slips is the routine around it: the statement sits in someone's inbox, the bookkeeper is busy with month-end, the partner signs late or not at all, and the signed copy can't be found when a bar auditor asks. A reminder that runs every month keeps the routine on time and the records in one place.
+
+### Why reconciliations fall behind
+- The bank statement arrives in one person's inbox and waits there
+- The bookkeeper reconciles, but nobody reminds the attorney to review
+- A small difference is noted and never explained
+- Client ledgers with old balances aren't followed up
+- Signed copies are saved in different folders, or not saved at all
+- A staff change means nobody knows the routine
+
+### What the workflow keeps each month
+One row per trust account per month. How often you reconcile and how long you keep records are set by your state's rules, which differ. Check with your state bar; the workflow follows the schedule you enter and doesn't decide it.
+| Field | Why it matters |
+| --- | --- |
+| Account, bank and month | One row per reconciliation |
+| Statement received and from where | The work can start the day it arrives |
+| Who reconciles and who reviews | Each person gets their own reminder |
+| Balances matched: yes or no, with a note | Differences are seen, not buried |
+| Client ledgers with no activity for months | Old balances get looked at |
+| Status: waiting, reconciled, reviewed, signed, filed | You see at a glance which months are done |
+
+### A reminder you can copy
+Email to the reviewing attorney (edit the words in brackets):
+```
+Hi [first name], the [month] reconciliation for the [account name] trust account is ready for your review. The bank statement, trust ledger and client ledger totals [match / differ by an amount explained in the notes].
+
+The packet is here: [link]. Please review and sign by [date] so it can be filed with the month's records. [Number] client ledgers have had no activity for [number] months and are listed on page [number].
+```
+
+### How the workflow runs
+1. When the month's bank statement arrives, it's saved to the right folder and the bookkeeper gets a reminder with the ledger reports to run.
+2. The bookkeeper reconciles and marks whether the three balances match, with a note for any difference.
+3. The reconciliation goes to the responsible attorney for review and sign-off, with a reminder if it isn't signed by the date you set.
+4. Any unexplained difference or old client balance goes on a short list for the attorney to decide on.
+5. The signed packet is filed by account and month, and the next month's row is created.
+6. If a month is still open past your deadline, the managing partner gets an alert. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+The reconciliation itself, every decision about client money, explaining differences and knowing your state's rules. The workflow doesn't touch the trust account, move money or give accounting or ethics advice; it makes sure the routine happens and the records are filed. For asking clients to top up their retainer, see [retainer replenishment requests](https://mikeautomations.com/en/law-firm-retainer-replenishment-requests/). For closing matters cleanly, see [file closing and retention tracking](https://mikeautomations.com/en/law-firm-file-closing-and-retention-tracking/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your trust accounts, who does the work today and where records are kept. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your practice management or accounting software, email and shared folders), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your trust accounting software already runs the reconciliation, review and filing for you, you don't need this, and we'll say so on the call.
+
+### Free tools for law firms
+The free [working days calculator](https://mikeautomations.com/en/working-days-calculator/) helps you set a sign-off date a fixed number of working days after each statement arrives.
+
+### Does it know my state's trust accounting rules?
+No. Rules on how often to reconcile and how long to keep records differ by state. You set the schedule, and the workflow follows it.
+
+### Does it have access to the trust account?
+It doesn't need to move money. At most it reads statements and reports you already export, and saves them to your folders.
+
+### Does it work with our practice management software?
+Often, yes. If the software can export ledger reports or send them by email, the workflow can pick them up. If not, the bookkeeper uploads them.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## TMV servicing reminders: every valve tested on time, every failure followed up
+Source: https://mikeautomations.com/en/tmv-servicing-reminders/
+
+TMV servicing reminders work when every thermostatic mixing valve has its location, type and next service date on one list. A simple workflow tells the site contact a few weeks before visits are due, books the engineer, records the test result for each valve, follows up any valve that failed or needs replacing, and sends the report to the site. The site's risk assessment and the manufacturer set the interval; the workflow follows the dates you enter.
+
+A care home or school can have dozens of thermostatic mixing valves, under basins, at baths and in showers, each with its own service date. They're commonly serviced at least once a year, and more often in higher-risk settings, as the site's risk assessment says. The dates sit in old reports and the engineer's head. Valves get missed when a room is occupied on the day, a new wing is added, or a failed valve waits for a part. A reminder built from the asset list keeps every valve on schedule and every failure visible.
+
+### Why TMV servicing slips
+- The asset list is a PDF from the last visit, not a list anyone updates
+- Rooms are occupied on the day, so some valves are skipped and forgotten
+- A failed valve needs a part or a replacement, and the second visit isn't booked
+- New bathrooms are fitted and their valves never join the list
+- Reports go to the manager who has since moved on
+- Different sites in a group are serviced on different months
+
+### What the workflow keeps for each valve
+One row per valve, grouped by site and room. The interval comes from the site's water safety risk assessment and the manufacturer's instructions, which differ. Follow your risk assessment; the workflow uses the dates you enter and doesn't set them.
+| Field | Why it matters |
+| --- | --- |
+| Site, room and outlet (basin, bath or shower) | The engineer goes straight to it |
+| Valve type and make | The right parts are on the van |
+| Last service and next due date | When the reminders start |
+| Last test result and temperature recorded | Changes since last time are easy to see |
+| Skipped or failed, with the reason | Nothing waits until the next round |
+| Status: due, booked, serviced, report sent | You see what's open across all sites |
+
+### A reminder you can copy
+Email to the site contact (edit the words in brackets):
+```
+Hi [first name], it's [name] from [company]. The [number] thermostatic mixing valves at [site] are due for their service by [date]. Our engineer can come on [day] or [day], from [time].
+
+We'll need access to the rooms on the attached list. If any rooms will be occupied, let us know and we'll plan around them. Last time, [number] valves couldn't be reached; we've added them to this visit.
+```
+
+### How the workflow runs
+1. Every valve goes on one list by site and room, from your last reports.
+2. A few weeks before visits are due, the site contact gets a reminder with dates and the list of rooms needed.
+3. When a date is agreed, it goes in the engineer's calendar with the valve list for that site.
+4. On the visit, the engineer records each valve's result on a short form, including any that were skipped or failed.
+5. The report goes to the site, failed or skipped valves get a follow-up visit or quote, and the next due dates roll forward.
+6. If a valve gets close to its date with nothing booked, the office gets an alert. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+The servicing, testing and every repair, done by your engineers. The site's risk assessment, the interval for each valve and any advice on water safety. The workflow doesn't test anything or say a valve is safe; it makes sure visits are booked, results are recorded and failures are followed up. For monthly temperature checks and monitoring, see [legionella monitoring visit reminders](https://mikeautomations.com/en/legionella-monitoring-visit-reminders/). For care providers keeping staff records in order, see [home care agency carer compliance](https://mikeautomations.com/en/home-care-agency-carer-compliance/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your sites, where the valve lists live today and how visits are booked. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (a spreadsheet, email, your calendar and a simple form for engineers), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your job management software already tracks every valve and books the visits, you don't need this, and we'll say so on the call.
+
+### Free tools for service visits
+The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes the visit reminders and access notes for site contacts.
+
+### Does it know how often our TMVs must be serviced?
+No. The interval comes from the site's risk assessment and the manufacturer's instructions. You enter the due dates, and the workflow follows them.
+
+### Can a care home group use it for its own sites?
+Yes. The same list works per home, so the estates or facilities manager sees every valve's next date and which ones failed last time.
+
+### What happens to valves we couldn't reach on the day?
+They're marked as skipped with a reason, and they're added to the next visit or a separate one, so they don't wait a full cycle.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 
