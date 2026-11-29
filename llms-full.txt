@@ -19824,7 +19824,7 @@ Agreeing dates, drafting and serving the notice under the rules of your court, p
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.com/call/) about how your team schedules depositions today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (Outlook or Gmail, your calendar and your practice management tool or a sheet), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. If your court reporting firm's portal already handles confirmations the way you want, you may only need the witness and transcript parts, and we'll say so on the call.
 
-### Free tools
+### A free tool for witness reminders
 The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes clear reminder messages you can adapt for witnesses.
 
 ### Does it serve the deposition notice?
