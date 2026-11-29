@@ -2,7 +2,7 @@
 
 > Business automation for every kind of small business: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
-Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מערכות ואוטומציות") is Michael Gershman: one person who maps how a small service business works, then builds and supports workflow automations, custom internal systems and AI agents. A person always approves anything AI prepares. Updated: 2026-11-28.
+Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מערכות ואוטומציות") is Michael Gershman: one person who maps how a small service business works, then builds and supports workflow automations, custom internal systems and AI agents. A person always approves anything AI prepares. Updated: 2026-11-29.
 
 - Who: Michael Gershman, founder of Mike Automations, a native English speaker. One person maps, builds and supports every workflow; no account managers. About: https://mikeautomations.com/en/about/
 - Where: based in Haifa, Israel, and works remotely on UK hours. No office; the Sheffield address below is a UK mailing address for post only.
@@ -421,6 +421,9 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Chiropractic care plan reminders](https://mikeautomations.com/en/chiropractic-care-plan-and-re-exam-reminders/): Chiropractic care plan reminders: spot patients with visits left and nothing booked, remind re-exams on time and give the front desk one short call list.
 - [Signing appointment confirmations](https://mikeautomations.com/en/notary-signing-agent-appointment-confirmations/): Signing appointment confirmations for notary signing agents: confirm each signer, check documents arrived, remind the day before and send status updates.
 - [Elevator certificate reminders](https://mikeautomations.com/en/elevator-certificate-of-operation-renewal-reminders/): Elevator certificate of operation reminders for property managers: one list per building, inspections booked early, renewals paid and certificates filed.
+- [Toolbox talk sign-off tracking](https://mikeautomations.com/en/toolbox-talk-sign-off-tracking/): Toolbox talk sign-off tracking: who attended, who signed, who missed it and still needs the talk, with every record filed by site and date.
+- [Deposition scheduling and confirmations](https://mikeautomations.com/en/deposition-scheduling-and-confirmations-law-firms/): Deposition scheduling for law firms: one list per case, confirmations to counsel, witness and court reporter, reminders, and follow-up on transcripts.
+- [Home inspector booking to report](https://mikeautomations.com/en/home-inspector-booking-agreement-and-report-delivery/): Home inspector workflow: the agreement sent at booking, signed and paid before you arrive, reminders to the buyer and agent, and the report sent on time.
 
 ## Blog
 - [All articles](https://mikeautomations.com/en/blog/)

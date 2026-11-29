@@ -2,7 +2,7 @@
 
 > Business automation for every kind of small business: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
-Updated: 2026-11-28. Facts summary: https://mikeautomations.com/llms.txt
+Updated: 2026-11-29. Facts summary: https://mikeautomations.com/llms.txt
 
 ## Home: Mike Automations
 Source: https://mikeautomations.com/en/
@@ -19730,6 +19730,165 @@ Yes. The same list works per customer building, so each customer gets one remind
 
 ### What happens to violations found at inspection?
 Each one gets a fix-by date and stays on the list until someone marks it closed, with a reminder before the date.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Toolbox talk sign-off tracking: every talk signed, every gap followed up
+Source: https://mikeautomations.com/en/toolbox-talk-sign-off-tracking/
+
+Toolbox talk sign-off tracking means every talk has a record of who attended and signed, and anyone who missed it is followed up. A simple workflow sends the supervisor the talk and a sign-off form on their phone, checks the names against the crew booked on that site, lists who still needs the talk, and files the signed record by site and date. Your supervisor still gives the talk and answers the crew's questions.
+
+Most contractors give toolbox talks. The hard part is the paperwork afterwards: paper sheets left in the van, names nobody can read, and no easy way to see who missed last week's talk on working at height. When a main contractor, client or insurer asks for records, someone spends an afternoon digging. A short workflow keeps the sign-offs in one place and shows the gaps while there's still time to fix them.
+
+### Where toolbox talk records fall apart
+- Paper sign-off sheets get wet, lost or left on site
+- Names are hard to read, and nobody knows which subcontractor's workers attended
+- People who were off that day never get the talk
+- Talks are planned, then skipped when the day gets busy
+- Records sit in different folders, so pulling them for a pre-qualification form takes hours
+
+### What the workflow keeps for each talk
+One row per talk, in a sheet or the tool you already use, with the signed form attached.
+| Field | Why it matters |
+| --- | --- |
+| Site, date and supervisor | You can find any talk in seconds |
+| Topic and the talk sheet used | Shows what was covered |
+| Crew booked on site that day | The list the sign-offs are checked against |
+| Who signed, with time | The attendance record |
+| Who missed it | The follow-up list |
+
+### How the workflow runs
+1. On the planned day, the supervisor gets the topic, the talk sheet and a sign-off link or QR code on their phone.
+2. Each worker signs on the supervisor's phone or scans the code and signs on their own.
+3. The names are checked against the crew booked on that site, including subcontractors.
+4. Anyone who didn't sign is added to a follow-up list, and the supervisor gets a reminder to catch them at the next talk.
+5. If a planned talk isn't signed off by the end of the day, the site manager gets an alert.
+6. Each signed record is filed by site and date, and a monthly summary goes to whoever handles health and safety.
+
+### What stays with you
+Choosing the topics, giving the talk and answering questions, and deciding what your safety adviser, clients and local rules need you to keep. The workflow doesn't write safety advice. If AI is used to draft a talk sheet, a competent person reads and approves it before it's used. For the rest of the day's paperwork, see [construction daily site reports](https://mikeautomations.com/en/construction-daily-site-reports/). For cards and training dates, see [CSCS card and training expiry reminders](https://mikeautomations.com/en/cscs-card-and-training-expiry-reminders/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how talks are planned and recorded today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (phones, Google Sheets or Excel, and your file storage), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. If your safety software already tracks sign-offs and missed talks the way you want, you don't need this, and we'll say so on the call.
+
+### Do workers need an app?
+No. They sign on the supervisor's phone or scan a QR code that opens a simple form in the browser.
+
+### How long should we keep toolbox talk records?
+That depends on your clients, insurer and local rules, so ask your safety adviser. The workflow keeps every record filed by site and date for as long as you set.
+
+### Can it write the toolbox talks?
+It can store your talk sheets and send the right one each week. If AI drafts a new one, a competent person checks and approves it before it's used.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Deposition scheduling and confirmations, without the chain of emails
+Source: https://mikeautomations.com/en/deposition-scheduling-and-confirmations-law-firms/
+
+Deposition scheduling works best when each deposition has one record and one sequence. A simple workflow keeps the date, witness, counsel, court reporter and room on a list, sends confirmations to everyone once the date is agreed, reminds the witness and vendors before the day, updates everyone if it moves, and follows up on the transcript. The attorney still decides dates, serves the notice and prepares the witness.
+
+Setting a deposition means agreeing a date with opposing counsel, booking a court reporter and maybe a videographer or interpreter, reserving a room or video link, and making sure the witness knows where to be. Then the date moves, and every one of those people needs to hear about it. In a busy litigation practice, that's a lot of email for a paralegal to keep straight. A short workflow does the routine messages so the team can focus on the case.
+
+### Where deposition scheduling goes wrong
+- The date moves, and the court reporter or interpreter still has the old one
+- The witness gets the details late, or not at all
+- Nobody is sure which version of the date opposing counsel agreed to
+- The room or video link isn't booked until the day before
+- Exhibits aren't ready because nobody set a deadline for them
+- The transcript arrives and sits unread, or never gets ordered
+
+### What the workflow keeps for each deposition
+One row per deposition, in a sheet or your practice management tool, linked to the case.
+| Field | Why it matters |
+| --- | --- |
+| Case, witness and attorney | Everyone knows who it's for |
+| Date, time, place or video link | What every confirmation says |
+| Opposing counsel and their contact | Confirmations and changes go to the right person |
+| Court reporter, videographer, interpreter | Vendors are booked and confirmed |
+| Exhibits due date | The team knows when exhibits must be ready |
+| Status: proposed, agreed, noticed, held, transcript in | One place to see where it stands |
+
+### How the workflow runs
+1. A paralegal adds the deposition with proposed dates in one short form.
+2. Once the attorney marks a date as agreed, confirmations go to opposing counsel, the court reporter and any other vendors, using wording your firm approved.
+3. The witness gets a plain-language message with the date, place or video link and who to call with questions.
+4. Reminders go to the witness and vendors a few days before and the day before. The team gets a reminder for the exhibits deadline.
+5. If the date changes, one update in the list sends the new details to everyone who had the old ones.
+6. After the deposition, the workflow follows up with the court reporter until the transcript arrives and adds a review task for the attorney.
+
+### What stays with your attorneys
+Agreeing dates, drafting and serving the notice under the rules of your court, preparing the witness and handling any objection or dispute. The workflow doesn't give legal advice or decide deadlines. If AI drafts a message, a person at the firm reads and approves it before it's sent. For hearing dates, see [court date reminders for clients](https://mikeautomations.com/en/court-date-reminders-law-firms/). For new matters, see [law firm client intake](https://mikeautomations.com/en/law-firm-client-intake/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how your team schedules depositions today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (Outlook or Gmail, your calendar and your practice management tool or a sheet), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. If your court reporting firm's portal already handles confirmations the way you want, you may only need the witness and transcript parts, and we'll say so on the call.
+
+### Free tools
+The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes clear reminder messages you can adapt for witnesses.
+
+### Does it serve the deposition notice?
+No. The attorney drafts and serves the notice under the rules of your court. The workflow can remind the team when a notice hasn't been marked as served.
+
+### Can it work with our court reporting firm?
+Yes. Confirmations can go by email to any court reporting firm. If yours has a booking portal, the workflow can remind your team to book there instead.
+
+### What about confidential case details?
+Messages only include what you approve, such as the date, place and contact. Everything stays in your firm's own accounts.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Home inspector workflow: from booking to report, with the agreement signed first
+Source: https://mikeautomations.com/en/home-inspector-booking-agreement-and-report-delivery/
+
+A home inspector booking workflow sends the pre-inspection agreement and payment link the moment an inspection is booked, reminds the buyer until it's signed, confirms the time with the buyer and the agent, and sends the report as soon as you release it. You get an alert before you drive out if the agreement still isn't signed. You still inspect the home and write every word of the report.
+
+Inspections are often booked fast, by a buyer or their agent, a few days before the deadline in the contract. Between jobs, it's easy to arrive at a house with the agreement unsigned, the payment not taken or the listing agent not told you're coming. Inspection software handles part of this for many inspectors. Where it doesn't, or where bookings come in by phone, text and email, a simple workflow ties the steps together.
+
+### Where things slip between booking and report
+- The client hasn't signed the agreement when you arrive
+- Payment is chased after the report, sometimes for weeks
+- Only one of two buyers gets the details
+- The buyer's agent asks if it's confirmed, and the listing agent isn't told about access
+- The report is ready but goes out late in the evening, or to the wrong address
+- Nobody asks for a review once the deal is done
+
+### How the workflow runs
+1. A booking comes in from your online scheduler, an agent's email or a short form you fill in after a call.
+2. The client gets your agreement to sign and a payment link straight away, along with the date, time and address.
+3. If the agreement isn't signed, they get a reminder, and the buyer's agent is asked to nudge them.
+4. The day before, the buyer and agents get a reminder, and the listing side is asked to confirm access and utilities.
+5. On the morning of the inspection, you get an alert if the agreement still isn't signed or payment hasn't come in, so you decide what to do before you drive out.
+6. When you release the report, it goes to the client and to the agents they've agreed should see it. A review request follows a few weeks later.
+
+### What a confirmation can say
+Email to a buyer (edit the words in brackets):
+```
+Hi [first name], your home inspection at [address] is booked for [day] at [time] with [inspector name].
+
+Before the inspection, please sign the inspection agreement and pay here: [link]. We can't start until it's signed.
+
+You're welcome to join for the last [30 minutes] to walk through what we found. Your report will be emailed to you when it's ready.
+```
+
+### What stays with you
+The inspection itself, every finding and every word of the report, your agreement wording (from you, your lawyer or your insurer) and any conversation about what the findings mean. If AI drafts a message, you read and approve it before it's sent; it never writes report findings. For rental inspections, see [property inspection scheduling](https://mikeautomations.com/en/property-inspection-scheduling/). For agents' own follow-up, see [real estate agent lead follow-up](https://mikeautomations.com/en/real-estate-agent-lead-follow-up/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how bookings reach you and which software you use for reports. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your scheduler or inspection software, email, text and your payment tool), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. If your inspection software already does all of this for every booking, you don't need it, and we'll say so on the call.
+
+### Free tools for inspectors
+The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes the day-before message, the [invoice generator](https://mikeautomations.com/en/free-invoice-generator/) makes the invoice, and the [Google review link generator](https://mikeautomations.com/en/google-review-link-generator/) makes the link for review requests.
+
+### Do I need new inspection software?
+No. The workflow works around the software you already use for reports. It fills the gaps, such as bookings that come in by text or email.
+
+### Can you write my inspection agreement?
+No. The wording comes from you, your lawyer or your insurer. The workflow sends it and tracks the signature.
+
+### Who gets the report?
+Your client, and only the agents or others they've agreed should get it. You release the report; the workflow sends it.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
