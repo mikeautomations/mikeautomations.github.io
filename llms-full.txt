@@ -20082,6 +20082,195 @@ They're marked as skipped with a reason, and they're added to the next visit or 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## CPE tracking for CPA firms: every certificate saved, every renewal on time
+Source: https://mikeautomations.com/en/cpe-tracking-for-cpa-firms/
+
+CPE tracking works when certificates are saved the day they arrive and counted against each person's own renewal date. A simple workflow picks up completion certificates from email, files them by person and period, adds the hours to one sheet, and reminds each CPA, and the firm's administrator, months before a renewal while there's still time to catch up. Your state board's rules set the hours; the workflow tracks the numbers you enter.
+
+Every CPA in the firm has their own license, renewal date and CPE requirement, and often more than one state. Certificates arrive by email from webinars, conferences and online courses, and end up in personal inboxes and download folders. A few weeks before renewal, someone realizes they're short on ethics hours or can't find last year's certificates. If the board picks them for a CPE audit, the search starts again. A routine that saves each certificate and counts hours as you go keeps renewal week quiet.
+
+### Where CPE tracking breaks down
+- Certificates stay in each person's inbox or downloads folder
+- Hours are added up once, just before renewal
+- Ethics or subject-area hours are missed until it's too late to book a course
+- CPAs licensed in more than one state have different dates for each
+- Nobody knows which certificates to send if the board asks for proof
+- When someone leaves, their records leave with them
+
+### What the workflow keeps for each CPA
+One row per person per license. Hours, ethics requirements, reporting periods and how long to keep records are set by each state board, and they differ. Check with your board; the workflow follows the requirements you enter and doesn't decide them.
+| Field | Why it matters |
+| --- | --- |
+| Name, state and license number | One row per license, even for multi-state CPAs |
+| Reporting period and renewal date | Reminders are timed to each person's own date |
+| Hours required and hours completed | The gap is visible all year, not in the last month |
+| Ethics and other required subjects | Specific requirements aren't lost in the total |
+| Certificates, filed by period | Proof can be sent in minutes if the board asks |
+| Status: on track, short, renewed | The firm sees who needs help at a glance |
+
+### A reminder you can copy
+Email to a CPA a few months before renewal (edit the words in brackets):
+```
+Hi [first name], your [state] license renews on [date]. Your CPE record shows [number] of the [number] hours you entered as required for this period, including [number] ethics hours.
+
+Your certificates are saved here: [link]. If you've finished courses that aren't on the list, forward the certificates to [address] and they'll be added. If you need to book hours, [name] can help find a course.
+```
+
+### How the workflow runs
+1. Staff forward completion certificates to one address, or save them to one folder.
+2. Each certificate is filed by person and reporting period, and the hours and subject are added to the sheet. If AI reads the certificate, a person checks the entry.
+3. Each CPA gets a short summary of hours done and hours left at times you choose.
+4. A few months before a renewal, anyone short on hours or required subjects gets a reminder, and the firm's administrator sees the list.
+5. When the license is renewed, the date rolls forward and the next period starts.
+6. If the board asks for proof, the certificates for that period are in one folder, ready to send. A person approves anything sent outside the firm.
+
+### What stays with you
+Choosing courses, knowing what your board accepts, completing the renewal and answering any audit. The workflow doesn't file anything with the board or give licensing advice; it keeps the records and the reminders. For other deadlines your firm tracks for clients, see [IRS notice tracking](https://mikeautomations.com/en/irs-notice-tracking-tax-practices/) and [K-1 tracking](https://mikeautomations.com/en/k1-tracking-tax-preparers/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how many CPAs you have, which states, and where certificates go today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (email, a shared sheet and folders), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your practice management software or CPE provider already tracks this for your whole team, you don't need this, and we'll say so on the call.
+
+### Free tools for accounting firms
+The free [working days calculator](https://mikeautomations.com/en/working-days-calculator/) helps you set reminder dates a fixed number of working days before each renewal.
+
+### Does it know my state's CPE rules?
+No. Hours, ethics requirements and reporting periods differ by state board. You enter the requirement for each license, and the workflow tracks against it.
+
+### Does it report CPE to the board?
+No. Reporting and renewal stay with each CPA. The workflow keeps the hours and certificates ready for when you do.
+
+### Can it handle CPAs licensed in more than one state?
+Yes. Each license is its own row with its own dates and requirement, and a certificate can count toward more than one if you mark it.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Janitorial inspection reports: what you check, fixed and shown to the client
+Source: https://mikeautomations.com/en/janitorial-inspection-reports-commercial-cleaning/
+
+Janitorial inspection reports work when every site has its own checklist, every failed item goes to someone to fix, and the client sees the results without asking. A simple workflow gives supervisors a short form on their phone, saves the scores and photos by site, sends missed items to the crew lead with a deadline, checks they were fixed, and sends each client a monthly summary that a person reviews first.
+
+Commercial cleaning contracts are often won on price and lost on small things: a restroom missed twice, a lobby that looks tired, a complaint the account manager hears about last. Supervisors do walk-throughs, but the results stay on paper or in someone's phone. Missed items aren't followed up, and when the client asks how things are going, there's nothing to show them. A simple inspection routine turns walk-throughs into a record you can act on and share.
+
+### Where inspections lose their value
+- Walk-throughs happen, but results are on paper or in one supervisor's head
+- Every site uses the same generic checklist
+- A failed item is noted but nobody is told to fix it
+- Scores mean different things to different supervisors
+- The client hears about problems from their staff, not from you
+- Nothing shows a site getting better or worse over time
+
+### What the workflow keeps for each site
+One checklist per site, built from your contract's scope, and one row per inspection. You decide the rating scale and how often each site is inspected.
+| Field | Why it matters |
+| --- | --- |
+| Site, area and checklist item | Inspections match what the contract covers |
+| Score for each area, with a photo for anything failed | Problems are clear, not argued about |
+| Who fixes it and by when | Missed items get a named person and a date |
+| Fixed: yes or no, with a photo | You know it was done before the client notices |
+| Next inspection date | No site goes months without a check |
+| Monthly summary sent | The client sees your work without having to ask |
+
+### A summary you can copy
+Monthly email to the client's facilities contact (edit the words in brackets):
+```
+Hi [first name], here's the cleaning inspection summary for [site] for [month]. We inspected [number] times, and the average score was [score] out of [scale].
+
+[Number] items were flagged and all were fixed within [number] days, including [short example]. The full report with photos is here: [link]. If anything at the site needs attention, reply to this email and [name] will look at it this week.
+```
+
+### How the workflow runs
+1. The supervisor opens a short form on their phone for the site, scores each area and adds a photo for anything that fails.
+2. Results are saved by site and date, and the scores are added to one sheet.
+3. Each failed item goes to the crew lead for that site with a deadline, and they reply with a photo once it's fixed.
+4. Items not fixed by the deadline go to the operations manager.
+5. At month end, each client gets a summary drafted from the inspections. A person reads and approves it before it's sent.
+6. Sites that score lower for two inspections in a row are flagged for a visit or extra training.
+
+### What stays with you
+The cleaning, the inspections themselves, the standards you agree with each client and how you handle staff. The workflow doesn't score anything on its own; it keeps the results, the follow-up and the reports moving. For quotes, bookings and payments, see [cleaning business automation](https://mikeautomations.com/en/cleaning-business-automation/). For signing off one-off jobs, see [job sign-off and completion photos](https://mikeautomations.com/en/job-sign-off-and-completion-photos/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your sites, how inspections work today and what clients ask for. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (phone forms, a shared sheet and email), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If you already use inspection software that does all of this, you don't need this, and we'll say so on the call.
+
+### Free tools for cleaning companies
+The free [QR code generator](https://mikeautomations.com/en/qr-code-generator/) makes a code for each site, so supervisors open the right checklist by scanning a sticker by the door.
+
+### Do supervisors need to install an app?
+Usually not. The form opens in the phone's browser from a link or a QR code at the site.
+
+### Can each site have its own checklist?
+Yes. Each site's checklist follows its contract scope, and you can change it when the scope changes.
+
+### Does the client get the report automatically?
+It's drafted automatically, and a person on your team reads and approves it before it goes out.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Holiday let changeover cleaning: the right cleaner, the right day, every booking
+Source: https://mikeautomations.com/en/holiday-let-changeover-cleaning-schedules/
+
+A changeover cleaning schedule works when it comes straight from the bookings, not from a list someone types up each week. A simple workflow reads each booking from your calendar, tells the cleaner the date, time window and property, updates them if a booking moves or is cancelled, asks them to confirm, and collects a short checklist and photos when the clean is done. If a cleaner hasn't confirmed by your cut-off, you're told in time to find cover.
+
+With a few holiday lets and bookings coming from more than one site, the cleaning schedule is often a WhatsApp thread and a lot of memory. A late booking for tomorrow isn't passed on, a cancelled stay leaves a cleaner at an empty cottage, and a same-day changeover with an early check-in gets missed. Guests notice the one time it goes wrong. A schedule that follows the bookings by itself, with confirmations and a checklist, takes that worry away.
+
+### Where changeovers go wrong
+- Bookings come from several sites and the cleaner only sees some of them
+- A booking moves or is cancelled and nobody tells the cleaner
+- Same-day changeovers and early arrivals aren't flagged
+- There's no record that the clean was finished before the guest arrived
+- Broken items and low supplies are mentioned in passing and forgotten
+- When a cleaner is ill, you find out on the day
+
+### What the workflow keeps for each changeover
+One row per changeover, created from the booking calendar. You decide the time windows, the checklist for each property and who covers which property.
+| Field | Why it matters |
+| --- | --- |
+| Property, check-out and next check-in | The cleaner knows the exact window |
+| Cleaner assigned and confirmed | Gaps are seen before the day, not on it |
+| Same-day or tight changeover flag | The hardest days get extra attention |
+| Booking changed or cancelled | The cleaner's schedule stays correct |
+| Checklist and photos when finished | You know the property is ready without driving there |
+| Damage, missing items and supplies | Problems go to you, not into a chat thread |
+
+### A message you can copy
+Message to the cleaner (edit the words in brackets):
+```
+Hi [first name], new changeover at [property] on [day, date]. Guests check out by [time] and the next guests arrive from [time]. [Same-day changeover, please start as soon as they leave.]
+
+Please reply YES to confirm. When you're done, fill in the checklist here: [link], with photos of the living room, kitchen and bathrooms, and note anything broken or running low.
+```
+
+### How the workflow runs
+1. When a booking is made, a changeover is added for the day the guests leave, with the time window and property.
+2. The cleaner for that property gets a message and replies to confirm.
+3. If the booking moves or is cancelled, the cleaner is told and the schedule is updated.
+4. If nobody has confirmed by your cut-off, you get an alert to arrange cover.
+5. When the clean is done, the cleaner fills in a short checklist with photos, and anything broken or low goes on your list.
+6. Each week, the cleaner gets the coming week's changeovers in one message. If AI drafts any message to guests or cleaners, a person can review it first.
+
+### What stays with you
+Choosing and paying your cleaners, your cleaning standards, guest communication and any repairs. The workflow doesn't take bookings or payments; it keeps the cleaning schedule in step with them. For messages to guests before and after their stay, see [short-term rental guest messages](https://mikeautomations.com/en/short-term-rental-guest-messages/). For running a cleaning business itself, see [cleaning business automation](https://mikeautomations.com/en/cleaning-business-automation/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your properties, where bookings come from and how cleaners hear about changeovers today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your booking calendars, a shared sheet and WhatsApp or text messages), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your channel manager or property software already schedules and confirms cleaners for you, you don't need this, and we'll say so on the call.
+
+### Free tools for holiday let owners
+The free [QR code generator](https://mikeautomations.com/en/qr-code-generator/) makes a code for each property, so cleaners open the right checklist by scanning a card in the kitchen.
+
+### Does it work with bookings from several sites?
+Usually, yes. Most booking sites and channel managers can share a calendar link, and the workflow reads the bookings from it.
+
+### Do my cleaners need a new app?
+No. They get messages by text or WhatsApp and fill in the checklist from a link on their phone.
+
+### Does it handle cleaner pay?
+It can keep a count of changeovers per cleaner for you to check. Paying them stays with you.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 

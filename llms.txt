@@ -427,6 +427,9 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Fire suppression reminders](https://mikeautomations.com/en/kitchen-fire-suppression-inspection-reminders/): Hood fire suppression inspection reminders for fire protection companies and restaurant groups: one list of systems, visits booked early, reports sent.
 - [Trust reconciliation reminders](https://mikeautomations.com/en/trust-account-reconciliation-reminders-law-firms/): Trust account reconciliation reminders for small law firms: statements gathered, the three-way reconciliation done on time, reviewed, signed and filed.
 - [TMV servicing reminders](https://mikeautomations.com/en/tmv-servicing-reminders/): Thermostatic mixing valve servicing reminders: every TMV on one list by site and room, visits booked before they're due, failed valves followed up.
+- [CPE tracking for CPA firms](https://mikeautomations.com/en/cpe-tracking-for-cpa-firms/): CPE tracking for small CPA firms: certificates saved as they arrive, hours counted per person, and reminders well before each license renewal.
+- [Janitorial inspection reports](https://mikeautomations.com/en/janitorial-inspection-reports-commercial-cleaning/): Janitorial inspection reports for commercial cleaning companies: a checklist per site, missed items sent to the crew, and a monthly report to each client.
+- [Changeover cleaning schedules](https://mikeautomations.com/en/holiday-let-changeover-cleaning-schedules/): Changeover cleaning schedules for holiday lets: cleaners told about every changeover, kept up to date when bookings change, and the property checked ready.
 
 ## Blog
 - [All articles](https://mikeautomations.com/en/blog/)
