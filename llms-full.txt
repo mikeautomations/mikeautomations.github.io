@@ -20145,69 +20145,6 @@ Yes. Each license is its own row with its own dates and requirement, and a certi
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
-## Janitorial inspection reports: what you check, fixed and shown to the client
-Source: https://mikeautomations.com/en/janitorial-inspection-reports-commercial-cleaning/
-
-Janitorial inspection reports work when every site has its own checklist, every failed item goes to someone to fix, and the client sees the results without asking. A simple workflow gives supervisors a short form on their phone, saves the scores and photos by site, sends missed items to the crew lead with a deadline, checks they were fixed, and sends each client a monthly summary that a person reviews first.
-
-Commercial cleaning contracts are often won on price and lost on small things: a restroom missed twice, a lobby that looks tired, a complaint the account manager hears about last. Supervisors do walk-throughs, but the results stay on paper or in someone's phone. Missed items aren't followed up, and when the client asks how things are going, there's nothing to show them. A simple inspection routine turns walk-throughs into a record you can act on and share.
-
-### Where inspections lose their value
-- Walk-throughs happen, but results are on paper or in one supervisor's head
-- Every site uses the same generic checklist
-- A failed item is noted but nobody is told to fix it
-- Scores mean different things to different supervisors
-- The client hears about problems from their staff, not from you
-- Nothing shows a site getting better or worse over time
-
-### What the workflow keeps for each site
-One checklist per site, built from your contract's scope, and one row per inspection. You decide the rating scale and how often each site is inspected.
-| Field | Why it matters |
-| --- | --- |
-| Site, area and checklist item | Inspections match what the contract covers |
-| Score for each area, with a photo for anything failed | Problems are clear, not argued about |
-| Who fixes it and by when | Missed items get a named person and a date |
-| Fixed: yes or no, with a photo | You know it was done before the client notices |
-| Next inspection date | No site goes months without a check |
-| Monthly summary sent | The client sees your work without having to ask |
-
-### A summary you can copy
-Monthly email to the client's facilities contact (edit the words in brackets):
-```
-Hi [first name], here's the cleaning inspection summary for [site] for [month]. We inspected [number] times, and the average score was [score] out of [scale].
-
-[Number] items were flagged and all were fixed within [number] days, including [short example]. The full report with photos is here: [link]. If anything at the site needs attention, reply to this email and [name] will look at it this week.
-```
-
-### How the workflow runs
-1. The supervisor opens a short form on their phone for the site, scores each area and adds a photo for anything that fails.
-2. Results are saved by site and date, and the scores are added to one sheet.
-3. Each failed item goes to the crew lead for that site with a deadline, and they reply with a photo once it's fixed.
-4. Items not fixed by the deadline go to the operations manager.
-5. At month end, each client gets a summary drafted from the inspections. A person reads and approves it before it's sent.
-6. Sites that score lower for two inspections in a row are flagged for a visit or extra training.
-
-### What stays with you
-The cleaning, the inspections themselves, the standards you agree with each client and how you handle staff. The workflow doesn't score anything on its own; it keeps the results, the follow-up and the reports moving. For quotes, bookings and payments, see [cleaning business automation](https://mikeautomations.com/en/cleaning-business-automation/). For signing off one-off jobs, see [job sign-off and completion photos](https://mikeautomations.com/en/job-sign-off-and-completion-photos/).
-
-### How Mike Automations would build this
-A [free 15-minute call](https://mikeautomations.com/call/) about your sites, how inspections work today and what clients ask for. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (phone forms, a shared sheet and email), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If you already use inspection software that does all of this, you don't need this, and we'll say so on the call.
-
-### Free tools for cleaning companies
-The free [QR code generator](https://mikeautomations.com/en/qr-code-generator/) makes a code for each site, so supervisors open the right checklist by scanning a sticker by the door.
-
-### Do supervisors need to install an app?
-Usually not. The form opens in the phone's browser from a link or a QR code at the site.
-
-### Can each site have its own checklist?
-Yes. Each site's checklist follows its contract scope, and you can change it when the scope changes.
-
-### Does the client get the report automatically?
-It's drafted automatically, and a person on your team reads and approves it before it goes out.
-
-### How much does it cost?
-Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
-
 ## Holiday let changeover cleaning: the right cleaner, the right day, every booking
 Source: https://mikeautomations.com/en/holiday-let-changeover-cleaning-schedules/
 
