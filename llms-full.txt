@@ -837,6 +837,9 @@ The free [working days calculator](https://mikeautomations.com/en/working-days-c
 ### Free tool: what reconciliation costs you
 The free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours you spend matching accounts and chasing breaks each month, and what that time costs. It shows the cost of the manual work only, not a saving.
 
+### Free tool for onboarding documents
+When you take on a new client you collect identity documents first. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a printable list of what GOV.UK says to obtain for an individual, company, partnership or trust, with a source for each item. It is a starting point, not a compliance check.
+
 ### Can it be ready before tax season?
 Yes. The workflow is built in 2-3 days. If we start in November or December, it's live well before the first W-2s go out.
 
@@ -1500,7 +1503,7 @@ ID documents are personal data, so the build follows your data protection rules:
 A [free 15-minute call](https://mikeautomations.com/call/) about how your onboarding runs today and where cases get stuck. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every new application gets the right document list within 5 minutes, every missing item is chased twice, and every complete case reaches the review queue the same day". It's built on what you already use (your CRM, your storage, your email), goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it.
 
 ### Free tools for support and operations teams
-The free [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) has a ready message that asks a customer for documents with an upload link, and one for a verification that is taking longer. The [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up what matching and chasing breaks costs your team. Both run in your browser and neither gives legal or financial advice.
+The free [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) has a ready message that asks a customer for documents with an upload link, and one for a verification that is taking longer. The [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up what matching and chasing breaks costs your team. Both run in your browser and neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a printable list of the identity and ownership documents GOV.UK says to obtain, with a source for each item.
 
 ### What is KYC document collection automation?
 It's the part of onboarding that requests, collects, checks and tracks the documents a new customer must provide, such as photo ID and proof of address, so complete cases reach your reviewer without manual chasing. It doesn't decide whether a customer passes.
@@ -1563,7 +1566,7 @@ In the UK, the FCA is the anti-money laundering supervisor of cryptoasset busine
 A [free 15-minute call](https://mikeautomations.com/call/) about the workflow that costs your team the most time. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/) for a single workflow (larger custom systems from $5,000), and you pay once it's running and you're happy with it. Not sure where to start? [Build your plan](https://mikeautomations.com/en/plan/) in two minutes, or read [how long business automation takes](https://mikeautomations.com/en/blog/how-long-does-business-automation-take/).
 
 ### Free tools for finance teams
-Two free tools that run in your browser and store nothing: the [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours spent matching accounts and chasing breaks, and the [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes replies for a missing deposit, a withdrawal under review and slow verification. Neither gives legal or financial advice.
+Two free tools that run in your browser and store nothing: the [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours spent matching accounts and chasing breaks, and the [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes replies for a missing deposit, a withdrawal under review and slow verification. Neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a sourced list of customer documents to collect.
 
 ### What is fintech workflow automation?
 It's using software to run the repeated back-office steps around a financial product, such as collecting onboarding documents, routing support requests and building reports, so your team spends its time on decisions instead of copying and chasing.
@@ -8247,7 +8250,7 @@ A [free 15-minute call](https://mikeautomations.com/call/) about how you open pr
 The free [probate document checklist](https://mikeautomations.com/en/probate-document-checklist/) lists what GOV.UK says you need to apply for probate in England and Wales, with a source for each item, and the [client document request generator](https://mikeautomations.com/en/client-document-request-generator/) writes the request and reminders you send to the family.
 
 ### Free tool for document requests
-Asking customers for documents is a common support job in any regulated business. The free [support macro generator](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) has a ready message that asks for documents with an upload link, and one for when a review is taking longer. Check the wording with whoever handles compliance for you.
+Asking customers for documents is a common support job in any regulated business. The free [support macro generator](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) has a ready message that asks for documents with an upload link, and one for when a review is taking longer. Check the wording with whoever handles compliance for you. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a printable list of the identity and ownership documents GOV.UK says to obtain for a customer, with a source for each item.
 
 ### How do I get executors to send documents faster?
 Send one clear list with an upload link, explain in a sentence why each item is needed, and remind them gently every week or so about only what is missing. A phone call after the second reminder is kinder than a fourth email.
