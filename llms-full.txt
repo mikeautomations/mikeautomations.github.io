@@ -1453,7 +1453,7 @@ Source: https://mikeautomations.com/en/kyc-document-collection-trading-platforms
 
 KYC document collection automation sends each new applicant one secure link with the exact list of documents their account type needs, chases what's missing on a schedule, checks that every file arrived and is readable, and puts complete cases in a queue for your compliance reviewer. The automation collects and tracks. A licensed or trained person at your firm still reviews the documents and decides whether to open the account.
 
-Most onboarding teams don't lose time on the review itself. They lose it on everything around it: emailing the document list, waiting, opening attachments that turn out to be a blurry photo, chasing the same applicant three times, and working out which cases are actually ready. This page shows how to automate that collection and tracking work for trading platforms, brokers, payment firms and crypto businesses, while keeping every compliance decision with your own people.
+Most onboarding teams don't lose time on the review itself. They lose it on everything around it: emailing the document list, waiting, opening attachments that turn out to be a blurry photo, chasing the same applicant three times, and working out which cases are actually ready. This page shows how to automate that collection and tracking work for trading platforms, brokers, payment firms and crypto businesses, while keeping every compliance decision with your own people. Also available [in Hebrew](https://mikeautomations.com/he/kyc-document-collection-trading-platforms/).
 
 ### What the rules ask for, in short
 In the UK, regulation 28 of the Money Laundering Regulations 2017 says a firm applying customer due diligence must identify the customer and verify their identity, and for a company also get its name, registration number and registered office, and identify its beneficial owners. Regulation 40 says the records must be kept for five years. The FCA supervises UK cryptoasset businesses under those same regulations. In the US, FinCEN's Customer Due Diligence rule requires covered financial institutions to identify and verify customers and the beneficial owners of companies opening accounts: anyone who owns 25 percent or more, plus one person who controls the company. Your compliance officer decides what your firm needs. The automation simply makes sure the right documents arrive and nothing gets lost.
@@ -1499,6 +1499,9 @@ ID documents are personal data, so the build follows your data protection rules:
 ### How Mike Automations builds it
 A [free 15-minute call](https://mikeautomations.com/call/) about how your onboarding runs today and where cases get stuck. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every new application gets the right document list within 5 minutes, every missing item is chased twice, and every complete case reaches the review queue the same day". It's built on what you already use (your CRM, your storage, your email), goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it.
 
+### Free tools for support and operations teams
+The free [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) has a ready message that asks a customer for documents with an upload link, and one for a verification that is taking longer. The [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up what matching and chasing breaks costs your team. Both run in your browser and neither gives legal or financial advice.
+
 ### What is KYC document collection automation?
 It's the part of onboarding that requests, collects, checks and tracks the documents a new customer must provide, such as photo ID and proof of address, so complete cases reach your reviewer without manual chasing. It doesn't decide whether a customer passes.
 
@@ -1519,7 +1522,7 @@ Source: https://mikeautomations.com/en/automations-for-trading-platforms/
 
 Fintech workflow automation takes the repetitive back-office work around your product, such as collecting onboarding documents, routing support requests, following up leads and building internal reports, and runs it automatically between the tools you already use. Your team keeps every decision that matters: who gets an account, what a customer is told about their money, and anything a regulator would ask about.
 
-Fintech teams usually automate the product first and leave the back office to spreadsheets, shared inboxes and people copying data between systems. That works at 50 customers and breaks at 500. This page sets out the workflows that most often slow down brokers, payment apps, lending platforms and crypto businesses, and how each one can run on its own while staying inside your firm's own rules.
+Fintech teams usually automate the product first and leave the back office to spreadsheets, shared inboxes and people copying data between systems. That works at 50 customers and breaks at 500. This page sets out the workflows that most often slow down brokers, payment apps, lending platforms and crypto businesses, and how each one can run on its own while staying inside your firm's own rules. Want it built for you? See [fintech automation services](https://mikeautomations.com/en/fintech-automation-services/). Also available [in Hebrew](https://mikeautomations.com/he/automations-for-trading-platforms/).
 
 ### The workflows that slow fintech teams down
 | Workflow | What usually goes wrong | What automation does |
@@ -1582,7 +1585,7 @@ Source: https://mikeautomations.com/en/lead-routing-sales-desks-brokers/
 
 Broker CRM automation captures every lead from your website, app, ads and partners in one CRM, routes each one to the right salesperson by language, region or account type, reminds that person until there's a first contact, and moves the lead through account-opening stages as documents and checks are completed. Every automatic message uses wording your compliance team approved, and nothing gives advice or talks about returns.
 
-On a busy sales desk, leads arrive from the website form, the app sign-up, a partner, an ad campaign and a webinar list, each landing somewhere different. Some get three calls from three people. Others wait two days. And once someone starts an account application, nobody knows whether they're stuck on documents, waiting for review or ready to fund. This page shows how to fix the routing and the status tracking without changing the CRM you already use.
+On a busy sales desk, leads arrive from the website form, the app sign-up, a partner, an ad campaign and a webinar list, each landing somewhere different. Some get three calls from three people. Others wait two days. And once someone starts an account application, nobody knows whether they're stuck on documents, waiting for review or ready to fund. This page shows how to fix the routing and the status tracking without changing the CRM you already use. Also available [in Hebrew](https://mikeautomations.com/he/lead-routing-sales-desks-brokers/).
 
 ### Where leads get lost on a sales desk
 - Leads from different sources land in different inboxes or spreadsheets
