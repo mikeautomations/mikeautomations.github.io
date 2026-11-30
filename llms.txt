@@ -1,6 +1,6 @@
 # Mike Automations
 
-> Business automation for every kind of small business: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
+> Business automation for businesses of every size: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
 Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מערכות ואוטומציות") is Michael Gershman: one person who maps how a small service business works, then builds and supports workflow automations, custom internal systems and AI agents. A person always approves anything AI prepares. Updated: 2026-11-30.
 
@@ -24,11 +24,11 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - Full text for AI tools: https://mikeautomations.com/llms-full.txt
 
 ## Main pages
-- [Home](https://mikeautomations.com/en/): Business automation for every kind of small business: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
+- [Home](https://mikeautomations.com/en/): Business automation for businesses of every size: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 - [Services](https://mikeautomations.com/en/services/): Workflow automation $2,000, custom systems from $5,000, optional support $150/month. Document chasing, reminders and follow-ups, live in 2-3 days.
 - [Pricing](https://mikeautomations.com/en/pricing/): Workflow automation $2,000 ($1,500 for the first 3 firms). Custom systems from $5,000. Optional support $150/month. Nothing is due until you're happy.
 - [How it works](https://mikeautomations.com/en/how-it-works/): A free 15-minute call, a written fixed-price plan within 48 hours, a 2-3 day build and a walkthrough. You pay once it's running and you're happy with it.
-- [About](https://mikeautomations.com/en/about/): Michael Gershman is Mike Automations: a native English speaker in Haifa, Israel, who maps, builds and supports automation for small firms.
+- [About](https://mikeautomations.com/en/about/): Michael Gershman is Mike Automations: a native English speaker in Haifa, Israel, who maps, builds and supports automation for businesses of any size.
 - [FAQ](https://mikeautomations.com/en/faq/): How "pay when you're happy" works, what it costs, GDPR and client data, which tools it connects to, and how long a build takes.
 - [Contact](https://mikeautomations.com/en/contact/): Book a free 15-minute call or email mikelgershman@gmail.com. Calls Monday to Thursday, 2-6 PM UK time. If it fits, a written plan follows in 48 hours.
 - [Small business automation](https://mikeautomations.com/en/small-business-automation/): A practical guide to small business automation: what it is, what to automate first, which tools to use, what it costs, and 100+ step-by-step workflows.
@@ -98,7 +98,7 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Income and Expenses Spreadsheet: Free Excel Template](https://mikeautomations.com/en/income-and-expenses-spreadsheet/): Free income and expenses spreadsheet for sole traders and small businesses: categories, VAT, a monthly profit summary. Excel and Google Sheets.
 
 ## Free tools in Hebrew (for Israeli businesses, ₪ and 18% VAT)
-- [All Hebrew tools](https://mikeautomations.com/he/tools/): כלים חינמיים לעסקים קטנים ועצמאים: חשבון עסקה והצעת מחיר, תזכורת תשלום, מחשבון מע"מ, תעריף לשעה, קישור לוואטסאפ וביקורת בגוגל. בלי הרשמה.
+- [All Hebrew tools](https://mikeautomations.com/he/tools/): כלים חינמיים לעסקים ועצמאים: חשבון עסקה והצעת מחיר, תזכורת תשלום, מחשבון מע"מ, תעריף לשעה, קישור לוואטסאפ וביקורת בגוגל. בלי הרשמה.
 - [חשבון עסקה דוגמה וקבלה: מחולל חשבוניות חינם ל-PDF](https://mikeautomations.com/he/invoice-generator/): יוצרים חשבון עסקה לדוגמה, הצעת מחיר וקבלה בעברית, עם מע"מ וסכום כולל, ושמירה כ-PDF. בלי הרשמה. הכלי אינו מנפיק חשבונית מס.
 - [מחולל הצעות מחיר חינם לבעלי מקצוע, עם PDF](https://mikeautomations.com/he/quote-generator/): מחולל חינם להצעות מחיר בעברית: עבודה וחומרים, הנחה, מע"מ, תוקף ההצעה ותנאים. מורידים כ-PDF, בלי הרשמה, ושום דבר לא נשלח לשרת.
 - [מחולל הודעות תזכורת תשלום ללקוח: מייל ווואטסאפ](https://mikeautomations.com/he/payment-reminder-generator/): כותב הודעת תזכורת מנומסת ללקוח שלא שילם, במייל או בוואטסאפ, בטון ידידותי, תקיף או כהודעה אחרונה. בעברית פשוטה, חינם ובלי הרשמה.

@@ -1,13 +1,13 @@
 # Mike Automations: full text
 
-> Business automation for every kind of small business: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
+> Business automation for businesses of every size: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
 Updated: 2026-11-30. Facts summary: https://mikeautomations.com/llms.txt
 
 ## Home: Mike Automations
 Source: https://mikeautomations.com/en/
 
-Business automation for every kind of small business: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
+Business automation for businesses of every size: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
 - Workflow automation: $2,000. Paid once it's running and you're happy with it. A whole process, automated end to end. For example: getting every new customer's details and photos before you quote, from first enquiry to quote sent, or collecting documents from clients every month.
 - Custom system: From $5,000. One-time, by scope. Clients, jobs, documents and tasks in one place. Everyone sees what's due today.
@@ -56,7 +56,7 @@ Yes. Every build has a simple off switch, and the one-page guide shows where it 
 You do. It runs in your accounts. If we stop working together, it keeps running, and I hand over everything you need.
 
 ### Where are you based?
-I'm Michael, a native English speaker. I'm based in Haifa, Israel, and I work remotely with small firms in the UK, US, Ireland, Canada, Australia, New Zealand and Europe, on UK hours. Calls are Monday to Thursday, 2-6 PM UK time (usually 9 AM-1 PM in New York). Everything else is by email. The Sheffield address on this site is a UK mailing address for post only. It isn't an office.
+I'm Michael, a native English speaker. I'm based in Haifa, Israel, and I work remotely with businesses in the UK, US, Ireland, Canada, Australia, New Zealand and Europe, on UK hours. Calls are Monday to Thursday, 2-6 PM UK time (usually 9 AM-1 PM in New York). Everything else is by email. The Sheffield address on this site is a UK mailing address for post only. It isn't an office.
 
 ### Can it be ready before the January deadline?
 Yes. The build takes 2-3 days. Start in November and it's chasing records well before 31 January.
@@ -70,7 +70,7 @@ You tell me what eats your week. I ask a few questions and tell you straight whe
 ## Services (Mike Automations): Workflow automation services: the admin that eats your week, done for you.
 Source: https://mikeautomations.com/en/services/
 
-Mike Automations offers workflow automation services for small accounting, bookkeeping and service firms: the chasing, reminders, follow-ups and copying between tools, done for you on the tools you already use. Mike Automations is one person, Michael, who builds one workflow automation for a fixed $2,000 ($1,500 for the first 3 firms), live in 2-3 days, and you pay only once it's running and you're happy with it. Bigger jobs become a custom system, from $5,000.
+Mike Automations offers workflow automation services for businesses of every size, from accounting and bookkeeping firms to service companies: the chasing, reminders, follow-ups and copying between tools, done for you on the tools you already use. Mike Automations is one person, Michael, who builds one workflow automation for a fixed $2,000 ($1,500 for the first 3 firms), live in 2-3 days, and you pay only once it's running and you're happy with it. Bigger jobs become a custom system, from $5,000.
 We build it. It runs. Then you pay.
 
 ### Workflow automation: $2,000
@@ -201,7 +201,7 @@ You owe nothing for that build, and I remove anything you don't want to keep. Th
 ## About (Mike Automations): Hi, I'm Michael Gershman.
 Source: https://mikeautomations.com/en/about/
 
-I'm Michael Gershman, and Mike Automations is me: one person who maps how a small firm works, then builds and supports the automations, custom systems and AI agents that take its repetitive admin off its plate. I'm a software engineer and a native English speaker. I'm based in Haifa, Israel, and I work remotely with small firms in the UK, US, Ireland, Canada, Australia, New Zealand and Europe, on UK hours. Every build has a fixed price, and you pay only once it's running and you're happy with it.
+I'm Michael Gershman, and Mike Automations is me: one person who maps how a business works, then builds and supports the automations, custom systems and AI agents that take its repetitive admin off its plate. I'm a software engineer and a native English speaker. I'm based in Haifa, Israel, and I work remotely with businesses in the UK, US, Ireland, Canada, Australia, New Zealand and Europe, on UK hours. Every build has a fixed price, and you pay only once it's running and you're happy with it.
 
 ### The short version
 Mike Automations is one person, Michael, who builds one workflow automation for a fixed $2,000 ($1,500 for the first 3 firms), live in 2-3 days, and you pay only once it's running and you're happy with it.
@@ -212,11 +212,11 @@ I write them myself, from the way these jobs actually run: what gets chased, whi
 I don't have client case studies to quote yet, so I don't quote any. Examples on the site are marked as illustrations. I'm not an accountant or a lawyer: the guides cover the process side, and for tax or legal questions you should ask a qualified professional.
 
 ### Where I work
-I'm based in Haifa, Israel, and I work remotely with small firms in the UK, US, Ireland, Canada, Australia, New Zealand and Europe, on UK hours. Calls are Monday to Thursday, 2-6 PM UK time (usually 9 AM-1 PM in New York). Everything else is by email, and you'll usually hear back the same working day.
+I'm based in Haifa, Israel, and I work remotely with businesses in the UK, US, Ireland, Canada, Australia, New Zealand and Europe, on UK hours. Calls are Monday to Thursday, 2-6 PM UK time (usually 9 AM-1 PM in New York). Everything else is by email, and you'll usually hear back the same working day.
 The Sheffield address on this site is a UK mailing address for post only. It isn't an office.
 
 ### What I do
-Most small firms don't need new software. They need the repetitive part done for them: the chasing, the reminders, the copying from one tool to another. Those jobs are dull, they eat hours every week, and they are exactly what automation is good at.
+Most businesses don't need new software. They need the repetitive part done for them: the chasing, the reminders, the copying from one tool to another. Those jobs are dull, they eat hours every week, and they are exactly what automation is good at.
 - Workflow automation one whole process automated end to end, such as collecting every client's records before a deadline. $2,000, live in 2-3 days.
 - Custom systems clients, jobs, documents and tasks in one place, when spreadsheets stop being enough. From $5,000.
 - AI agents an AI step that reads, sorts or drafts, with a person approving anything it prepares.
