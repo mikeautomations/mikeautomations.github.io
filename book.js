@@ -85,9 +85,9 @@
     let phone = ph ? ph.value.replace(/[\s().-]/g, "") : "";
     if (phone.startsWith("00")) phone = "+" + phone.slice(2);
     else if (phone.startsWith("0")) phone = "+" + cc + phone.slice(1);
-    else if (phone && !phone.startsWith("+")) phone = "+" + phone;
+    // No leading 0 and no "+": the country code is missing, so ask for it instead of guessing (Codex 30/11).
     if (ph) {
-      ph.setCustomValidity(/^\+\d{8,15}$/.test(phone) && !/^\+(44|972)$/.test(phone) ? "" : (ph.dataset.bad || "Invalid phone"));
+      ph.setCustomValidity(/^\+[1-9]\d{7,14}$/.test(phone) ? "" : (ph.dataset.bad || "Invalid phone"));
       if (!ph.checkValidity()) { ph.reportValidity(); ph.focus(); return; }
       ph.setCustomValidity("");
     }
