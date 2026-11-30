@@ -20639,6 +20639,183 @@ They get one gentle follow-up, then nothing until next season unless you choose 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Construction draw requests: every package complete before it goes to the lender
+Source: https://mikeautomations.com/en/construction-loan-draw-request-tracking/
+
+Construction draw request tracking works when every draw has one row per project: the lender, the draw number, the cutoff date, each item on that lender's checklist, the inspection date and when funds arrive. A simple workflow reminds your team before each cutoff, shows which waivers, invoices and change orders are still missing, follows up with the lender's inspector and logs when the money lands. Your team still prepares the numbers and signs every request.
+
+Each month the same thing happens. The draw is due, the lender wants a package that matches their checklist, and the office is still waiting on two lien waivers, an invoice from the lumber yard and a signed change order. Then the inspection has to be booked, the lender asks a question, and nobody's sure whether funds went out. Each lender wants something slightly different, and a builder with several jobs can have several lenders. One list per draw, with reminders, keeps the package complete and the money moving.
+
+### Why draws get held up
+- A lien waiver from one sub or supplier is missing, so the whole draw waits
+- Numbers on the draw form, the schedule of values and invoices don't match
+- A change order is billed before it's signed
+- The lender's inspection isn't booked until the package is already late
+- The lender asks a question by email and it sits in someone's inbox
+- Nobody tracks when funds actually arrive, so subs get paid late
+
+### What the workflow keeps for each draw
+One row per project and draw. The checklist comes from each lender, because every lender asks for different things. The workflow only checks that items are there; your team checks the numbers.
+| Field | Why it matters |
+| --- | --- |
+| Project, lender and draw number | Every follow-up starts with the right loan |
+| Cutoff date and amount requested | Your team knows when the package has to go |
+| This lender's checklist, ticked item by item | Nothing goes out with a gap the lender will send back |
+| Missing waivers, invoices and change orders | Someone chases the right person before the cutoff |
+| Inspection date and inspector contact | The visit is booked as soon as the work is ready |
+| Lender questions, date sent and date funded | You see where each draw is and when subs can be paid |
+
+### A message you can copy
+Email to a sub or supplier for a missing item (edit the words in brackets):
+```
+Hi [name], it's [name] from [company]. Our draw for [project] goes to the lender on [date]. We still need your [conditional lien waiver for this draw / invoice / signed change order] for [amount]. Could you send it by [date]? You can reply with the file or upload it here: [link].
+
+Thanks, this keeps everyone's payment on time.
+```
+
+### How the workflow runs
+1. A few days before each cutoff, the project manager gets the draw checklist for that lender, with anything already received ticked off.
+2. Subs and suppliers with a missing waiver or invoice get a request with an upload link, and reminders until it arrives.
+3. When the package is ready, your team reviews the numbers, signs the request and sends it to the lender.
+4. The workflow reminds your team to book the lender's inspection and records the date.
+5. Lender questions are logged with a due date so someone answers them, and the row shows when funds arrive.
+6. Each week, the owner gets a summary of every open draw across all jobs. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+The draw amounts, the schedule of values, every signature and every conversation with the lender. Which subs get paid, and when. The workflow doesn't submit draws, judge percent complete or give legal advice about liens; it keeps the checklist, reminders and dates in one place. For collecting subs' pay apps before the draw, see [subcontractor pay application reminders](https://mikeautomations.com/en/subcontractor-pay-application-reminders/). For waivers, see [lien waiver tracking](https://mikeautomations.com/en/lien-waiver-tracking-subcontractors/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your jobs, your lenders and how draw packages come together today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (a shared sheet, email, shared folders and your accounting software where it allows a connection), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your construction or lender software already tracks every draw the way you want, you don't need this, and we'll say so on the call.
+
+### Does it know what each lender needs?
+Only what you tell it. You enter each lender's checklist once, and the workflow uses it for every draw on that loan.
+
+### Can it fill in the draw form for us?
+It can pull in amounts you've already approved, but your team checks the numbers and signs every request. Nothing goes to the lender without a person approving it.
+
+### Does it work with several lenders and projects?
+Yes. Each project and draw has its own row, and the weekly summary shows them all together.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Self storage late payments: friendly reminders first, staff calls on time
+Source: https://mikeautomations.com/en/self-storage-late-payment-reminders/
+
+Self storage late payment reminders work best as a short, polite sequence: a text or email a few days before rent is due, a reminder the day after a missed payment with a payment link, a note when a card fails, and a daily list telling staff who to call. Your own schedule and your storage agreement set the timing. Any formal or legal notice, such as overlocking or lien steps, stays with you and your lawyer.
+
+Most late payments at a storage facility aren't people refusing to pay. A card expired, an email changed, or someone forgot. If the first reminder is late or missing, a small balance turns into weeks of arrears and an awkward call. Many operators already have management software that can send messages, but small sites often still track late payers on a printout or in their head. A clear reminder sequence and a daily call list catches most of them early, and leaves the hard cases to you.
+
+### Where late payments slip
+- The card on file expired and nobody told the customer
+- Reminders only go by email to an old address
+- Staff don't know who to call today, so nobody calls
+- Promises to pay aren't written down or followed up
+- Autopay customers get no notice when a payment fails
+- The formal process starts late because nobody tracked the dates
+
+### A reminder sequence you can adapt
+The timing below is only a starting point. Set it to match your storage agreement, and take advice on any formal notice before you rely on it.
+| When | Who | What |
+| --- | --- | --- |
+| A few days before rent is due | Customers not on autopay | Friendly reminder with the amount and a payment link |
+| When a card payment fails | Autopay customers | Note that the payment didn't go through, with a link to update the card |
+| Shortly after a missed due date | Everyone still unpaid | Polite reminder by text and email, with the payment link |
+| A few days later | Staff | Name on today's call list, with the balance and last contact |
+| Your own trigger date | Manager | Flag to start your formal process, handled by you |
+
+### A message you can copy
+Text after a missed payment (edit the words in brackets):
+```
+Hi [first name], it's [site name]. Your storage rent for unit [number] was due on [date] and we haven't received it yet. You can pay here: [link]. If you've already paid, or need a chat about it, just reply to this message. Thanks!
+```
+
+### How the workflow runs
+1. Each morning, the workflow reads who's due and who's unpaid from your management software or sheet.
+2. Customers get the right reminder for their stage, by text and email, with a payment link.
+3. When a card fails, the customer gets a link to update it.
+4. Staff get a daily call list with balance, last contact and any promise to pay, and log each call in a short form.
+5. When an account reaches your own trigger date, the manager gets a flag. Formal notices are prepared and sent by you.
+6. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+Your storage agreement, fees and any decision to waive them. Overlocking, denial of access, lien or sale steps and every formal notice, which depend on your agreement and your local law and should come from your lawyer. The workflow doesn't decide who to chase harder; it sends the friendly reminders and keeps the call list. For one-off invoices, see [invoice payment reminders](https://mikeautomations.com/en/invoice-payment-reminders/). For a gym-style failed card sequence, see [gym failed payment follow-up](https://mikeautomations.com/en/gym-failed-payment-follow-up/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your sites, your software and how you chase late payers today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your management software where it allows a connection, a sheet, email and text messages), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your management software already sends these reminders the way you want, you don't need this, and we'll say so on the call.
+
+### Will it send lien or overlock notices?
+No. Formal notices depend on your storage agreement and local law, so you and your lawyer handle them. The workflow only flags when an account reaches the date you set.
+
+### Does it work with our storage software?
+Often, if the software can export a list or connect to other tools. If not, a daily export to a sheet is enough. We check this on the call.
+
+### Can customers reply to the texts?
+Yes. Replies come to your team, and staff can log a promise to pay so the customer isn't chased again until that date.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Inventory check-ins and check-outs: booked, confirmed and signed off
+Source: https://mikeautomations.com/en/inventory-check-in-and-check-out-bookings-letting-agents/
+
+Inventory check-in and check-out bookings run smoothly when every move-in and move-out has one row: property, tenant, clerk, date, keys and report status. A simple workflow books the clerk when a tenancy is agreed or notice is served, confirms the appointment with the tenant and the clerk, sends the report when it's ready, and reminds the tenant to sign it or send comments within your own window. Your team still checks every report and handles any dispute.
+
+Every new tenancy and every move-out needs the same few things. A clerk booked, keys in the right place, the tenant there on time, and a report that's actually signed. On a busy Friday, that's a lot of phone calls and emails. A check-in nobody confirmed, or a report the tenant never signed, can make the deposit return at the end much harder to settle. One list and a few automatic messages keep each visit on track.
+
+### Where check-ins and check-outs go wrong
+- The clerk is booked late, so the check-in slips past the move-in date
+- The tenant doesn't know the time, or who's meeting them
+- Keys aren't ready, or the key list doesn't match the report
+- The report is emailed but never signed or commented on
+- Comments from the tenant sit in an inbox and aren't added to the file
+- At check-out, nobody can find the signed check-in report
+
+### What the workflow keeps for each visit
+One row per property and visit. The comment window and what counts as signed off are your own policy, so the workflow follows the rules you give it.
+| Field | Why it matters |
+| --- | --- |
+| Property, tenancy start or end date | The visit is booked in time |
+| Clerk (in-house or external) and appointment time | Everyone knows who's going where |
+| Tenant contact and confirmation | The tenant turns up, or you know they won't |
+| Keys and meter readings | Nothing is missing on the day |
+| Report sent, signed or comments received | You have the evidence you'll need later |
+| Where the final report is filed | It's ready for the check-out and the deposit return |
+
+### A message you can copy
+Email to the tenant after check-in (edit the words in brackets):
+```
+Hi [name], welcome to [address]. Your check-in inventory is here: [link]. Please read it and either sign it or send us any comments, with photos if you can, by [date]. This protects you as much as the landlord when you move out.
+
+Any questions, just reply to this email. [Agent name], [agency]
+```
+
+### How the workflow runs
+1. When a tenancy is agreed or notice is served, the visit is added and the clerk gets a booking request.
+2. Once the clerk confirms, the tenant gets the date, time and who they're meeting, with a reminder the day before.
+3. The office gets a key and meter checklist for the day.
+4. When the report is ready, the tenant gets it with a link to sign or comment, and reminders until your deadline.
+5. Signed reports and comments are filed with the tenancy, and anything unsigned by the deadline is flagged to the property manager.
+6. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+The inventory itself, the condition notes and photos, and every decision about deductions and disputes. Your deposit scheme's rules and any advice you take. The workflow doesn't write or judge reports; it books, confirms, chases and files. For the deposit deadline after move-in, see [tenancy deposit protection reminders](https://mikeautomations.com/en/tenancy-deposit-protection-30-day-reminder/). For renewals, see [tenancy renewal reminders](https://mikeautomations.com/en/tenancy-renewal-reminders-letting-agents/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how you book clerks, hand over keys and store reports today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your property software where it allows a connection, a shared calendar, email and shared folders), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your inventory or property software already handles booking, confirmations and sign-off the way you want, you don't need this, and we'll say so on the call.
+
+### Does it work with an external inventory clerk?
+Yes. The clerk gets booking requests by email and confirms with one click, or your team confirms for them.
+
+### Does the tenant have to sign the report?
+That's between you, the landlord and your deposit scheme. The workflow sends the report, chases the tenant until your deadline and files what comes back.
+
+### Can it handle check-outs too?
+Yes. When notice is served, the check-out is booked and the signed check-in report is attached so the clerk has it on the day.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 

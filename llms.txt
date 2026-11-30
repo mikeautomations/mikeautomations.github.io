@@ -436,6 +436,9 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Plan of care recertification](https://mikeautomations.com/en/physical-therapy-plan-of-care-recertification-tracking/): Track every therapy plan of care: signature requests sent to the referring provider early, unsigned plans chased, recert dates seen before they pass.
 - [Payer enrollment tracking](https://mikeautomations.com/en/payer-enrollment-application-tracking/): Track every payer enrollment: one row per provider and payer, follow-ups on a schedule, missing items chased and effective dates checked before billing.
 - [Gutter cleaning reminders](https://mikeautomations.com/en/gutter-cleaning-seasonal-reminders/): Gutter cleaning reminders: last year's customers invited back before the busy weeks, bookings confirmed, photos sent and repair quotes followed up.
+- [Construction draw tracking](https://mikeautomations.com/en/construction-loan-draw-request-tracking/): Track every construction loan draw: the lender's checklist, missing waivers and invoices, the inspection date and when funds land, in one list.
+- [Self storage late payments](https://mikeautomations.com/en/self-storage-late-payment-reminders/): Late payment reminders for self storage: a friendly text before and after the due date, failed card follow-up and a daily list for staff calls.
+- [Inventory check-in and check-out](https://mikeautomations.com/en/inventory-check-in-and-check-out-bookings-letting-agents/): Book every inventory check-in and check-out, confirm the tenant and clerk, send the report and chase the tenant's sign-off or comments on time.
 
 ## Blog
 - [All articles](https://mikeautomations.com/en/blog/)
