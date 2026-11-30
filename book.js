@@ -1,6 +1,41 @@
 // /en/book/ and /he/book/ (src/app/landing/book-page.tsx): free times from Michael's calendar, then the booking.
 // Talks only to Michael's own Apps Script web app (apps-script/lead-booking.gs). No cookies, no other services.
+// Country codes whose numbers are written at home with a trunk 0 (UK 07700..., Israel 054...). Visitors often keep
+// that 0 after the country code ("+972 054-698-0558", "+44 07700 900123"); in international format it must go.
+// Country codes are prefix-free, so a match at the start is the real code. Italy (39) is left out on purpose: there
+// the 0 is part of the number. Mirrored in apps-script/lead-booking.gs (normalizePhone).
+var BOOK_TRUNK0_CC = ["972", "971", "966", "962", "353", "380", "234", "254", "880", "44", "49", "33", "31", "32", "41", "43", "61", "64", "27", "91", "90", "20", "62", "66", "81", "82", "86", "63", "60", "92", "84", "98", "94", "95"];
+/** Any typed phone to E.164 (+CC digits); spaces, dashes, brackets and direction marks are dropped. A leading 0 takes the page's default country code; 00 becomes +;
+ *  a 0 right after a +CC that uses a trunk 0 is dropped. Returns "" for nothing usable. */
+function bookPhone(raw, cc) {
+  var p = String(raw || "").replace(/[^\d+]/g, "");
+  if (!p) return "";
+  if (p.indexOf("00") === 0) p = "+" + p.slice(2);
+  else if (p.charAt(0) === "0") p = "+" + cc + p.slice(1);
+  if (p.charAt(0) === "+") {
+    var codes = BOOK_TRUNK0_CC.slice().sort(function (a, b) { return b.length - a.length; });
+    for (var i = 0; i < codes.length; i++) {
+      var c = codes[i];
+      if (p.indexOf("+" + c) === 0) {
+        if (p.charAt(c.length + 1) === "0") p = "+" + c + p.slice(c.length + 2).replace(/^0+/, "");
+        break;
+      }
+    }
+  }
+  return p;
+}
+/** Free-times request with a time limit: a slow or broken feed must never leave the page on "Loading...". */
+function bookFetchSlots(url, ms, fetchFn) {
+  var f = fetchFn || fetch;
+  var ctl = typeof AbortController === "function" ? new AbortController() : null;
+  var timer = setTimeout(function () { if (ctl) ctl.abort(); }, ms);
+  var timeout = new Promise(function (_, reject) { setTimeout(function () { reject(new Error("timeout")); }, ms + 50); });
+  return Promise.race([f(url, ctl ? { signal: ctl.signal } : {}).then(function (r) { return r.json(); }), timeout])
+    .then(function (j) { return j && j.ok && Array.isArray(j.slots) ? j.slots : []; }, function () { return []; })
+    .then(function (slots) { clearTimeout(timer); return slots; });
+}
 (() => {
+  if (typeof document === "undefined") return;
   const form = document.getElementById("bk-form");
   if (!form) return;
   const endpoint = form.dataset.endpoint;
@@ -27,10 +62,29 @@
   }
   form.addEventListener("change", (e) => { if (e.target && e.target.name === "slot") showTz(); });
 
+  // No free times (feed slow, broken or empty): say so, and give the two direct ways to reach Michael.
+  // The form below still sends without a time.
+  function noSlots() {
+    list.textContent = "";
+    const p = el("p", "bk-noslots", t.noSlots + " ");
+    const links = [];
+    if (form.dataset.email) links.push([form.dataset.email, lang === "he" ? "מייל" : "Email Michael"]);
+    if (form.dataset.wa) links.push([form.dataset.wa, lang === "he" ? "וואטסאפ" : "WhatsApp"]);
+    links.forEach(([href, label], k) => {
+      if (k) p.append(" · ");
+      const a = el("a", "underline", label); a.href = href;
+      if (/^https?:/.test(href)) { a.target = "_blank"; a.rel = "noopener"; }
+      p.append(a);
+    });
+    list.append(p);
+  }
+
   function render(slots) {
     const tz = localTz;
     list.textContent = "";
-    if (!slots.length) { list.textContent = t.noSlots; return; }
+    list.classList.remove("bk-loading");
+    list.removeAttribute("aria-busy");
+    if (!slots.length) { noSlots(); return; }
     const dayFmt = new Intl.DateTimeFormat(locale, { weekday: "long", day: "numeric", month: "long", timeZone: tz });
     const timeFmt = new Intl.DateTimeFormat(locale, { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: tz });
     const days = new Map();
@@ -90,10 +144,9 @@
   }
 
   if (endpoint) {
-    fetch(endpoint + "?slots=1&lang=" + lang)
-      .then((r) => r.json())
-      .then((j) => { if (j && j.ok && Array.isArray(j.slots)) render(j.slots); else render([]); })
-      .catch(() => render([]));
+    list.classList.add("bk-loading");
+    list.setAttribute("aria-busy", "true");
+    bookFetchSlots(endpoint + "?slots=1&lang=" + lang, 7000).then(render);
   } else render([]);
 
   form.addEventListener("submit", async (e) => {
@@ -103,9 +156,7 @@
     // Phone: international format. A leading 0 takes the page's default country code (+44 on /en/, +972 on /he/).
     const ph = form.elements.phone;
     const cc = (ph && ph.dataset.cc) || (lang === "he" ? "972" : "44");
-    let phone = ph ? ph.value.replace(/[\s().-]/g, "") : "";
-    if (phone.startsWith("00")) phone = "+" + phone.slice(2);
-    else if (phone.startsWith("0")) phone = "+" + cc + phone.slice(1);
+    const phone = ph ? bookPhone(ph.value, cc) : "";
     // No leading 0 and no "+": the country code is missing, so ask for it instead of guessing (Codex 30/11).
     if (ph) {
       ph.setCustomValidity(/^\+[1-9]\d{7,14}$/.test(phone) ? "" : (ph.dataset.bad || "Invalid phone"));

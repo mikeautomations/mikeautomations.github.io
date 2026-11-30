@@ -14,6 +14,14 @@
   const endpoint = "https://script.google.com/macros/s/AKfycbwh8GhUq0JYhJmF-F_FXLD4jeKJQtCeXOL7AOQG6fAf1lKcs7pZz_xwYFyf3d_V5RJY/exec";
   const accessKey = "";
   const viaScript = true;
+  // After a failed send: one direct way to reach Michael (data-err-href, tool-skin.ts), so the lead is not lost.
+  const reach = (f, status) => {
+    if (!f.dataset.errHref) return;
+    const a = document.createElement("a");
+    a.href = f.dataset.errHref; a.textContent = f.dataset.errLink || f.dataset.errHref; a.className = "underline";
+    if (/^https?:/.test(a.href)) { a.target = "_blank"; a.rel = "noopener"; }
+    status.append(" ", a);
+  };
   // "Get new free tools by email" (src/app/landing/tool-skin.ts): the address goes to Michael's own sheet via his script.
   document.querySelectorAll("form[data-subscribe]").forEach((f) => f.addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -29,6 +37,7 @@
     } catch {}
     btn.disabled = false;
     status.textContent = ok ? f.dataset.ok : f.dataset.err;
+    if (!ok) reach(f, status);
     if (ok && window.formSubmitted) window.formSubmitted(f);
     if (ok && f.dataset.pdf) { const a = document.createElement("a"); a.href = f.dataset.pdf; a.textContent = f.dataset.pdfLink; a.download = ""; a.className = "tool-sub-pdf"; status.append(" ", a); }
     if (ok) email.value = "";
@@ -48,6 +57,7 @@
     } catch {}
     btn.disabled = false;
     status.textContent = ok ? f.dataset.ok : f.dataset.err;
+    if (!ok) reach(f, status);
     if (ok && window.formSubmitted) window.formSubmitted(f);
     if (ok) f.reset();
   }));
