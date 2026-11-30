@@ -326,6 +326,7 @@ https://mikeautomations.com/en/email-signature-generator/
 https://mikeautomations.com/en/auto-reply-message-generator/
 https://mikeautomations.com/en/uk-vat-calculator/
 https://mikeautomations.com/en/late-payment-interest-calculator/
+https://mikeautomations.com/en/reconciliation-time-calculator/
 https://mikeautomations.com/en/admin-time-calculator/
 https://mikeautomations.com/en/quote-follow-up-generator/
 https://mikeautomations.com/en/working-days-calculator/
@@ -356,6 +357,7 @@ https://mikeautomations.com/en/timesheet-generator/
 https://mikeautomations.com/en/probate-document-checklist/
 https://mikeautomations.com/en/real-estate-follow-up-message-generator/
 https://mikeautomations.com/en/client-check-in-message-generator/
+https://mikeautomations.com/en/crypto-exchange-support-macro-generator/
 https://mikeautomations.com/en/short-term-rental-message-generator/
 https://mikeautomations.com/en/client-document-request-generator/
 https://mikeautomations.com/en/missed-call-text-generator/
@@ -565,6 +567,7 @@ https://mikeautomations.com/he/google-review-link/
 https://mikeautomations.com/he/whatsapp-link/
 https://mikeautomations.com/he/auto-reply-messages/
 https://mikeautomations.com/he/email-signature-generator/
+https://mikeautomations.com/he/reconciliation-time-calculator/
 https://mikeautomations.com/he/admin-time-calculator/
 https://mikeautomations.com/he/quote-follow-up-generator/
 https://mikeautomations.com/he/working-days-calculator/
@@ -592,6 +595,7 @@ https://mikeautomations.com/he/work-order/
 https://mikeautomations.com/he/timesheet/
 https://mikeautomations.com/he/lead-follow-up-messages/
 https://mikeautomations.com/he/client-check-in-messages/
+https://mikeautomations.com/he/exchange-support-messages/
 https://mikeautomations.com/he/guest-messages/
 https://mikeautomations.com/he/missed-call-text/
 https://mikeautomations.com/he/waiting-list/

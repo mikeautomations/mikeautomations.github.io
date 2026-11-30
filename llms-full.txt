@@ -834,6 +834,9 @@ We start with a [free 15-minute call](https://mikeautomations.com/call/) about h
 ### Free tools for bookkeepers
 The free [working days calculator](https://mikeautomations.com/en/working-days-calculator/) counts business days to each filing date, and the [invoice generator](https://mikeautomations.com/en/free-invoice-generator/) makes the monthly bookkeeping invoice.
 
+### Free tool: what reconciliation costs you
+The free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours you spend matching accounts and chasing breaks each month, and what that time costs. It shows the cost of the manual work only, not a saving.
+
 ### Can it be ready before tax season?
 Yes. The workflow is built in 2-3 days. If we start in November or December, it's live well before the first W-2s go out.
 
@@ -1555,6 +1558,9 @@ In the UK, the FCA is the anti-money laundering supervisor of cryptoasset busine
 
 ### How Mike Automations builds it
 A [free 15-minute call](https://mikeautomations.com/call/) about the workflow that costs your team the most time. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/) for a single workflow (larger custom systems from $5,000), and you pay once it's running and you're happy with it. Not sure where to start? [Build your plan](https://mikeautomations.com/en/plan/) in two minutes, or read [how long business automation takes](https://mikeautomations.com/en/blog/how-long-does-business-automation-take/).
+
+### Free tools for finance teams
+Two free tools that run in your browser and store nothing: the [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours spent matching accounts and chasing breaks, and the [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes replies for a missing deposit, a withdrawal under review and slow verification. Neither gives legal or financial advice.
 
 ### What is fintech workflow automation?
 It's using software to run the repeated back-office steps around a financial product, such as collecting onboarding documents, routing support requests and building reports, so your team spends its time on decisions instead of copying and chasing.
@@ -6840,6 +6846,9 @@ A [free 15-minute call](https://mikeautomations.com/call/) about how claims run 
 ### Free tools for claim updates
 The free [auto-reply message generator](https://mikeautomations.com/en/auto-reply-message-generator/) writes the instant reply when a client reports a claim, and the [working days calculator](https://mikeautomations.com/en/working-days-calculator/) counts working days between updates.
 
+### Free tool for status replies
+The same idea works in other finance teams that answer status questions all day. The free [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes five ready replies for a missing deposit, a withdrawal under review, documents needed, a slow verification and a resolved request.
+
 ### How often should a broker update a client on their claim?
 Whenever something changes, and at an agreed interval when nothing has, such as every week or two. A short message saying the claim is still with the insurer, what you are waiting for and when you will chase it stops most worried calls.
 
@@ -8233,6 +8242,9 @@ A [free 15-minute call](https://mikeautomations.com/call/) about how you open pr
 
 ### Free tool for probate documents
 The free [probate document checklist](https://mikeautomations.com/en/probate-document-checklist/) lists what GOV.UK says you need to apply for probate in England and Wales, with a source for each item, and the [client document request generator](https://mikeautomations.com/en/client-document-request-generator/) writes the request and reminders you send to the family.
+
+### Free tool for document requests
+Asking customers for documents is a common support job in any regulated business. The free [support macro generator](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) has a ready message that asks for documents with an upload link, and one for when a review is taking longer. Check the wording with whoever handles compliance for you.
 
 ### How do I get executors to send documents faster?
 Send one clear list with an upload link, explain in a sentence why each item is needed, and remind them gently every week or so about only what is missing. A phone call after the second reminder is kinder than a fourth email.
@@ -20354,6 +20366,9 @@ A [free 15-minute call](https://mikeautomations.com/call/) about your trust acco
 
 ### Free tools for law firms
 The free [working days calculator](https://mikeautomations.com/en/working-days-calculator/) helps you set a sign-off date a fixed number of working days after each statement arrives.
+
+### Free tool for the time it takes
+To see what monthly reconciliation takes your team, the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the matching time and the time spent on unmatched items, and shows the cost per month and per year.
 
 ### Does it know my state's trust accounting rules?
 No. Rules on how often to reconcile and how long to keep records differ by state. You set the schedule, and the workflow follows it.
