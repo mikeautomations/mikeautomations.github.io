@@ -11,7 +11,6 @@
   const done = document.getElementById("bk-done");
   const btn = form.querySelector("button[type=submit]");
   const locale = lang === "he" ? "he-IL" : "en-GB";
-  const SHOW_DAYS = 3;
 
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -41,13 +40,26 @@
       if (!days.has(key)) days.set(key, []);
       days.get(key).push({ iso: s.start, time: timeFmt.format(d), label: key + ", " + timeFmt.format(d) });
     }
+    // One row of day buttons (Today / Tomorrow / Wed 2 Dec, up to MAX_TABS days); a click shows only that day's times.
+    // The first day with free times opens by default. Picked times stay picked when switching days.
+    const MAX_TABS = 7;
+    const ymdFmt = new Intl.DateTimeFormat("en-CA", { timeZone: tz });
+    const shortFmt = new Intl.DateTimeFormat(locale, { weekday: "short", day: "numeric", month: "short", timeZone: tz });
+    const today = ymdFmt.format(new Date()), tomorrow = ymdFmt.format(new Date(Date.now() + 86400e3));
+    const tabs = el("div", "bk-tabs"); tabs.setAttribute("role", "tablist");
+    tabs.setAttribute("aria-label", lang === "he" ? "בחירת יום" : "Pick a day");
+    const groups = [], buttons = [];
     let i = 0;
-    const groups = [];
     for (const [day, times] of days) {
-      const g = el("div", "bk-day");
-      const id = "bk-d" + i;
-      const h = el("h3", null, day); h.id = id;
-      const row = el("div", "bk-times"); row.setAttribute("role", "radiogroup"); row.setAttribute("aria-labelledby", id);
+      if (i >= MAX_TABS) break;
+      const first = new Date(times[0].iso), ymd = ymdFmt.format(first);
+      const name = ymd === today ? (lang === "he" ? "היום" : "Today") : ymd === tomorrow ? (lang === "he" ? "מחר" : "Tomorrow") : shortFmt.format(first);
+      const b = el("button", "bk-tab", name); b.type = "button"; b.id = "bk-t" + i;
+      b.setAttribute("role", "tab"); b.setAttribute("aria-controls", "bk-d" + i); b.title = day;
+      const g = el("div", "bk-day"); g.id = "bk-d" + i;
+      g.setAttribute("role", "tabpanel"); g.setAttribute("aria-labelledby", b.id);
+      const h = el("h3", null, day);
+      const row = el("div", "bk-times"); row.setAttribute("role", "radiogroup"); row.setAttribute("aria-label", day);
       for (const s of times) {
         const lab = el("label");
         const r = el("input"); r.type = "radio"; r.name = "slot"; r.value = s.iso; r.dataset.label = s.label;
@@ -55,17 +67,26 @@
         row.append(lab);
       }
       g.append(h, row);
-      if (i >= SHOW_DAYS) g.hidden = true;
-      groups.push(g);
-      list.append(g);
+      groups.push(g); buttons.push(b); tabs.append(b);
       i++;
     }
-    if (groups.length > SHOW_DAYS) {
-      const more = el("button", "try-btn bk-more", lang === "he" ? "עוד ימים" : "More days");
-      more.type = "button";
-      more.addEventListener("click", () => { groups.forEach((g) => (g.hidden = false)); more.remove(); });
-      list.append(more);
-    }
+    const show = (n) => buttons.forEach((b, k) => {
+      const on = k === n;
+      b.setAttribute("aria-selected", on ? "true" : "false"); b.tabIndex = on ? 0 : -1;
+      groups[k].hidden = !on;
+    });
+    buttons.forEach((b, k) => {
+      b.addEventListener("click", () => show(k));
+      b.addEventListener("keydown", (e) => {
+        const next = { ArrowRight: lang === "he" ? -1 : 1, ArrowLeft: lang === "he" ? 1 : -1 }[e.key];
+        if (!next) return;
+        e.preventDefault();
+        const n = (k + next + buttons.length) % buttons.length;
+        show(n); buttons[n].focus();
+      });
+    });
+    list.append(tabs, ...groups);
+    show(0);
   }
 
   if (endpoint) {
