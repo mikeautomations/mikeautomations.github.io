@@ -95,7 +95,7 @@
     const picked = form.querySelector("input[name=slot]:checked");
     const payload = {
       name: v("name") || v("email").split("@")[0], email: v("email"), phone, business: "", pain: "",
-      prefs: picked ? picked.dataset.label : v("prefs"), slot: picked ? picked.value : "", tz: localTz,
+      prefs: picked ? picked.dataset.label : "", slot: picked ? picked.value : "", tz: localTz,
       page: location.pathname, lang, website: v("website"),
     };
     btn.disabled = true;
