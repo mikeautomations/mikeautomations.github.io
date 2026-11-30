@@ -2,7 +2,7 @@
 
 > Business automation for every kind of small business: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
-Updated: 2026-11-29. Facts summary: https://mikeautomations.com/llms.txt
+Updated: 2026-11-30. Facts summary: https://mikeautomations.com/llms.txt
 
 ## Home: Mike Automations
 Source: https://mikeautomations.com/en/
@@ -20449,6 +20449,192 @@ You change the date on the list, and the customer gets the new date and time win
 
 ### Does it help with next season?
 Yes. Last season's customers, their designs and their storage labels stay on the list, so a rebooking message can go out when you open bookings.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Plan of care recertification tracking: every plan signed before it lapses
+Source: https://mikeautomations.com/en/physical-therapy-plan-of-care-recertification-tracking/
+
+Plan of care recertification tracking works when every patient's plan has its start date, end date and certification status on one list. A simple workflow sends the signature request to the referring physician or practitioner, follows up unsigned plans, warns the clinic before a recertification is due and files the signed copy with the chart. For Medicare, recertification is needed at least every 90 days; your MAC's guidance and your EMR records set the details.
+
+A therapy clinic can have dozens of plans of care out for signature at once, each with a different referring provider. For Medicare patients, the plan must be certified by the physician or practitioner, and recertified at least every 90 days, or sooner if the plan is shorter or changes a lot. The signature requests go by fax, portal or email, and the chasing is done from memory. When a signed plan comes back late or not at all, the visits it covers can become a billing problem. One list with dates and a steady follow-up keeps every plan visible.
+
+### Why plans of care go unsigned
+- The signature request is faxed once and nobody checks it came back
+- The referring office has a new front desk and the request sits in a tray
+- Recertification dates live in each chart, not on one list
+- A plan is changed mid-course and the new version isn't sent for signature
+- Signed copies come back by fax and aren't attached to the right chart
+- Each therapist tracks their own patients in a different way
+
+### What the workflow keeps for each plan
+One row per plan of care. The dates come from your EMR or your own notes; the workflow follows the dates you enter. Certification rules differ by payer, and for Medicare your MAC's guidance and the CMS manuals set the details.
+| Field | Why it matters |
+| --- | --- |
+| Patient, therapist and payer | You know whose plan it is and which rules apply |
+| Referring provider and how their office takes requests | The request goes to the right place the first time |
+| Plan start, plan end and next recertification date | When the reminders start |
+| Date sent and number of follow-ups | You see how long a signature has been waiting |
+| Signed copy received and filed | Proof is with the chart, not in the fax tray |
+| Status: draft, sent, signed, recert due | The front desk sees what's open across the clinic |
+
+### A follow-up you can copy
+Note to the referring office (edit the words in brackets):
+```
+Hi [name], it's [name] from [clinic]. We sent the plan of care for [patient initials, date of birth] on [date] for Dr. [name]'s signature. Could you return the signed copy by [date]? I've attached it again.
+
+If Dr. [name] has questions about the plan, [therapist name] is happy to call. Thank you for your help.
+```
+
+### How the workflow runs
+1. When a plan of care is written or changed, it goes on the list with its dates and the referring provider.
+2. The signature request goes out the way that office prefers, and the date is recorded.
+3. If the signed copy hasn't come back after a few days, the office gets a polite follow-up, and the clinic sees the plan as overdue.
+4. When the signed copy arrives, it's filed with the patient's chart and the row is marked signed.
+5. A couple of weeks before a recertification is due, the therapist gets a reminder to update the plan, and the cycle starts again.
+6. If AI drafts a follow-up, a person reads and approves it before it's sent. No patient details go anywhere your clinic hasn't approved.
+
+### What stays with you
+The evaluation, the plan of care and every clinical decision, made by your therapists. Knowing the rules for each payer, and how your MAC applies Medicare's certification rules. The workflow doesn't write plans, give billing advice or decide if a visit can be billed; it makes sure requests go out, signatures are chased and dates aren't missed. For payer authorizations and visit limits, see [physical therapy prior authorization tracking](https://mikeautomations.com/en/physical-therapy-prior-authorization-tracking/). For keeping patients booked through their plan, see [physio rebooking reminders](https://mikeautomations.com/en/physio-rebooking-reminders/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your clinic, where plan dates live today and how signature requests go out. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your EMR's exports, email or e-fax, and a shared sheet or list), with patient data kept in your own accounts. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your EMR already tracks certifications and chases signatures well, you don't need this, and we'll say so on the call.
+
+### Free tools for clinics
+The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes visit reminders for patients between plan updates.
+
+### Does it know Medicare's certification rules?
+No. Medicare requires recertification at least every 90 days, and your MAC and the CMS manuals set the details. You enter the dates; the workflow follows them and doesn't give billing advice.
+
+### Can it work with our EMR?
+Usually, through the EMR's exports, reports or e-fax. On the call we look at what your system can share and keep patient data in your own accounts.
+
+### What if a referring office never returns the plan?
+After the follow-ups you set, the plan is flagged to a person at the clinic, who decides whether to call the office or the patient.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Payer enrollment tracking: every application followed up until it's live
+Source: https://mikeautomations.com/en/payer-enrollment-application-tracking/
+
+Payer enrollment tracking works when every application has one row: provider, payer, date submitted, reference number, status, last contact and next follow-up date. A simple workflow reminds your team when each follow-up is due, chases the provider for missing documents, records each call or portal check, and confirms the effective date and billing setup before claims go out. Your team still calls the payers and makes every decision.
+
+A new provider can mean a dozen payer applications at once, each with its own portal, phone line and timeline. Some payers answer in days, others take months, and a few go quiet until someone calls. Billing companies and practice managers juggle this in spreadsheets, sticky notes and email threads. When a follow-up is missed, an application can sit with a missing document for weeks, and the provider sees patients they can't bill for yet. One list with dates and reminders keeps every application moving.
+
+### Why enrollment applications stall
+- The payer asked for a missing document and the request sat in a shared inbox
+- Follow-up dates are in one person's head, so nothing happens when they're out
+- Reference numbers and call notes are spread across email, portals and paper
+- Approval arrives but the effective date or location isn't checked before billing
+- The provider doesn't know which forms they still owe
+- Nobody sees which applications have waited longest
+
+### What the workflow keeps for each application
+One row per provider and payer. Timelines vary by payer and change, so the workflow doesn't guess them; your team sets the next follow-up date after each contact.
+| Field | Why it matters |
+| --- | --- |
+| Provider, group and location | You enroll the right entity at the right address |
+| Payer, plan type and how to reach them | Follow-ups go to the right portal or phone line |
+| Date submitted and reference number | Every call starts with the details the payer asks for |
+| Status and anything missing | You see what's blocking each application |
+| Last contact, who you spoke to and next follow-up date | No application goes quiet without someone noticing |
+| Effective date and billing set up (yes or no) | Claims go out only once enrollment is confirmed |
+
+### A request you can copy
+Email to the provider for missing items (edit the words in brackets):
+```
+Hi Dr. [name], it's [name] from [practice or billing company]. [Payer] needs [document] to finish your enrollment. Could you send it by [date]? You can reply to this email with the file or upload it here: [link].
+
+The rest of your applications are on track. I'll send a short update every [day] until they're all live.
+```
+
+### How the workflow runs
+1. When an application is submitted, it goes on the list with the payer, reference number and first follow-up date.
+2. On each follow-up date, the person who owns it gets a reminder with the reference number and the payer's contact details.
+3. After each call or portal check, they log the result and the next date in a short form.
+4. If the payer needs something from the provider, the provider gets a request with an upload link and gentle reminders until it arrives.
+5. When the payer approves, the team confirms the effective date and billing setup, and the row is marked live.
+6. Each week, the manager gets a summary of open applications, oldest first. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+Every application, call and payer conversation, handled by your team. Contracts, rates and the decision to start billing. The workflow doesn't submit applications, talk to payers or tell you an enrollment is complete; it keeps the dates, reminders and notes in one place. For keeping CAQH profiles current, see [CAQH re-attestation reminders](https://mikeautomations.com/en/caqh-re-attestation-reminders-medical-practices/). For license and DEA dates, see [DEA registration and license renewal tracking](https://mikeautomations.com/en/dea-registration-and-license-renewal-tracking/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your providers, your payers and where enrollment notes live today. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (a shared sheet, email and a simple form), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If a credentialing platform already tracks every application and follow-up for you, you don't need this, and we'll say so on the call.
+
+### Does it know how long each payer takes?
+No. Timelines vary by payer and change. Your team sets the next follow-up date after each contact, and the workflow reminds them when it comes.
+
+### Can a billing company use it across clients?
+Yes. One list can be grouped by client, so each clinic can get its own summary and you see the whole workload.
+
+### Is any patient data involved?
+Usually not. Enrollment tracking uses provider and payer details. Everything stays in your own accounts.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Gutter cleaning reminders: last year's customers booked before the rush
+Source: https://mikeautomations.com/en/gutter-cleaning-seasonal-reminders/
+
+Gutter cleaning reminders work when every customer has their last clean date, property notes and usual season on one list. A simple workflow invites them back a few weeks before the busy weeks, offers dates, confirms the day before, sends before and after photos with the invoice, and follows up any repair you spotted. You set the timing for each customer; the workflow sends the messages.
+
+Most gutter cleaning is repeat work: the same houses, once or twice a year, often before winter and again in spring. But the reminder usually depends on the customer remembering you, or on you working through last year's invoices by hand. When the busy weeks come, the schedule fills with whoever called first, and good customers book someone else. A list of last year's jobs and a few well-timed messages bring them back without a single cold call.
+
+### Why repeat gutter work slips away
+- Last year's customers are in old invoices, not on a list anyone works through
+- Reminders go out late, when the schedule is already full
+- Access notes (ladder spots, gates, dogs) are forgotten
+- Before and after photos stay on the phone and never reach the customer
+- A loose bracket or a leaking joint is mentioned on site and never quoted
+- Customers who want two cleans a year only get one
+
+### What the workflow keeps for each customer
+One row per property. You decide when each customer should hear from you; properties under trees may want more cleans, others once a year. The workflow uses the timing you set.
+| Field | Why it matters |
+| --- | --- |
+| Address, contact and how they like to be messaged | The reminder reaches them the way they read it |
+| Last clean date and usual season | When the invite goes out |
+| Property notes: floors, access, parking, pets | The crew arrives with the right kit |
+| Last price and anything extra (downpipes, fascias) | The quote matches what they had before |
+| Repairs spotted and quote status | Extra work is followed up, not forgotten |
+| Status: invited, booked, done, paid | You see what's open for the season |
+
+### An invite you can copy
+Text or email to last year's customer (edit the words in brackets):
+```
+Hi [first name], it's [name] from [company]. We cleared your gutters in [month] last year. We're booking [street or area] for [week or month] now. Would [day] or [day] suit? It's the same price as last time, [price], with photos sent after.
+
+Just reply with a day, or reply STOP and we won't message about this again.
+```
+
+### How the workflow runs
+1. Last year's jobs go on one list, from your invoices or job app.
+2. A few weeks before the busy weeks, each customer gets an invite with dates for their area.
+3. Bookings go in the crew's calendar with the property notes and access details.
+4. The day before, the customer gets a short reminder, and a note if the weather moves the job.
+5. After the clean, the crew's before and after photos go to the customer with the invoice, and any repair they spotted gets a quote follow-up.
+6. The next reminder date is set from your timing. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+The work at height, the safety decisions and every price, decided by you and your crew. Which customers to invite and when. The workflow doesn't quote, schedule crews on its own or judge the weather; it keeps the list, sends the messages you approve and follows up what you spotted. For other repeat cleaning work, see [carpet cleaning repeat booking reminders](https://mikeautomations.com/en/carpet-cleaning-repeat-booking-reminders/) and [window cleaning round messages and payments](https://mikeautomations.com/en/window-cleaning-round-messages-and-payments/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your customers, where last year's jobs live and how you book work now. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (a spreadsheet, your calendar, text messages or email), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your job app already sends seasonal reminders and you're happy with them, you don't need this, and we'll say so on the call.
+
+### Free tools for repeat customers
+The free [appointment reminder generator](https://mikeautomations.com/en/appointment-reminder-generator/) writes the day-before reminders and access notes for customers.
+
+### How early should customers hear from us?
+That's your call. Many businesses invite last year's customers a few weeks before their busy weeks, so the schedule fills with repeat work first. You set the timing.
+
+### Can it group bookings by area?
+Yes. Invites can go out street by street or area by area, so the crew's days are close together.
+
+### What about customers who don't reply?
+They get one gentle follow-up, then nothing until next season unless you choose otherwise. Anyone who opts out is never messaged about it again.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.

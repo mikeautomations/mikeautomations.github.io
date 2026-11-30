@@ -2,7 +2,7 @@
 
 > Business automation for every kind of small business: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
-Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מערכות ואוטומציות") is Michael Gershman: one person who maps how a small service business works, then builds and supports workflow automations, custom internal systems and AI agents. A person always approves anything AI prepares. Updated: 2026-11-29.
+Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מערכות ואוטומציות") is Michael Gershman: one person who maps how a small service business works, then builds and supports workflow automations, custom internal systems and AI agents. A person always approves anything AI prepares. Updated: 2026-11-30.
 
 - Who: Michael Gershman, founder of Mike Automations, a native English speaker. One person maps, builds and supports every workflow; no account managers. About: https://mikeautomations.com/en/about/
 - Where: based in Haifa, Israel, and works remotely on UK hours. No office; the Sheffield address below is a UK mailing address for post only.
@@ -433,6 +433,9 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Time entry reminders for law firms](https://mikeautomations.com/en/law-firm-time-entry-reminders/): Daily time entry reminders for attorneys: a nudge when a day has no time logged, a draft from the calendar, and gaps flagged before billing.
 - [Retainer hours alerts for agencies](https://mikeautomations.com/en/agency-retainer-hours-tracking-alerts/): Retainer hours tracking for agencies: hours used per client each week, alerts at your thresholds, and the overage talk before the month ends.
 - [Holiday lighting scheduling](https://mikeautomations.com/en/holiday-lighting-installation-and-takedown-scheduling/): Christmas light installation scheduling: deposit, install date, reminders, takedown booked at the sale and stored lights labeled for next year.
+- [Plan of care recertification](https://mikeautomations.com/en/physical-therapy-plan-of-care-recertification-tracking/): Track every therapy plan of care: signature requests sent to the referring provider early, unsigned plans chased, recert dates seen before they pass.
+- [Payer enrollment tracking](https://mikeautomations.com/en/payer-enrollment-application-tracking/): Track every payer enrollment: one row per provider and payer, follow-ups on a schedule, missing items chased and effective dates checked before billing.
+- [Gutter cleaning reminders](https://mikeautomations.com/en/gutter-cleaning-seasonal-reminders/): Gutter cleaning reminders: last year's customers invited back before the busy weeks, bookings confirmed, photos sent and repair quotes followed up.
 
 ## Blog
 - [All articles](https://mikeautomations.com/en/blog/)
