@@ -56,7 +56,7 @@ Yes. Every build has a simple off switch, and the one-page guide shows where it 
 You do. It runs in your accounts. If we stop working together, it keeps running, and I hand over everything you need.
 
 ### Where are you based?
-I'm Michael, a native English speaker. I'm based in Haifa, Israel, and I work remotely with businesses in the UK, US, Ireland, Canada, Australia, New Zealand and Europe, on UK hours. Calls are Monday to Thursday, 2-6 PM UK time (usually 9 AM-1 PM in New York). Everything else is by email. The Sheffield address on this site is a UK mailing address for post only. It isn't an office.
+I'm Michael, a native English speaker. I'm based in Haifa, Israel, and I work remotely with businesses in the UK, US, Ireland, Canada, Australia, New Zealand and Europe, on UK hours. Calls are 7 days a week, 7am-7pm UK time (9:00-21:00 in Israel). Everything else is by email. The Sheffield address on this site is a UK mailing address for post only. It isn't an office.
 
 ### Can it be ready before the January deadline?
 Yes. The build takes 2-3 days. Start in November and it's chasing records well before 31 January.
@@ -164,7 +164,7 @@ We build it. It runs. Then you pay.
 ### The timeline at a glance
 | Step | When | Your part |
 | --- | --- | --- |
-| Free call | Monday to Thursday, 2-6 PM UK time | 15 minutes |
+| Free call | 7 days a week, 7am-7pm UK time | 15 minutes |
 | Written plan | Within 48 hours of the call | Read it, then say yes or no |
 | Build | Usually 2-3 days | Approve the wording of any client message |
 | Walkthrough | When the build is ready | 30 minutes |
@@ -212,7 +212,7 @@ I write them myself, from the way these jobs actually run: what gets chased, whi
 I don't have client case studies to quote yet, so I don't quote any. Examples on the site are marked as illustrations. I'm not an accountant or a lawyer: the guides cover the process side, and for tax or legal questions you should ask a qualified professional.
 
 ### Where I work
-I'm based in Haifa, Israel, and I work remotely with businesses in the UK, US, Ireland, Canada, Australia, New Zealand and Europe, on UK hours. Calls are Monday to Thursday, 2-6 PM UK time (usually 9 AM-1 PM in New York). Everything else is by email, and you'll usually hear back the same working day.
+I'm based in Haifa, Israel, and I work remotely with businesses in the UK, US, Ireland, Canada, Australia, New Zealand and Europe, on UK hours. Calls are 7 days a week, 7am-7pm UK time (9:00-21:00 in Israel). Everything else is by email, and you'll usually hear back the same working day.
 The Sheffield address on this site is a UK mailing address for post only. It isn't an office.
 
 ### What I do
@@ -245,7 +245,7 @@ You're buying a result, not my time, so the price is fixed in writing before any
 ### Details
 - Business Mike Automations
 - Email mikelgershman@gmail.com
-- Calls Monday to Thursday, 2-6 PM UK time
+- Calls 7 days a week, 7am-7pm UK time
 - UK mailing address (post only) Flat 87, Wayne Grove, Sheffield S35 4FX, United Kingdom
 
 ### Find me
@@ -255,7 +255,7 @@ You're buying a result, not my time, so the price is fixed in writing before any
 ## Contact (Mike Automations): Contact Michael: book a free 15-minute call.
 Source: https://mikeautomations.com/en/contact/
 
-The quickest way to reach Mike Automations is a free 15-minute call with Michael, Monday to Thursday, 2-6 PM UK time. No pitch: you'll know in 15 minutes whether your workflow is worth automating, and if it is, a written plan with a fixed price follows within 48 hours. You can also email mikelgershman@gmail.com.
+The quickest way to reach Mike Automations is a free 15-minute call with Michael, 7 days a week, 7am-7pm UK time. No pitch: you'll know in 15 minutes whether your workflow is worth automating, and if it is, a written plan with a fixed price follows within 48 hours. You can also email mikelgershman@gmail.com.
 
 ### What happens after you book
 1. You get a calendar invite for the call.
@@ -4405,7 +4405,7 @@ The same prices as on the [pricing page](https://mikeautomations.com/en/pricing/
 - Doesn't: design websites, run ads or do marketing work. That's yours.
 - Doesn't: resell software, take a cut of licences, or hold client accounts.
 - Doesn't: let AI send anything to a customer without a person approving it.
-- Doesn't: offer round-the-clock support. Calls are Monday to Thursday, 2-6 PM UK time.
+- Doesn't: offer round-the-clock support. Calls are 7 days a week, 7am-7pm UK time.
 
 ### A note you can send your client
 Email to your client before the build starts:
