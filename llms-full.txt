@@ -21337,6 +21337,159 @@ Often, if the software can connect to other tools or export shifts and workers. 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Month-end close for bookkeepers: every client tracked, every open item chased
+Source: https://mikeautomations.com/en/month-end-close-client-follow-up-bookkeepers/
+
+A month-end close workflow for a bookkeeping firm opens one record per client at the start of each month, sends the client their open items (missing statements, receipts, transactions to explain), reminds them until a cut-off you set, moves the close to review when the books are ready, and sends the reports only after a reviewer approves. One list shows every client, its stage and what it's waiting on.
+
+With ten clients, a month-end close lives in your head. With forty, it lives in a spreadsheet nobody updates, a pile of emails asking for the same bank statement, and a few clients who are always a month behind. The work itself (reconciling, adjusting, reviewing) needs a bookkeeper. The chasing, the status updates and the reminders don't. A simple workflow does those parts the same way every month.
+
+### Where month-end closes get stuck
+- The same client is asked for the same statement three times
+- Nobody can say which closes are done and which are waiting on the client
+- Questions about transactions go out late, so answers come back after the cut-off
+- Reports go to the client before anyone has reviewed them
+- A client who sends nothing gets no follow-up until next month
+
+### The close, step by step
+| Stage | Who | What happens |
+| --- | --- | --- |
+| Open | Workflow | A close record for each client on the day you choose |
+| Client items | Workflow | Open items sent to the client, with reminders to your cut-off |
+| Books | Bookkeeper | Reconciliations and adjustments in your accounting software |
+| Review | Reviewer | Checks the books and approves or sends back |
+| Deliver | Workflow, after approval | Reports sent and the close marked done |
+| Stuck | Workflow | Daily list of closes past their date and why |
+
+### How the workflow runs
+1. On the day you choose, a close record opens for every active client, with the month and the bookkeeper.
+2. The client gets one message listing what's missing: statements, receipts or transactions to explain, with a link to reply or upload.
+3. Reminders go out until the items arrive or your cut-off passes. Then the bookkeeper is told, so it's a call, not another email.
+4. When the bookkeeper marks the books ready, the close moves to review and the reviewer is notified.
+5. Once the reviewer approves, the reports go to the client from your template and the close is marked done.
+6. Every morning, one list shows each close, its stage and what it's waiting on.
+7. If AI drafts a question or an email, a person reads and approves it before it's sent.
+
+### What stays with you
+The bookkeeping itself: reconciliations, adjustments, categorisation decisions and the review. Your cut-off dates and what each client must send. The workflow handles the asking, the reminders and the status. For the question list, see [uncategorized transactions client questions](https://mikeautomations.com/en/uncategorized-transactions-client-questions/). For statements and receipts in general, see [bookkeeper document collection](https://mikeautomations.com/en/bookkeeper-document-collection/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how you run the close today, where the client list lives and how clients send things. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your email, a sheet or your practice software where it allows a connection, and your file storage), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your practice software already does this the way you want, you don't need this, and we'll say so on the call.
+
+### Does it do the reconciliations?
+No. Reconciling, adjusting and reviewing stay with your bookkeepers in your accounting software. The workflow handles client requests, reminders, status and sending reports after approval.
+
+### Can each client have a different close date?
+Yes. Each client can have its own open date and cut-off. The workflow follows whatever you set.
+
+### Will it work with our practice software?
+Often, if the software can connect to other tools or export a client list. If not, a shared sheet is enough. We check this on the call.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Merchant onboarding document collection: complete files, fewer back-and-forths
+Source: https://mikeautomations.com/en/merchant-onboarding-document-collection-payment-providers/
+
+A merchant onboarding workflow for an ISO, payment facilitator or merchant services agent sends each applicant the document list for their business type, records what arrives, reminds them about what's missing, flags details that don't match (business name, address, owner) for a person to check, and passes the file to underwriting only when it's complete. Underwriting and every approval decision stay with your team.
+
+A merchant signs up, sends half the documents, and goes quiet. Underwriting finds the bank statement is in a different name, asks again, and another few days pass. Meanwhile the sales agent keeps asking where the account is. The documents you need depend on your acquirer, sponsor bank and the merchant's risk level, so no software list is right for everyone. A workflow built on your own list does the asking and the tracking, so your team spends its time on the review.
+
+### Where merchant applications stall
+- The merchant gets a generic list and sends the wrong documents
+- Missing items are chased by hand, one email at a time
+- Underwriting finds a name or address mismatch late, after the file was sent
+- Sales agents can't see which applications are waiting on the merchant
+- Applications that go quiet are never followed up
+
+### From application to underwriting
+| Step | Who | What happens |
+| --- | --- | --- |
+| Application | Merchant | Form with business type, owner and expected volume |
+| Document list | Workflow | Your list for that business type, with an upload link |
+| Chasing | Workflow | Reminders for missing items until your cut-off |
+| Consistency | Workflow, a person decides | Names and addresses compared; mismatches flagged |
+| Hand-off | Workflow | Complete file passed to underwriting |
+| Decision | Underwriting | Approves, declines or asks for more |
+
+### How the workflow runs
+1. A new application from your form or CRM becomes one record with the business type and the agent.
+2. The merchant gets your document list for that type, with one upload link, and the agent is copied.
+3. Each upload is filed and ticked off. Reminders go out for what's still missing until your cut-off, then the agent is told.
+4. The workflow compares the business name, address and owner across the documents and flags anything that doesn't match for a person to check.
+5. When the file is complete, it goes to underwriting with a short summary of what's in it.
+6. If underwriting asks for more, the request goes to the merchant and the chasing starts again.
+7. If AI reads a document or drafts a message, a person checks it before anything is sent or decided.
+
+### What stays with you
+Your document list, which comes from your acquirer, sponsor bank and your own risk policy. Underwriting, KYC and KYB checks, and every approval or decline. Where documents are stored and how long they're kept. The workflow only asks, files, reminds and flags. For individual customers at a broker, see [KYC document collection for trading platforms](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how applications reach you, what your document lists are and where files go today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your CRM or application form, email and secure file storage), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your onboarding platform already does this the way you want, you don't need this, and we'll say so on the call.
+
+### Does it approve merchants?
+No. Underwriting, KYC and KYB checks and every decision stay with your team. The workflow collects, reminds and flags.
+
+### Which documents does it ask for?
+Yours. The list comes from your acquirer, sponsor bank and risk policy, and can differ by business type.
+
+### Where are the documents stored?
+In storage you already control, with access limited to the people who need it. We agree this on the call.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Pending cancellation notices: one log, one policy, applied every time
+Source: https://mikeautomations.com/en/pending-cancellation-follow-up-insurance-agencies/
+
+A pending cancellation workflow for an insurance agency logs each carrier notice (policy, reason, cancellation date), applies the agency's own written policy for that kind of policy, creates the right task for the account manager, records every contact, and checks after the cancellation date whether the policy was reinstated or cancelled. Whether to contact the client at all is the agency's decision, made with its E&O carrier.
+
+Pending cancellation notices arrive by email, in carrier portals and in the download, and they're easy to miss. Some agencies call every client; others, on E&O advice, don't contact clients about direct-bill payments at all. E&O advisers warn that the risky part is doing it for some clients and not others. A workflow can't choose your policy, but it can make sure every notice is logged and handled exactly the way you decided.
+
+### Where pending cancellations go wrong
+- A notice sits in a shared inbox until after the cancellation date
+- Some clients get a call and others don't, with no written reason
+- Nobody records who was contacted, when and how
+- Nobody checks afterwards whether the policy was reinstated or cancelled
+- A client with a lapsed policy finds out when they make a claim
+
+### From notice to outcome
+| Step | Who | What happens |
+| --- | --- | --- |
+| Notice | Workflow | Logged with policy, reason and cancellation date |
+| Policy check | Workflow | Your written rule for that billing type and reason |
+| Task | Workflow | Task for the account manager, or a note that no contact is the policy |
+| Contact | Account manager | Call, email or text from your template, if your policy says so |
+| Record | Workflow | Every attempt logged with the date |
+| Outcome | Workflow, then a person | Check after the date: reinstated or cancelled |
+
+### How the workflow runs
+1. Notices from carrier emails or your download are logged in one list with the policy, the reason and the cancellation date.
+2. The workflow looks up your written policy for that billing type and reason, so every notice is handled the same way.
+3. If your policy is to contact the client, the account manager gets a task with a due date and a message drafted from your approved template.
+4. Every contact attempt is recorded. If your policy is no contact, that's recorded too.
+5. After the cancellation date, the workflow creates a check: was the policy reinstated or cancelled? The answer goes in the client file.
+6. One list shows every open notice and how close it is to its date.
+7. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+Your pending cancellation policy, decided with your E&O carrier. Every conversation with the client, any advice about cover, and any reinstatement request to the carrier. The workflow only logs, assigns tasks and reminds. For renewals, see [insurance broker renewal reminders](https://mikeautomations.com/en/insurance-broker-renewal-reminders/). For claims, see [insurance broker claims updates](https://mikeautomations.com/en/insurance-broker-claims-updates/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how notices reach you, what your written policy is and where you track tasks today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your agency management system where it allows a connection, email and a shared sheet), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your agency management system already does this the way you want, you don't need this, and we'll say so on the call.
+
+### Should we contact clients about pending cancellations?
+That's your agency's decision, made with your E&O carrier. The workflow applies whatever written policy you choose, the same way every time.
+
+### Does it reinstate policies?
+No. Reinstatements and every conversation with the carrier or client stay with your team.
+
+### Will it work with our agency management system?
+Often, if the system can connect to other tools or send notices by email. If not, a shared sheet is enough. We check this on the call.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 

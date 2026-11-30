@@ -452,6 +452,9 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [PI case status updates](https://mikeautomations.com/en/personal-injury-client-case-status-updates/): Send personal injury clients a short update at each case milestone, so they stop calling for news. An attorney approves anything that matters.
 - [End of tenancy cleans](https://mikeautomations.com/en/end-of-tenancy-cleaning-bookings-and-re-cleans/): For end of tenancy cleaners: confirm keys and access, send the checklist, keep proof photos and log re-clean requests inside your own guarantee window.
 - [Staffing shift confirmations](https://mikeautomations.com/en/healthcare-staffing-shift-confirmations/): Offer open shifts by text, record every yes and no, confirm the booking, remind the night before and flag expired credentials before anyone is booked.
+- [Month-end close tracking](https://mikeautomations.com/en/month-end-close-client-follow-up-bookkeepers/): One status per client each month: open questions chased to a cut-off, a review step before reports go out, and a list of which closes are stuck.
+- [Merchant onboarding documents](https://mikeautomations.com/en/merchant-onboarding-document-collection-payment-providers/): Send each merchant your document list, chase what's missing, flag mismatched names for a person and hand underwriting a complete file.
+- [Pending cancellation follow-up](https://mikeautomations.com/en/pending-cancellation-follow-up-insurance-agencies/): Log every carrier notice of pending cancellation, follow your written agency policy the same way every time, and check the outcome after the date.
 
 ## Blog
 - [All articles](https://mikeautomations.com/en/blog/)
