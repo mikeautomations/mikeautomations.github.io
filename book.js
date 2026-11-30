@@ -15,7 +15,21 @@
 
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
-  function render(slots, tz) {
+  // Times are shown in the visitor's own time zone; the Israel and UK equivalents are shown once a time is picked.
+  const localTz = (Intl.DateTimeFormat().resolvedOptions().timeZone) || "UTC";
+  const hm = (d, tz) => new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: tz }).format(d);
+  const tzNote = document.getElementById("bk-tz");
+  if (tzNote && t.slotsTz) tzNote.textContent = t.slotsTz.replace("{tz}", localTz.replace(/_/g, " "));
+  const tzLine = document.getElementById("bk-tzline");
+  function showTz() {
+    const p = form.querySelector("input[name=slot]:checked");
+    if (!tzLine) return;
+    tzLine.textContent = p ? (t.tzPick || "").replace("{il}", hm(new Date(p.value), "Asia/Jerusalem")).replace("{uk}", hm(new Date(p.value), "Europe/London")) : "";
+  }
+  form.addEventListener("change", (e) => { if (e.target && e.target.name === "slot") showTz(); });
+
+  function render(slots) {
+    const tz = localTz;
     list.textContent = "";
     if (!slots.length) { list.textContent = t.noSlots; return; }
     const dayFmt = new Intl.DateTimeFormat(locale, { weekday: "long", day: "numeric", month: "long", timeZone: tz });
@@ -57,21 +71,31 @@
   if (endpoint) {
     fetch(endpoint + "?slots=1&lang=" + lang)
       .then((r) => r.json())
-      .then((j) => { if (j && j.ok && Array.isArray(j.slots)) render(j.slots, j.tz); else render([], ""); })
-      .catch(() => render([], ""));
-  } else render([], "");
+      .then((j) => { if (j && j.ok && Array.isArray(j.slots)) render(j.slots); else render([]); })
+      .catch(() => render([]));
+  } else render([]);
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     err.textContent = "";
     const v = (n) => ((form.elements[n] && form.elements[n].value) || "").trim();
-    for (const f of [form.elements.name, form.elements.email, form.elements.phone]) {
-      if (f && !f.checkValidity()) { f.reportValidity(); f.focus(); return; }
+    // Phone: international format. A leading 0 takes the page's default country code (+44 on /en/, +972 on /he/).
+    const ph = form.elements.phone;
+    const cc = (ph && ph.dataset.cc) || (lang === "he" ? "972" : "44");
+    let phone = ph ? ph.value.replace(/[\s().-]/g, "") : "";
+    if (phone.startsWith("00")) phone = "+" + phone.slice(2);
+    else if (phone.startsWith("0")) phone = "+" + cc + phone.slice(1);
+    else if (phone && !phone.startsWith("+")) phone = "+" + phone;
+    if (ph) {
+      ph.setCustomValidity(/^\+\d{8,15}$/.test(phone) && !/^\+(44|972)$/.test(phone) ? "" : (ph.dataset.bad || "Invalid phone"));
+      if (!ph.checkValidity()) { ph.reportValidity(); ph.focus(); return; }
+      ph.setCustomValidity("");
     }
+    if (form.elements.email && !form.elements.email.checkValidity()) { form.elements.email.reportValidity(); form.elements.email.focus(); return; }
     const picked = form.querySelector("input[name=slot]:checked");
     const payload = {
-      name: v("name"), email: v("email"), phone: v("phone"), business: v("business"), pain: v("pain"),
-      prefs: picked ? picked.dataset.label : v("prefs"), slot: picked ? picked.value : "",
+      name: v("name") || v("email").split("@")[0], email: v("email"), phone, business: "", pain: "",
+      prefs: picked ? picked.dataset.label : v("prefs"), slot: picked ? picked.value : "", tz: localTz,
       page: location.pathname, lang, website: v("website"),
     };
     btn.disabled = true;

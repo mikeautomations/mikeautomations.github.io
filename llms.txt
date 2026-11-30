@@ -9,7 +9,7 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - Markets: United Kingdom first, then United States, Ireland, Canada, Australia and New Zealand. A smaller Hebrew site serves Israel.
 - What: business automation for every kind of small business (trades and contractors, clinics, salons, letting agents, law firms, agencies, accountants, hospitality, schools, retail): document chasing, client onboarding, reminders, quote and invoice follow-ups.
 - Prices (US dollars): Workflow automation $2,000 one-off (Founding offer: $1,500 for the first 3 firms); Custom system from $5,000; Monthly support $150 a month, optional.
-- How it works: a free 15-minute call, a written plan with a fixed price within 48 hours, live in 2-3 days. The client pays only once it's running and they're happy with it. No deposit, no hourly billing.
+- How it works: a free 15-minute call, a written plan with a fixed price within 24 hours, live in 2-3 days. The client pays only once it's running and they're happy with it. No deposit, no hourly billing.
 - Tools: builds on what the firm already uses (Xero, QuickBooks, FreeAgent, Sage, Gmail, Outlook, Google Drive, OneDrive, Karbon, TaxDome and similar).
 - Contact: mikelgershman@gmail.com. Book a call: https://mikeautomations.com/call/ (7 days a week, 7am-7pm UK time). UK mailing address (post only, not an office): Flat 87, Wayne Grove, Sheffield S35 4FX, United Kingdom.
 - Profiles: https://www.instagram.com/mike_automation/, https://www.youtube.com/@mike_automations, https://www.linkedin.com/in/mikel-gershman-1a91a6163/, https://www.facebook.com/profile.php?id=61596850328174
@@ -27,10 +27,10 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Home](https://mikeautomations.com/en/): Business automation for businesses of every size: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 - [Services](https://mikeautomations.com/en/services/): Workflow automation $2,000, custom systems from $5,000, optional support $150/month. Document chasing, reminders and follow-ups, live in 2-3 days.
 - [Pricing](https://mikeautomations.com/en/pricing/): Workflow automation $2,000 ($1,500 for the first 3 firms). Custom systems from $5,000. Optional support $150/month. Nothing is due until you're happy.
-- [How it works](https://mikeautomations.com/en/how-it-works/): A free 15-minute call, a written fixed-price plan within 48 hours, a 2-3 day build and a walkthrough. You pay once it's running and you're happy with it.
+- [How it works](https://mikeautomations.com/en/how-it-works/): A free 15-minute call, a written fixed-price plan within 24 hours, a 2-3 day build and a walkthrough. You pay once it's running and you're happy with it.
 - [About](https://mikeautomations.com/en/about/): Michael Gershman is Mike Automations: a native English speaker in Haifa, Israel, who maps, builds and supports automation for businesses of any size.
 - [FAQ](https://mikeautomations.com/en/faq/): How "pay when you're happy" works, what it costs, GDPR and client data, which tools it connects to, and how long a build takes.
-- [Contact](https://mikeautomations.com/en/contact/): Book a free 15-minute call or email mikelgershman@gmail.com. Calls 7 days a week, 7am-7pm UK time. If it fits, a written plan follows in 48 hours.
+- [Contact](https://mikeautomations.com/en/contact/): Book a free 15-minute call or email mikelgershman@gmail.com. Calls 7 days a week, 7am-7pm UK time. If it fits, a written plan follows in 24 hours.
 - [Small business automation](https://mikeautomations.com/en/small-business-automation/): A practical guide to small business automation: what it is, what to automate first, which tools to use, what it costs, and 100+ step-by-step workflows.
 - [Examples](https://mikeautomations.com/en/examples/): Four example builds with demo data: a Self Assessment records chase, agency onboarding, quote follow-ups and VAT paperwork. Not client stories.
 - [Free guide](https://mikeautomations.com/en/guide/): 25 AI automations for accountants and small firms, from document chasing to getting paid. Read them all here or get the free 12-page PDF, no email needed.
@@ -154,6 +154,7 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 ## Industries and workflow guides
 - [All workflow guides](https://mikeautomations.com/en/guides/): Every workflow guide in one place: accounting and bookkeeping, trades and field services, property, legal and more. Plus every article by topic.
 - [Accountants (UK)](https://mikeautomations.com/en/accountants/): Stop chasing clients for Self Assessment, VAT and year-end records. Personal checklists, reminders and a daily list of who owes what. Live in 2-3 days.
+- [Fintech and finance](https://mikeautomations.com/en/fintech-automation-services/): Custom software and automation for fintech, crypto, brokers and payments teams: onboarding and KYC flows, reconciliation, reporting, support. Fixed price.
 - [Agencies](https://mikeautomations.com/en/agencies/): Automate the chasing for logins, content, feedback and sign-offs. Every client gets a checklist and reminders, and you see who's holding up which project.
 - [Law firms](https://mikeautomations.com/en/law-firms/): Client intake, engagement letters, document chasing, matter updates and invoice reminders for small law firms and solicitors, UK and US. Live in 2-3 days.
 - [Service businesses](https://mikeautomations.com/en/service-businesses/): Fast replies to every enquiry, appointment reminders, review requests and invoice reminders for small UK service businesses. Live in 2-3 days.
@@ -166,8 +167,11 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Missed call text back for contractors](https://mikeautomations.com/en/missed-call-text-back-contractors/): Missed call text back for contractors, plus what happens next: log the lead, ask the right questions, book the estimate and follow up until it's done.
 - [Missed call text back: UK rules (PECR)](https://mikeautomations.com/en/missed-call-text-back-uk-rules-trades/): Is a missed call text back legal in the UK? When it's a service message, when PECR marketing rules apply, the soft opt-in, and wording you can copy.
 - [Open home follow-up for real estate agents](https://mikeautomations.com/en/open-home-follow-up-real-estate-agents/): Automate open home follow-up: digital sign-in with consent, a same-day thank-you, buyer feedback and updates, within the AU and NZ spam rules.
-- [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-automation/): KYC document collection automation: request ID and proof of address, chase what's missing, track every file, and hand complete cases to your reviewer.
-- [Fintech workflow automation](https://mikeautomations.com/en/fintech-workflow-automation/): Fintech workflow automation for brokers, payment apps and crypto firms: onboarding documents, support queues, lead follow-up and internal reports.
+- [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/): KYC document collection automation for trading platforms: request ID and proof of address, chase gaps, track every file, hand complete cases to review.
+- [Automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/): Automation for trading platforms, brokers and crypto firms: onboarding documents, support queues, lead follow-up and internal reports.
+- [Broker CRM automation: lead routing for sales desks](https://mikeautomations.com/en/lead-routing-sales-desks-brokers/): Broker CRM automation for sales desks: capture every sign-up, route it to the right person, follow up unfinished applications, track account opening.
+- [Deposit and withdrawal status notifications for brokers](https://mikeautomations.com/en/deposit-withdrawal-status-notifications-brokers/): Automatic deposit and withdrawal status notifications for brokers and trading platforms: received, in review, sent, delayed, in plain words, at each step.
+- [Telegram and Discord bot for a trading community](https://mikeautomations.com/en/telegram-discord-community-bot-trading/): A Telegram or Discord bot for a trading community: welcome and onboard members, answer the same questions, route support to a person. No signals, no advice.
 - [Subcontractor COI tracking](https://mikeautomations.com/en/subcontractor-coi-tracking/): Track subcontractor certificates of insurance without a spreadsheet: request COIs, log expiration dates and send renewal reminders before they lapse.
 - [Maintenance requests for letting agents](https://mikeautomations.com/en/letting-agent-maintenance-requests/): A maintenance request workflow for UK letting agents: capture repairs with photos, get landlord approval, book the contractor and keep tenants updated.
 - [Client intake for small law firms](https://mikeautomations.com/en/law-firm-client-intake/): Law firm client intake automation for UK solicitors: one enquiry form, a conflict check before booking, client care letter and ID, with a person approving.
@@ -629,6 +633,9 @@ The Hebrew site serves businesses in Israel, in shekels: יצירת פעולות
 - [כמה ימי עבודה יש בשנה](https://mikeautomations.com/he/working-days-in-a-year-israel/): כמה ימי עבודה יש בשנה בישראל, איך סופרים ימי עסקים לפי שבוע של 5 או 6 ימים, מה עושים עם חגים, ואיך מחשבים תאריך יעד, שוטף+30 ושכר יומי.
 - [דוגמאות לאוטומציות לעסקים](https://mikeautomations.com/he/business-automation-examples/): דוגמאות לאוטומציות לעסקים לפי תחום: מתווך, קליניקה, רואה חשבון, קבלן, צלם ועוד. מה מתחיל, מה קורה, מי מאשר ומה נשאר ידני.
 - [כלים לאוטומציה לעסק](https://mikeautomations.com/he/business-automation-tools/): כלים לאוטומציה לעסק קטן לפי משימה: מה כבר יש לכם בחינם, מתי צריך Make או Zapier, תוכנת חשבוניות, CRM, וואטסאפ, בינה מלאכותית, ושאלות לפני שבוחרים.
+- [איסוף מסמכי KYC אוטומטי](https://mikeautomations.com/he/kyc-document-collection-trading-platforms/): איסוף מסמכי הכרת לקוח (KYC) אוטומטי: בקשת מסמכים בקישור אחד, תזכורות לחסר, מעקב אחרי כל תיק והעברת תיקים מלאים לבדיקה של איש הציות.
+- [ניתוב לידים בחדר מכירות של ברוקר](https://mikeautomations.com/he/lead-routing-sales-desks-brokers/): אוטומציה למערכת ניהול הלקוחות של ברוקר: כל ליד נקלט ומנותב לאיש המכירות הנכון, מעקב אחרי פנייה ראשונה ואחרי כל שלב בפתיחת חשבון.
+- [אוטומציה לפלטפורמות מסחר ופינטק](https://mikeautomations.com/he/automations-for-trading-platforms/): אוטומציה לפלטפורמות מסחר, ברוקרים וחברות קריפטו: איסוף מסמכי KYC, מיון פניות תמיכה, מעקב אחרי לידים ודוחות פנימיים. מה לאוטמט ומה לא.
 
 ## Optional
 - [Terms](https://mikeautomations.com/en/terms/)
