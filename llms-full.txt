@@ -1397,6 +1397,126 @@ In every commercial message, yes, under both the Australian Spam Act and the New
 ### Can it send the vendor report automatically?
 It can prepare it: groups through, feedback answers and who wants to talk. You read it and send it, because what you say to a vendor about buyer interest is your judgement, not the system's.
 
+## KYC document collection automation for fintech, broker and crypto firms
+Source: https://mikeautomations.com/en/kyc-document-collection-automation/
+
+KYC document collection automation sends each new applicant one secure link with the exact list of documents their account type needs, chases what's missing on a schedule, checks that every file arrived and is readable, and puts complete cases in a queue for your compliance reviewer. The automation collects and tracks. A licensed or trained person at your firm still reviews the documents and decides whether to open the account.
+
+Most onboarding teams don't lose time on the review itself. They lose it on everything around it: emailing the document list, waiting, opening attachments that turn out to be a blurry photo, chasing the same applicant three times, and working out which cases are actually ready. This page shows how to automate that collection and tracking work for fintech apps, brokers, payment firms and crypto businesses, while keeping every compliance decision with your own people.
+
+### What the rules ask for, in short
+In the UK, regulation 28 of the Money Laundering Regulations 2017 says a firm applying customer due diligence must identify the customer and verify their identity, and for a company also get its name, registration number and registered office, and identify its beneficial owners. Regulation 40 says the records must be kept for five years. The FCA supervises UK cryptoasset businesses under those same regulations. In the US, FinCEN's Customer Due Diligence rule requires covered financial institutions to identify and verify customers and the beneficial owners of companies opening accounts: anyone who owns 25 percent or more, plus one person who controls the company. Your compliance officer decides what your firm needs. The automation simply makes sure the right documents arrive and nothing gets lost.
+
+### Where KYC collection breaks down
+- The document list goes out by email and the applicant sends half of it
+- Files arrive as attachments across several inboxes, with no single record of what's in
+- Photos are cropped, expired or unreadable, and nobody notices until review
+- Company applicants forget the beneficial owners' documents
+- Reminders depend on someone remembering, so cases sit for weeks
+- Reviewers can't see which cases are complete and ready
+
+### The automated flow, step by step
+1. A new application in your app, CRM or form starts the flow. It reads the account type (individual or company) and sends the matching document list through one secure upload link.
+2. The upload page asks for each item separately: photo ID, proof of address, and for companies the registration details and each beneficial owner's documents. Each upload is labelled and stored in one case folder.
+3. Simple checks run on arrival: is the file there, is it a readable image or PDF, is the ID expiry date in the future. Anything that fails goes back to the applicant with a plain explanation.
+4. If something is still missing, the applicant gets a reminder after 2 days and again after 5. After that, the case is flagged to your team instead of chasing forever.
+5. When every item is in, the case moves to a review queue with a checklist for your reviewer. The automation never approves or rejects an applicant.
+6. The reviewer's decision, the date and the documents stay together in the case record, so you can find them when you need to show what was collected and when.
+
+### If you already use an ID verification provider
+Many firms run identity checks through a specialist provider that compares a selfie with an ID document. The automation doesn't replace that. It sends the applicant to the provider's step at the right moment, picks up the result, and adds it to the same case record as the other documents. Proof of address, company documents and anything the provider doesn't cover still go through the upload link, so the reviewer sees one complete case.
+
+### Messages you can copy
+Two messages (edit the wording; you approve each one before it goes live):
+```
+1. Document request, when the application comes in:
+Hi [first name], thanks for applying to [Firm]. To open your account we need a few documents. Upload them here: [secure link]. It takes about 5 minutes. You'll need: [document list]. Questions? Reply to this email.
+
+2. Reminder, 2 days later, only if something is missing:
+Hi [first name], we're still missing [missing items] for your [Firm] account. You can upload them here: [secure link]. Once they're in, our team will review your application.
+```
+
+### What stays with your team
+- Your firm's due diligence policy and which documents each account type needs
+- Every review, every decision to open, decline or ask for more
+- Enhanced checks, sanctions screening decisions and anything unusual
+- The wording of every message before it goes live
+
+### Data protection
+ID documents are personal data, so the build follows your data protection rules: uploads go to storage you control, access is limited to the people who review cases, and nothing is sent by plain email attachment. The [GDPR checklist for automating client data](https://mikeautomations.com/en/blog/gdpr-checklist-automating-client-data/) covers the questions to settle before you start. For the wider picture of back-office automation in this sector, see [fintech workflow automation](https://mikeautomations.com/en/fintech-workflow-automation/).
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.com/call/) about how your onboarding runs today and where cases get stuck. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", for example "every new application gets the right document list within 5 minutes, every missing item is chased twice, and every complete case reaches the review queue the same day". It's built on what you already use (your CRM, your storage, your email), goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it.
+
+### What is KYC document collection automation?
+It's the part of onboarding that requests, collects, checks and tracks the documents a new customer must provide, such as photo ID and proof of address, so complete cases reach your reviewer without manual chasing. It doesn't decide whether a customer passes.
+
+### Does automation make my firm compliant?
+No. Your compliance obligations stay with your firm and the people responsible for them. Automation makes it less likely that documents get lost or cases stall, and it keeps a clear record of what was collected and when.
+
+### Which documents should we ask for?
+That depends on your firm's due diligence policy, the customer type and where you operate. The rules require you to identify and verify customers and, for companies, their beneficial owners. Your compliance officer sets the list, and the automation sends exactly that list.
+
+### Can it work with our ID verification provider?
+Usually, yes. The flow can send applicants to the provider's check, pick up the result and add it to the case record next to the other documents. Which connection is possible depends on the provider.
+
+### How long do we keep the documents?
+In the UK, regulation 40 of the Money Laundering Regulations 2017 sets five years for customer due diligence records in most cases. Your compliance officer confirms the period for your firm, and the automation can flag records when they reach it.
+
+## Fintech workflow automation for the back office
+Source: https://mikeautomations.com/en/fintech-workflow-automation/
+
+Fintech workflow automation takes the repetitive back-office work around your product, such as collecting onboarding documents, routing support requests, following up leads and building internal reports, and runs it automatically between the tools you already use. Your team keeps every decision that matters: who gets an account, what a customer is told about their money, and anything a regulator would ask about.
+
+Fintech teams usually automate the product first and leave the back office to spreadsheets, shared inboxes and people copying data between systems. That works at 50 customers and breaks at 500. This page sets out the workflows that most often slow down brokers, payment apps, lending platforms and crypto businesses, and how each one can run on its own while staying inside your firm's own rules.
+
+### The workflows that slow fintech teams down
+| Workflow | What usually goes wrong | What automation does |
+| --- | --- | --- |
+| Onboarding documents (KYC) | Missing files, unreadable photos, cases stuck for weeks | Sends the right list, chases, checks arrivals, queues complete cases for review |
+| Support requests | Account, payment and verification questions mixed in one inbox | Sorts each request by type and urgency and sends it to the right person |
+| Lead and sign-up follow-up | People who started an application never hear from you again | Sends a reminder to finish, then hands warm leads to sales |
+| Internal reporting | Someone builds the weekly numbers by hand from three systems | Pulls the figures together on a schedule for a person to check |
+| Community questions | The same questions answered by hand in Telegram or WhatsApp | Answers routine questions and hands the rest to a person |
+
+### Start with onboarding
+For most firms the biggest delay is between someone applying and their account being ready to review. Customer due diligence rules, such as regulation 28 of the UK Money Laundering Regulations 2017 and FinCEN's Customer Due Diligence rule in the US, mean you have to identify and verify customers and, for companies, their beneficial owners. Collecting those documents is repetitive work that automation handles well. Deciding whether they're good enough is not, and stays with your reviewer. The full flow is in [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-automation/).
+
+### What automation should never do in a fintech firm
+- Approve or reject a customer: a trained person at your firm decides
+- Give financial advice, trading signals or opinions on investments
+- Promise returns, payout times or outcomes to customers
+- Send customer documents by plain email attachment
+- Make changes to customer money without a person approving them
+
+### How a build fits around your product
+1. Pick one workflow that costs your team the most hours each week, usually onboarding documents or the support inbox.
+2. Map where it starts (a sign-up in your app, a form, an email) and where it should end (a review queue, a CRM stage, a reply to the customer).
+3. Connect the tools you already use: your CRM, your storage, your email or messaging, and your ID verification provider if you have one.
+4. Agree the exact wording of every automatic message, and who gets alerted when something needs a person.
+5. Run it for a week alongside the old way, check every case, then switch over.
+
+### Crypto businesses
+In the UK, the FCA is the anti-money laundering supervisor of cryptoasset businesses under the Money Laundering Regulations, so the same onboarding and record-keeping discipline applies. Automation helps crypto teams keep each customer's documents, checks and decisions together in one record, and keeps routine support questions out of the compliance team's way. It doesn't replace any registration, policy or decision your firm is responsible for.
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.com/call/) about the workflow that costs your team the most time. Within 48 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/) for a single workflow (larger custom systems from $5,000), and you pay once it's running and you're happy with it. Not sure where to start? [Build your plan](https://mikeautomations.com/en/plan/) in two minutes, or read [how long business automation takes](https://mikeautomations.com/en/blog/how-long-does-business-automation-take/).
+
+### What is fintech workflow automation?
+It's using software to run the repeated back-office steps around a financial product, such as collecting onboarding documents, routing support requests and building reports, so your team spends its time on decisions instead of copying and chasing.
+
+### Is it safe to automate parts of KYC?
+Collecting, chasing and tracking documents can be automated safely if files go to storage you control and access is limited. The review and the decision to open an account should stay with a trained person at your firm.
+
+### Do you work with regulated firms?
+The automation is built around your firm's own policies and approved by your team before it goes live. Mike Automations is not a regulated firm and does not give financial, legal or compliance advice. Your compliance officer stays responsible for those decisions.
+
+### Can it connect to our own platform?
+Usually, if your platform can send an event (such as a new sign-up) or has an API. Where it can't, a form or email can start the flow. That is checked on the first call.
+
+### How much does it cost?
+A single workflow is $2,000 one-off, with optional support at $150 a month. Larger custom systems start from $5,000. You get a fixed price in the written plan before anything is built.
+
 ## Subcontractor COI tracking for general contractors, without the spreadsheet
 Source: https://mikeautomations.com/en/subcontractor-coi-tracking/
 
@@ -1936,7 +2056,7 @@ No. Wherever a platform lets them add your agency as a user or partner, that's w
 It connects to the tools you already use where they allow it. On the call we check exactly what can be connected in your setup, and what's better left manual.
 
 ### We onboard different services differently. Is that a problem?
-No. The form and checklist can change with the service the client bought, so an SEO client and a paid ads client get the right requests.
+No. The form and checklist can change with the service the client bought, so an SEO client and a paid ads client get the right requests. Firms that also need identity documents from new customers, such as brokers and payment apps, can see [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-automation/).
 
 ### What if the client's ad account is owned by a previous agency?
 The workflow can't fix ownership, but it can spot it: if access isn't confirmed after the reminders, the item goes to your account manager with a note to ask the client who owns the account.
@@ -6505,7 +6625,7 @@ Give every open claim a next-chase date, send the same short email with the clai
 No. It reads the claims log you already keep and does the requesting, reminding and updating around it. If your software can't be connected, a spreadsheet or a daily export can be the claims log.
 
 ### Can the workflow tell a client whether a claim is covered?
-No. Cover, liability and settlement are broker decisions. The workflow sends requests and progress updates, and a broker writes or approves anything that gives a view on the outcome.
+No. Cover, liability and settlement are broker decisions. The workflow sends requests and progress updates, and a broker writes or approves anything that gives a view on the outcome. For other financial firms, the same split between automatic updates and human decisions is set out in [fintech workflow automation](https://mikeautomations.com/en/fintech-workflow-automation/).
 
 ### What do the FCA rules say about brokers and claims?
 ICOBS 8.3 says a broker without authority to handle a claim should forward the notification to the insurer promptly, or tell the policyholder immediately that it can't deal with it. ICOBS 8.1 puts the duty to handle claims promptly and fairly on insurers.
@@ -7222,7 +7342,7 @@ Use a short text or email that names the missing items and repeats the upload li
 Usually a completed application for each adult, photo ID, proof of income such as recent pay stubs, landlord and employer reference contacts, and signed permission for any credit or background check. Ask every applicant for the same list, written down in advance.
 
 ### Is it safe to collect ID and pay stubs by email?
-A secure upload link that saves each file to the applicant's folder is better, and you can ask applicants not to send ID by text or email. Limit who can open the folder, and delete files you no longer need.
+A secure upload link that saves each file to the applicant's folder is better, and you can ask applicants not to send ID by text or email. Limit who can open the folder, and delete files you no longer need. Financial firms collecting ID from new account holders can see the same approach in [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-automation/).
 
 ### Do I have to send an adverse action notice?
 The FTC says yes if you deny an application, ask for a co-signer, or charge more based even partly on a consumer report such as a credit or tenant screening report. The notice must name the screening company and explain the applicant's right to a free copy and to dispute it.
@@ -23520,7 +23640,7 @@ Pick one repeated process, build it on a free or entry plan yourself, or ask for
 With Mike Automations, $2,000 one-off for one process end to end ($1,500 for the first 3 clients), paid once it's running and you're happy with it. Add a platform subscription, which for a small firm is often free to a few tens of dollars a month.
 
 ### Can business automation cost under $200 a month?
-Usually, after the one-off build. The only monthly costs are the automation platform, at the vendor's current price, and optional support, which is $150 a month with us. Low-volume workflows on an entry plan can stay under $200 a month in total.
+Usually, after the one-off build. The only monthly costs are the automation platform, at the vendor's current price, and optional support, which is $150 a month with us. Low-volume workflows on an entry plan can stay under $200 a month in total. For costs in a regulated setting such as a broker or payment app, see [fintech workflow automation](https://mikeautomations.com/en/fintech-workflow-automation/).
 
 ### What does automation coaching cost compared with done-for-you?
 Coaches and trainers set their own rates, so compare what you get: coaching teaches your team to build and maintain workflows, done-for-you hands over a working process. Mike Automations is done-for-you: $2,000 per workflow ($1,500 for the first 3 clients), and you own the workflow and every account it runs on.
