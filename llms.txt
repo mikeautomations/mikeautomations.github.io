@@ -449,6 +449,9 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Construction draw tracking](https://mikeautomations.com/en/construction-loan-draw-request-tracking/): Track every construction loan draw: the lender's checklist, missing waivers and invoices, the inspection date and when funds land, in one list.
 - [Self storage late payments](https://mikeautomations.com/en/self-storage-late-payment-reminders/): Late payment reminders for self storage: a friendly text before and after the due date, failed card follow-up and a daily list for staff calls.
 - [Inventory check-in and check-out](https://mikeautomations.com/en/inventory-check-in-and-check-out-bookings-letting-agents/): Book every inventory check-in and check-out, confirm the tenant and clerk, send the report and chase the tenant's sign-off or comments on time.
+- [PI case status updates](https://mikeautomations.com/en/personal-injury-client-case-status-updates/): Send personal injury clients a short update at each case milestone, so they stop calling for news. An attorney approves anything that matters.
+- [End of tenancy cleans](https://mikeautomations.com/en/end-of-tenancy-cleaning-bookings-and-re-cleans/): For end of tenancy cleaners: confirm keys and access, send the checklist, keep proof photos and log re-clean requests inside your own guarantee window.
+- [Staffing shift confirmations](https://mikeautomations.com/en/healthcare-staffing-shift-confirmations/): Offer open shifts by text, record every yes and no, confirm the booking, remind the night before and flag expired credentials before anyone is booked.
 
 ## Blog
 - [All articles](https://mikeautomations.com/en/blog/)

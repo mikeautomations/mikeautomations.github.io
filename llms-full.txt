@@ -21182,6 +21182,161 @@ Yes. When notice is served, the check-out is booked and the signed check-in repo
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Personal injury case updates: tell clients before they have to ask
+Source: https://mikeautomations.com/en/personal-injury-client-case-status-updates/
+
+Automated case status updates for personal injury clients are short, plain messages sent when the case reaches a milestone: representation confirmed, records requested, records received, demand sent, offer received. They come from the dates already in your case management system. Routine updates go out on their own; anything about strategy, an offer or bad news is drafted for the attorney, who approves it before it's sent.
+
+Personal injury cases are long, and most of that time nothing visible happens. Clients are in pain, off work, and waiting on a settlement, so silence feels like being forgotten. They call the office, staff stop what they're doing to look up the file, and the answer is usually "we're still waiting on records". A short update at each milestone answers the question before it's asked, and keeps the calls for the things that really need a conversation.
+
+### Why clients keep calling
+- Months pass between visible steps, and nobody tells them why
+- They don't know what the stages are or which one they're in
+- Updates depend on a busy case manager remembering to send them
+- A phone call is the only way to find out anything
+- New staff don't know which clients were last updated
+- Clients hear about an offer or a delay later than they expected
+
+### Milestones that can trigger an update
+Choose your own list. The rule of thumb: routine progress goes out automatically, anything that needs judgement goes to the attorney first.
+| Milestone | Who sends it | What the client hears |
+| --- | --- | --- |
+| Representation confirmed | Automatic | Welcome, who their contact is, what happens next |
+| Medical records and bills requested | Automatic | We've asked your providers; this part often takes a while |
+| Records received | Automatic | We have your records and are reviewing them |
+| Still treating (regular check-in) | Automatic | How are you doing? Tell us about any new provider |
+| Demand sent | Attorney approves | What was sent and what happens next |
+| Offer received or a setback | Attorney approves | Please call us; we'd like to talk this through |
+
+### How the workflow runs
+1. The workflow watches your case management system or case sheet for milestone dates and status changes.
+2. When a routine milestone is reached, the client gets a short text or email in plain language, with their contact's name.
+3. Clients still treating get a regular check-in asking about new providers or appointments, and replies go to the case manager.
+4. For milestones like a demand, an offer or a delay, a draft goes to the attorney. Nothing is sent until they approve it.
+5. Each message is logged on the case, so anyone in the office can see what the client was told and when.
+6. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+Legal advice, case strategy, valuation and every conversation about an offer. The wording of your messages, and your firm's rules on what may be put in writing. Your professional duties, including keeping clients reasonably informed, stay with the attorney; the workflow only makes the routine updates harder to forget. For the start of the case, see [law firm client intake](https://mikeautomations.com/en/law-firm-client-intake/). For chasing providers, see [medical records request tracking](https://mikeautomations.com/en/medical-records-request-tracking-personal-injury/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about your case stages, your case management system and how clients hear from you today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your case management system where it allows a connection, a sheet, email and text messages), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your case management system already sends these updates the way you want, you don't need this, and we'll say so on the call.
+
+### Will it tell clients about offers automatically?
+No. Offers, setbacks and anything about strategy are drafted for the attorney, who decides what to say and usually calls the client. Only routine progress goes out on its own.
+
+### Does it work with our case management software?
+Often, if the software can connect to other tools or export case statuses. If not, a case sheet your team updates is enough. We check this on the call.
+
+### Can clients reply?
+Yes. Replies go to the case manager, and the reply is logged on the case so nothing is missed.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## End of tenancy cleaning: bookings, keys, proof photos and re-cleans in one place
+Source: https://mikeautomations.com/en/end-of-tenancy-cleaning-bookings-and-re-cleans/
+
+An end of tenancy cleaning workflow takes each booking, confirms the date, keys and access with the customer, sends the team the right checklist for the property, collects before and after photos, and sends the customer a short completion note. If a re-clean request arrives, it checks the date against your own guarantee window and books the return visit. Your terms decide what's covered.
+
+End of tenancy cleans run to tight dates: the tenant moves out, the clean happens, then the check-out inspection. Most of the stress isn't the cleaning. It's the key that isn't where it should be, the oven that wasn't on the booking, the customer who forwards a check-out report a week later asking for a free re-clean, and no photos to show what was done. A simple booking-to-proof workflow keeps every job on record, so a re-clean request is a quick check rather than an argument.
+
+### Where end of tenancy jobs go wrong
+- Key collection and access details live in a text thread
+- Extras like the oven or carpets aren't passed to the team
+- No photos, so a complaint is your word against theirs
+- Re-clean requests arrive late, with no clear date to check
+- The customer isn't told the job is done and what to do if the report flags anything
+- Repeat letting agent clients don't get the same checklist each time
+
+### What gets recorded for each job
+| Stage | What's captured | Who |
+| --- | --- | --- |
+| Booking | Address, size, extras, date and price | Customer or your office |
+| Two days before | Key collection, access and parking confirmed | Customer replies |
+| On the day | Checklist for that property and its extras | Your team |
+| Finished | Before and after photos, time finished | Your team |
+| After the clean | Completion note with your re-clean terms | Sent automatically |
+| Re-clean request | Date received, report attached, inside your window or not | Workflow checks, you decide |
+
+### How the workflow runs
+1. A booking from your website form, phone or a letting agent goes into one job list with the extras ticked.
+2. Two days before, the customer gets a message asking them to confirm key collection, access and parking.
+3. On the day, the team gets the job with its checklist, and uploads before and after photos from their phone.
+4. When the job is marked done, the customer gets a completion note with your re-clean terms in plain words.
+5. A re-clean request is logged with its date and the check-out report, checked against your own window, and sent to you with the photos to decide.
+6. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+Your prices, your checklist and your guarantee terms, including how long the re-clean window is and what it covers. Whether a re-clean request is accepted. Any deposit dispute between tenant and landlord, which isn't yours to settle. For the inventory clerk side, see [inventory check-in and check-out bookings](https://mikeautomations.com/en/inventory-check-in-and-check-out-bookings-letting-agents/). For cleaning companies in general, see [cleaning business automation](https://mikeautomations.com/en/cleaning-business-automation/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how bookings reach you, who holds the keys and how you handle re-cleans today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your booking form, a sheet or your job software, email and text messages, and a shared photo folder), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your booking software already does all of this, you don't need this, and we'll say so on the call.
+
+### Does it decide whether a re-clean is free?
+No. It checks the request date against the window you set and shows you the photos and the report. You decide.
+
+### Can letting agents book in bulk?
+Yes. An agent can use the same form or send a list, and each property gets its own job, checklist and confirmation.
+
+### Where are the photos kept?
+In a folder you already use, such as Google Drive or Dropbox, one folder per job, so you can find them if a question comes up later.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Healthcare staffing shift confirmations: every shift offered, confirmed and reminded
+Source: https://mikeautomations.com/en/healthcare-staffing-shift-confirmations/
+
+A shift confirmation workflow for a healthcare staffing agency texts an open shift to suitable workers, records each reply, confirms the booking with the first suitable yes, tells the coordinator and the client, and sends the worker a reminder before the shift. Before anyone is booked, it checks the expiry dates you hold for their licence and training, and flags the coordinator if one has lapsed.
+
+Filling a shift at short notice means phoning down a list, sending texts from a personal phone and trying to remember who said yes. Then the worker who agreed doesn't get the address, the client isn't told who's coming, and a no-show lands at 7am. Most agencies already have the information they need: who's available, who's cleared for which client, and when their documents expire. A simple workflow puts it to work every time a shift comes in.
+
+### Where shifts fall through
+- Shift offers go out from personal phones, with no record of who replied
+- Two workers both think they got the shift
+- The worker doesn't get the site address, contact or start time in writing
+- No reminder, so an early shift is missed
+- Someone is booked whose licence or training has expired
+- The client isn't told who's coming until they call
+
+### From open shift to confirmed
+| Step | Who | What happens |
+| --- | --- | --- |
+| Shift comes in | Client or coordinator | Date, time, site, role and any client requirement |
+| Offer | Workflow | Text to suitable, available workers with a yes or no reply |
+| Check | Workflow | Expiry dates on file checked before booking |
+| Confirm | Workflow, coordinator sees it | First suitable yes gets the details; others are told it's filled |
+| Remind | Workflow | Reminder before the shift, with address and contact |
+| No reply | Coordinator | Alert if nobody has confirmed by your cut-off |
+
+### How the workflow runs
+1. A shift request from a client email, form or your booking sheet becomes one record with the role and site.
+2. The workflow texts suitable workers who've said they're available, and logs every reply with the time.
+3. Before booking, it checks the expiry dates you hold for that worker. If one has lapsed, the coordinator is flagged instead.
+4. The first suitable yes gets a confirmation with the address, start time and contact. Others are told the shift is filled.
+5. The client gets the worker's name, and the worker gets a reminder before the shift.
+6. If nobody confirms by your cut-off, the coordinator gets an alert to phone round.
+7. If AI drafts a message, a person reads and approves it before it's sent.
+
+### What stays with you
+Who is suitable for which client, pay rates and every compliance decision. The workflow only reads the expiry dates you keep; checking documents, references and clearances is your team's job. Your consent and opt-out process for texting workers. For onboarding paperwork, see [candidate compliance document chasing](https://mikeautomations.com/en/candidate-compliance-document-chasing/). For hours after the shift, see [recruitment timesheet chasing](https://mikeautomations.com/en/recruitment-timesheet-chasing/).
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how shifts reach you, how you offer them today and where you keep availability and expiry dates. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your staffing software where it allows a connection, a sheet, email and text messages), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your staffing software already does this the way you want, you don't need this, and we'll say so on the call.
+
+### Does it check licences and DBS or background checks?
+No. It reads the expiry dates you already hold and flags any that have passed. Checking documents and clearances stays with your compliance team.
+
+### What if two people say yes at once?
+The first suitable reply gets the shift. Everyone else gets a message saying it's filled, so nobody turns up by mistake.
+
+### Will it work with our staffing software?
+Often, if the software can connect to other tools or export shifts and workers. If not, a shared sheet is enough. We check this on the call.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 
