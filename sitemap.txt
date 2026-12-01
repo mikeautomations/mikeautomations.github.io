@@ -335,6 +335,7 @@ https://mikeautomations.com/en/auto-reply-message-generator/
 https://mikeautomations.com/en/uk-vat-calculator/
 https://mikeautomations.com/en/late-payment-interest-calculator/
 https://mikeautomations.com/en/kyc-document-checklist-generator/
+https://mikeautomations.com/en/reconciliation-mismatch-finder/
 https://mikeautomations.com/en/reconciliation-time-calculator/
 https://mikeautomations.com/en/admin-time-calculator/
 https://mikeautomations.com/en/quote-follow-up-generator/
@@ -367,6 +368,7 @@ https://mikeautomations.com/en/probate-document-checklist/
 https://mikeautomations.com/en/real-estate-follow-up-message-generator/
 https://mikeautomations.com/en/client-check-in-message-generator/
 https://mikeautomations.com/en/crypto-exchange-support-macro-generator/
+https://mikeautomations.com/en/payment-alert-template-maker/
 https://mikeautomations.com/en/short-term-rental-message-generator/
 https://mikeautomations.com/en/client-document-request-generator/
 https://mikeautomations.com/en/missed-call-text-generator/
@@ -561,6 +563,8 @@ https://mikeautomations.com/he/business-automation-tools/
 https://mikeautomations.com/he/kyc-document-collection-trading-platforms/
 https://mikeautomations.com/he/lead-routing-sales-desks-brokers/
 https://mikeautomations.com/he/automations-for-trading-platforms/
+https://mikeautomations.com/he/deposit-withdrawal-status-notifications-brokers/
+https://mikeautomations.com/he/prop-firm-automation/
 https://mikeautomations.com/he/guides/
 https://mikeautomations.com/he/about/
 https://mikeautomations.com/he/tools/
@@ -577,6 +581,7 @@ https://mikeautomations.com/he/whatsapp-link/
 https://mikeautomations.com/he/auto-reply-messages/
 https://mikeautomations.com/he/email-signature-generator/
 https://mikeautomations.com/he/kyc-document-checklist/
+https://mikeautomations.com/he/reconciliation-mismatch-finder/
 https://mikeautomations.com/he/reconciliation-time-calculator/
 https://mikeautomations.com/he/admin-time-calculator/
 https://mikeautomations.com/he/quote-follow-up-generator/
@@ -606,6 +611,7 @@ https://mikeautomations.com/he/timesheet/
 https://mikeautomations.com/he/lead-follow-up-messages/
 https://mikeautomations.com/he/client-check-in-messages/
 https://mikeautomations.com/he/exchange-support-messages/
+https://mikeautomations.com/he/payment-alert-messages/
 https://mikeautomations.com/he/guest-messages/
 https://mikeautomations.com/he/missed-call-text/
 https://mikeautomations.com/he/waiting-list/

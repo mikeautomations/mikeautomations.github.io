@@ -835,7 +835,7 @@ We start with a [free 15-minute call](https://mikeautomations.com/call/) about h
 The free [working days calculator](https://mikeautomations.com/en/working-days-calculator/) counts business days to each filing date, and the [invoice generator](https://mikeautomations.com/en/free-invoice-generator/) makes the monthly bookkeeping invoice.
 
 ### Free tool: what reconciliation costs you
-The free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours you spend matching accounts and chasing breaks each month, and what that time costs. It shows the cost of the manual work only, not a saving.
+The free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours you spend matching accounts and chasing breaks each month, and what that time costs. It shows the cost of the manual work only, not a saving. To find what does not match in the first place, the free [mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two pasted lists and shows what is only in each, with a CSV download.
 
 ### Free tool for onboarding documents
 When you take on a new client you collect identity documents first. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a printable list of what GOV.UK says to obtain for an individual, company, partnership or trust, with a source for each item. It is a starting point, not a compliance check.
@@ -1503,7 +1503,7 @@ ID documents are personal data, so the build follows your data protection rules:
 A [free 15-minute call](https://mikeautomations.com/call/) about how your onboarding runs today and where cases get stuck. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every new application gets the right document list within 5 minutes, every missing item is chased twice, and every complete case reaches the review queue the same day". It's built on what you already use (your CRM, your storage, your email), goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it.
 
 ### Free tools for support and operations teams
-The free [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) has a ready message that asks a customer for documents with an upload link, and one for a verification that is taking longer. The [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up what matching and chasing breaks costs your team. Both run in your browser and neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a printable list of the identity and ownership documents GOV.UK says to obtain, with a source for each item.
+The free [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) has a ready message that asks a customer for documents with an upload link, and one for a verification that is taking longer. The [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up what matching and chasing breaks costs your team. Both run in your browser and neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a printable list of the identity and ownership documents GOV.UK says to obtain, with a source for each item. The free [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/) writes the customer messages that go out around a payment, each with a line saying what you never ask for.
 
 ### What is KYC document collection automation?
 It's the part of onboarding that requests, collects, checks and tracks the documents a new customer must provide, such as photo ID and proof of address, so complete cases reach your reviewer without manual chasing. It doesn't decide whether a customer passes.
@@ -1568,7 +1568,7 @@ In the UK, the FCA is the anti-money laundering supervisor of cryptoasset busine
 A [free 15-minute call](https://mikeautomations.com/call/) about the workflow that costs your team the most time. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/) for a single workflow (larger custom systems from $5,000), and you pay once it's running and you're happy with it. Not sure where to start? [Build your plan](https://mikeautomations.com/en/plan/) in two minutes, or read [how long business automation takes](https://mikeautomations.com/en/blog/how-long-does-business-automation-take/).
 
 ### Free tools for finance teams
-Two free tools that run in your browser and store nothing: the [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours spent matching accounts and chasing breaks, and the [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes replies for a missing deposit, a withdrawal under review and slow verification. Neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a sourced list of customer documents to collect.
+Two free tools that run in your browser and store nothing: the [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours spent matching accounts and chasing breaks, and the [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes replies for a missing deposit, a withdrawal under review and slow verification. Neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a sourced list of customer documents to collect. The free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two lists and shows what does not match. The free [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/) writes customer messages for a payment received, a failed payment, a refund and a payout.
 
 ### What is fintech workflow automation?
 It's using software to run the repeated back-office steps around a financial product, such as collecting onboarding documents, routing support requests and building reports, so your team spends its time on decisions instead of copying and chasing.
@@ -1678,6 +1678,7 @@ Under the FCA's Consumer Duty, the consumer understanding outcome in PRIN 2A.5 e
 - It never asks for card numbers or passwords, and says so in every message
 
 ### What stays with your team
+If your team also matches payment provider records against your ledger by hand, the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up what that costs each month.
 - Every payment decision, check and release
 - Replies to complaints and anything unusual
 - The wording of every template, approved by compliance
@@ -20516,7 +20517,7 @@ A [free 15-minute call](https://mikeautomations.com/call/) about your trust acco
 The free [working days calculator](https://mikeautomations.com/en/working-days-calculator/) helps you set a sign-off date a fixed number of working days after each statement arrives.
 
 ### Free tool for the time it takes
-To see what monthly reconciliation takes your team, the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the matching time and the time spent on unmatched items, and shows the cost per month and per year.
+To see what monthly reconciliation takes your team, the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the matching time and the time spent on unmatched items, and shows the cost per month and per year. The free [mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two lists, such as a bank statement and a ledger, in your browser and shows what is only in each.
 
 ### Does it know my state's trust accounting rules?
 No. Rules on how often to reconcile and how long to keep records differ by state. You set the schedule, and the workflow follows it.
@@ -21516,7 +21517,7 @@ With ten clients, a month-end close lives in your head. With forty, it lives in 
 7. If AI drafts a question or an email, a person reads and approves it before it's sent.
 
 ### What stays with you
-The bookkeeping itself: reconciliations, adjustments, categorisation decisions and the review. Your cut-off dates and what each client must send. The workflow handles the asking, the reminders and the status. For the question list, see [uncategorized transactions client questions](https://mikeautomations.com/en/uncategorized-transactions-client-questions/). For statements and receipts in general, see [bookkeeper document collection](https://mikeautomations.com/en/bookkeeper-document-collection/).
+The bookkeeping itself: reconciliations, adjustments, categorisation decisions and the review. Your cut-off dates and what each client must send. The workflow handles the asking, the reminders and the status. For the question list, see [uncategorized transactions client questions](https://mikeautomations.com/en/uncategorized-transactions-client-questions/). For statements and receipts in general, see [bookkeeper document collection](https://mikeautomations.com/en/bookkeeper-document-collection/). To see what manual matching costs you each month, use the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/).
 
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.com/call/) about how you run the close today, where the client list lives and how clients send things. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your email, a sheet or your practice software where it allows a connection, and your file storage), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your practice software already does this the way you want, you don't need this, and we'll say so on the call.
@@ -31278,4 +31279,14 @@ Source: https://mikeautomations.com/he/lead-routing-sales-desks-brokers/ (2026-1
 Source: https://mikeautomations.com/he/automations-for-trading-platforms/ (2026-11-30)
 
 אוטומציה לעסקי פינטק לוקחת את העבודה החוזרת סביב המוצר, כמו איסוף מסמכים לקליטת לקוח, ניתוב פניות תמיכה, מעקב אחרי לידים ובניית דוחות פנימיים, ומריצה אותה לבד בין הכלים שכבר יש לכם. הצוות שלכם שומר על כל ההחלטות שחשובות: מי מקבל חשבון, מה אומרים ללקוח על הכסף שלו, וכל דבר שרגולטור היה שואל עליו.
+
+### הודעות סטטוס להפקדות ומשיכות: איפה הכסף שלי, בלי שצריך לשאול
+Source: https://mikeautomations.com/he/deposit-withdrawal-status-notifications-brokers/ (2026-12-01)
+
+הודעות סטטוס להפקדות ומשיכות מספרות ללקוח, אוטומטית, מתי הבקשה שלו התקבלה, מתי היא בבדיקה, מתי הכסף נשלח או נזקף, ומתי יש עיכוב ומה הוא צריך לעשות. ההודעות יוצאות לפי הסטטוס שכבר רשום במערכת האחורית שלכם, בניסוח שצוות הציות אישר, ואף פעם לא מבטיחות זמן שהתהליך שלכם לא יכול לעמוד בו. כך פחות לקוחות פונים לתמיכה ושואלים איפה הכסף.
+
+### אוטומציה לחברת פרופ: הודעות סטטוס, תמיכה ובקשות משיכה
+Source: https://mikeautomations.com/he/prop-firm-automation/ (2026-12-01)
+
+אוטומציה לחברת פרופ (חברת מסחר שמעמידה הון לסוחרים שעברו מבחן הערכה) מריצה לבד את העבודה החוזרת סביב המבחן: הודעה לסוחר בכל שלב, מיון פניות תמיכה, איסוף בקשות משיכה עם כל הפרטים, והתראה לצוות כשחשבון מתקרב למגבלה או מחכה להחלטה. הצוות מחליט על כל תוצאה של מבחן וכל משיכה. האוטומציה רק מעבירה את המידע לאדם הנכון בזמן.
 
