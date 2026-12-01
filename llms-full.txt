@@ -1760,6 +1760,9 @@ If your team also matches payment provider records against your ledger by hand, 
 - The wording of every template, approved by compliance
 - The processing times you publish
 
+### Tie each status to an approval step
+A withdrawal status message is only as good as the internal approval behind it. If your team approves payouts by hand, the free [payout approval checklist generator](https://mikeautomations.com/en/payout-approval-checklist-generator/) builds a checklist from your own steps, so each status you send matches a step someone actually completed. It is a process template: what you approve, and under what policy, stays with your team.
+
 ### How Mike Automations builds it
 A [free 15-minute call](https://mikeautomations.com/call/) about how deposits and withdrawals move through your back office and what customers ask support most. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every status change sends the right message within 5 minutes, every delayed request alerts the payments team, and every message is logged on the customer record". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Related: [broker CRM automation and lead routing](https://mikeautomations.com/en/lead-routing-sales-desks-brokers/) and [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/).
 
