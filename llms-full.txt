@@ -2,7 +2,7 @@
 
 > Business automation for businesses of every size: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
-Updated: 2026-11-30. Facts summary: https://mikeautomations.com/llms.txt
+Updated: 2026-12-01. Facts summary: https://mikeautomations.com/llms.txt
 
 ## Home: Mike Automations
 Source: https://mikeautomations.com/en/
@@ -1541,6 +1541,8 @@ Fintech teams usually automate the product first and leave the back office to sp
 - [Broker CRM automation and lead routing](https://mikeautomations.com/en/lead-routing-sales-desks-brokers/): every lead to the right salesperson, and account opening tracked stage by stage
 - [Deposit and withdrawal status notifications](https://mikeautomations.com/en/deposit-withdrawal-status-notifications-brokers/): tell customers where their money is before they ask
 - [Telegram and Discord community bot](https://mikeautomations.com/en/telegram-discord-community-bot-trading/): welcome members, answer routine questions, route support to a person
+- [Crypto exchange customer onboarding automation](https://mikeautomations.com/en/crypto-exchange-customer-onboarding-automation/): every sign-up through your steps in order, with status messages and stalled cases sent to a person
+- [Prop firm automation](https://mikeautomations.com/en/prop-firm-automation/): login emails, stage results your team confirms, funded-account checks and payout tracking
 
 ### Start with onboarding
 For most firms the biggest delay is between someone applying and their account being ready to review. Customer due diligence rules, such as regulation 28 of the UK Money Laundering Regulations 2017 and FinCEN's Customer Due Diligence rule in the US, mean you have to identify and verify customers and, for companies, their beneficial owners. Collecting those documents is repetitive work that automation handles well. Deciding whether they're good enough is not, and stays with your reviewer. The full flow is in [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/).
@@ -1756,6 +1758,144 @@ It can draft answers from your own approved material, but in a trading community
 
 ### Does it work with our membership or payment system?
 Often, yes: it can check whether a member has an active membership and give access to the right group. Payments themselves stay in your payment system, and the bot never handles card details.
+
+## Crypto exchange customer onboarding automation, from sign-up to first deposit
+Source: https://mikeautomations.com/en/crypto-exchange-customer-onboarding-automation/
+
+Crypto exchange customer onboarding automation moves each new sign-up through your onboarding steps in the right order: email check, identity verification, the questions your compliance team sets, any required waiting period, and funding instructions. It tells the customer what happens next at every step, chases people who stop halfway, and records each step with a time. Your compliance team still sets the rules and makes every decision about who gets an account.
+
+A crypto exchange can spend heavily to get a sign-up and then lose that person in the first hour: the verification email lands in spam, the identity check fails with no explanation, or the customer waits for an approval that nobody tells them about. This page shows how to automate the journey around your compliance steps, so customers always know where they stand and your team only handles the cases that need a person. For the document side of onboarding, see [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/).
+
+### What the rules add to onboarding, in short
+In the UK, the FCA's rules for promoting cryptoassets to consumers, in force since 8 October 2023, add steps to the journey. The FCA describes them as "back end" rules: a 24-hour cooling-off period for first-time investors with a firm, personalised risk warnings, client categorisation, an appropriateness assessment and record keeping. Its review of firms found that the order matters, for example the personalised risk warning has to come before categorisation and the appropriateness assessment are completed, and that firms must give customers a clear choice to continue or leave when the cooling-off period ends. In the US, FinCEN's 2019 guidance explains when businesses that exchange convertible virtual currency are money transmitters under the Bank Secrecy Act. Your compliance officer decides what applies to your firm. The automation runs the steps they define, in the order they define.
+
+### Where crypto onboarding loses people
+- The email confirmation goes to spam and the customer never comes back
+- An identity check fails and the customer gets no reason and no next step
+- Customers don't understand why they must wait, so they open support tickets or leave
+- Nobody reminds the customer when a waiting period ends and they can continue
+- Cases waiting for a manual review sit in a queue nobody watches
+- Support can't see which step a customer is on, so they ask them to start again
+
+### The automated flow, step by step
+1. A sign-up in your app or website starts a case with the customer's country, account type and the date and time of every step.
+2. The flow sends the steps in the order your compliance team set, one at a time: confirm email, verify identity with your provider, the information and questions your rules require. Each step unlocks the next.
+3. If a step fails, the customer gets a plain message with the reason your team approved for that case and what to do next. Repeated failures go to a person instead of looping.
+4. Where a waiting period applies, the customer gets a message explaining it, then a reminder when it ends with an equal choice to continue or leave. The timer runs from the system clock, not from someone remembering.
+5. Cases that need a manual review go to a queue with an owner and a time limit. If the limit passes, a manager is alerted.
+6. When the account is open, the customer gets funding instructions for your approved methods. Anyone who stops at any step gets two reminders, then appears on a list for your team.
+7. Every step, message and decision is saved in the case record with a timestamp, so you can show what each customer saw and when.
+
+### What a status message can say
+Three messages (edit the wording; compliance approves each one before it goes live):
+```
+1. Verification failed, can retry:
+Hi [first name], we couldn't verify your ID because [approved reason, for example the photo was blurred]. You can try again here: [link]. It usually takes 2 minutes.
+
+2. Waiting period started:
+Hi [first name], thanks for completing these steps. As a first-time customer you'll be able to continue after [date and time]. We'll email you then. There's nothing you need to do until then.
+
+3. Waiting period ended:
+Hi [first name], you can now continue setting up your [Exchange] account if you want to: [continue link]. If you'd rather not, you don't need to do anything.
+```
+
+### What stays with your team
+- Which steps apply, in which order, for each country and customer type
+- The wording of every risk warning, question and message
+- Every decision to open, refuse or restrict an account, and every manual review
+- Anything that looks like fraud or a sanctions match, which goes straight to a person
+- Which assets and services you offer: the automation never recommends a product or a trade
+
+### How it connects to the systems you have
+Most exchanges already have an app back end, an identity verification provider and a support desk. The automation sits between them: it listens for step changes in your back end, starts the provider's check at the right moment, sends messages by email or in-app notification, and writes each step to a case record your support team can see. Nothing replaces your verification provider or your back office. For the wider set of back-office automations in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/).
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.com/call/) about your current onboarding journey and where sign-ups drop out. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", for example "every sign-up gets the next step within a minute of finishing the last one, every failed check sends the approved reason, and every stalled case reaches a person within 2 days". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it.
+
+### Free tools for exchange support teams
+The free [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes ready replies for verification delays and document requests. The [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a printable list of identity and ownership documents with a source for each item. Neither gives legal or financial advice.
+
+### What is crypto exchange customer onboarding automation?
+It's software that runs each new customer through your onboarding steps in order, sends status messages, chases people who stop halfway and records every step. It doesn't decide who gets an account.
+
+### Can it handle the UK 24-hour cooling-off period?
+It can time the wait from the system clock, explain it to the customer, and invite them back with an equal choice to continue or leave when it ends. Your compliance team decides when the rule applies and approves the wording.
+
+### Does it replace our identity verification provider?
+No. It starts the provider's check at the right moment, picks up the result and moves the case on. If the provider returns a failure, the customer gets your approved explanation and a next step.
+
+### Does automation make our onboarding compliant?
+No. Compliance stays with your firm and the people responsible for it. Automation makes sure the steps your team defined happen in the right order, every time, with a record of when.
+
+### Can it work with in-app messages instead of email?
+Usually, yes. If your app can send notifications through an API, the flow can use them, with email as a fallback for customers who don't open the app.
+
+## Prop firm automation for challenge stages, funded-account reviews and payout requests
+Source: https://mikeautomations.com/en/prop-firm-automation/
+
+Prop firm automation handles the admin around each trader's evaluation: it sends login details after purchase, explains the rules of each stage, sends the result once your risk team or rule system has confirmed it, collects identity documents and the contract before a funded account, and tracks every payout request from submitted to paid. It never decides whether a trader passed or gets paid. Your people and your written rules do.
+
+A growing prop firm can have thousands of evaluation accounts open at once, and most of the support inbox is the same few questions: where are my login details, did I pass, what happens next, where is my payout. This page shows how to automate those messages and hand-offs, so traders always know their status and your team spends its time on reviews and decisions, not on copying details between systems.
+
+### Where prop firm operations get stuck
+- Login details arrive late or go to spam, and the first support ticket is opened within minutes of purchase
+- Traders ask the same rule questions because the rules sit in a long help page
+- Stage results are sent by hand, so some traders wait days to hear they passed
+- The checks before a funded account (identity documents, contract, payment details) are chased by email
+- Payout requests live in a spreadsheet and traders can't see where theirs is
+- Support can't see a trader's stage, review or payout status in one place
+
+### The automated flow, step by step
+1. A purchase in your checkout creates the trader record and the evaluation account, then sends login details and a one-page summary of the rules for that account size.
+2. When your trading platform or rule system flags a stage as complete or a rule as breached, the case goes to your risk team's queue. Nothing is sent to the trader yet.
+3. A person confirms the result. Only then does the trader get the matching approved message: passed and what comes next, or not passed with the rule your team cited and how to ask for a review.
+4. Traders who pass the final stage get one secure link for identity documents, the funded-account contract to sign and payment details. Missing items are chased after 2 and 5 days, then flagged to your team.
+5. Payout requests create a case with a status the trader can see: received, in review, approved, paid. Your team checks and approves every payout; delays alert a manager.
+6. Every message, review and decision is saved on the trader record, so support answers from one screen and disputes have a full history.
+
+### Messages you can copy
+Three messages (edit the wording; your team approves each one before it goes live):
+```
+1. Stage passed, after your team confirms:
+Hi [first name], your [account size] evaluation has been reviewed and you've passed [stage]. Next: [what happens next]. Your new login details will arrive within [time].
+
+2. Not passed, after your team confirms:
+Hi [first name], your [account size] evaluation has ended because of [rule cited by your team] on [date]. If you think this is wrong, you can ask for a review here: [link] within [days] days.
+
+3. Payout status:
+Hi [first name], your payout request [reference] is now [status]. [Next step or expected date as set by your team.] You can check it any time here: [link].
+```
+
+### Keep marketing messages honest
+Prop firms often share pass and payout news. In the UK, section 226 of the Digital Markets, Competition and Consumers Act 2024 treats false or misleading information, or an overall presentation likely to deceive the average consumer, as a misleading action. In the US, the FTC's Guides on endorsements and testimonials cover how customer stories and results are used in advertising. So the automation never posts anything on its own. Payout announcements are drafted only with the trader's consent, go to a person for approval, and say nothing about typical results. Whether and how your firm is regulated is a question for your own lawyer.
+
+### What stays with your team
+- The rules of every account type, and every change to them
+- Every pass, fail, breach and review decision
+- Every payout approval, and anything that looks like abuse or fraud
+- The wording of every message and anything published about results
+- Anything about markets or trades: the automation never comments on either
+
+### How it connects to the systems you have
+Most prop firms run a checkout, one or more trading platforms with a rule or risk system on top, a CRM or dashboard, and a help desk. The automation reads the events these systems already produce (purchase, stage complete, breach flagged, payout requested) and moves each trader's case to the next step, with a person in the loop wherever a decision is needed. For the wider picture in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/). If your community runs on Telegram or Discord, the [community bot guide](https://mikeautomations.com/en/telegram-discord-community-bot-trading/) covers routine questions there.
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.com/call/) about your current evaluation flow and where traders open support tickets. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", for example "every purchase sends login details within 5 minutes, every confirmed stage result reaches the trader the same day, and every payout request shows its current status". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
+
+### What is prop firm automation?
+It's software that handles the admin around evaluation and funded accounts: login emails, rule summaries, stage result messages after your team confirms them, document and contract collection, payout tracking and support routing. It doesn't trade and doesn't decide results.
+
+### Can it decide whether a trader passed?
+No. Your rule system can flag that a target was hit or a rule was breached, but a person at your firm confirms the result before the trader is told. That keeps decisions, and disputes, with your team.
+
+### Can it pay traders automatically?
+It tracks payout requests and tells traders their status. Your team checks and approves every payout and releases the money from your own payment system.
+
+### Which platforms can it connect to?
+That depends on what your trading platform, checkout and CRM expose, such as webhooks, an API or exported reports. The free call is where we check what your setup allows before anything is quoted.
+
+### Can it post payout announcements on social media?
+It can draft them, only for traders who gave consent, and send them to a person for approval. It never posts on its own and never makes claims about typical results.
 
 ## Subcontractor COI tracking for general contractors, without the spreadsheet
 Source: https://mikeautomations.com/en/subcontractor-coi-tracking/
@@ -2296,7 +2436,7 @@ No. Wherever a platform lets them add your agency as a user or partner, that's w
 It connects to the tools you already use where they allow it. On the call we check exactly what can be connected in your setup, and what's better left manual.
 
 ### We onboard different services differently. Is that a problem?
-No. The form and checklist can change with the service the client bought, so an SEO client and a paid ads client get the right requests. Firms that also need identity documents from new customers, such as brokers and payment apps, can see [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/).
+No. The form and checklist can change with the service the client bought, so an SEO client and a paid ads client get the right requests. Firms that also need identity documents from new customers, such as brokers and payment apps, can see [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/), and crypto exchanges can see [crypto exchange customer onboarding automation](https://mikeautomations.com/en/crypto-exchange-customer-onboarding-automation/).
 
 ### What if the client's ad account is owned by a previous agency?
 The workflow can't fix ownership, but it can spot it: if access isn't confirmed after the reminders, the item goes to your account manager with a note to ask the client who owns the account.
@@ -5306,6 +5446,7 @@ An n8n consultant for small business is who you call when you've picked n8n, or 
 - Rescuing a half-built project: a DIY workflow, or one left by a freelancer, that works on some days and not others.
 - Hosting and upkeep: choosing between n8n Cloud and self-hosted, setting up failure alerts and keeping the instance updated.
 - Weekly reports: numbers from several tools collected into one email or sheet every Monday morning.
+- Step-by-step customer journeys driven by events in another system, where each step unlocks the next and a person makes every decision, as in [crypto exchange customer onboarding](https://mikeautomations.com/en/crypto-exchange-customer-onboarding-automation/) or [prop firm automation](https://mikeautomations.com/en/prop-firm-automation/).
 
 ### What n8n itself costs (n8n's pricing page, 11 November 2026)
 n8n prices its cloud plans by workflow executions: one execution is one full run of a workflow, however many steps it has. Prices are in euros, as n8n shows them, and the figures below are for yearly billing. Monthly billing costs more. Check n8n.io/pricing before you buy, because n8n changes its plans often.
@@ -5383,6 +5524,7 @@ Looking for a Make.com consultant or a Make expert for your small business? Usua
 - New enquiries: a form or email goes into a sheet or CRM, the enquirer gets a reply and you get an alert.
 - Client onboarding: a signed proposal creates the client folder, sends the welcome email and adds the first tasks.
 - Document chasing: reminders that stop when the file arrives.
+- Status messages from another system: when a record changes stage, the customer gets the matching approved message, as in [prop firm automation](https://mikeautomations.com/en/prop-firm-automation/) for evaluation results a person has confirmed.
 - [Invoice payment reminders](https://mikeautomations.com/en/invoice-payment-reminders/) from Xero or QuickBooks, with a person checking anything unusual.
 - Reading emails and PDFs: an AI step pulls out the details of an order or supplier invoice, and a person approves them.
 - Bookings: new appointments copied to a calendar and a sheet, with a confirmation and a reminder.
@@ -21429,6 +21571,15 @@ Your document list, which comes from your acquirer, sponsor bank and your own ri
 
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.com/call/) about how applications reach you, what your document lists are and where files go today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your CRM or application form, email and secure file storage), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your onboarding platform already does this the way you want, you don't need this, and we'll say so on the call.
+
+### What is merchant onboarding document collection?
+It is the step where a payment provider, ISO or merchant services agent gathers the documents a new business merchant must supply before underwriting can review the application, such as proof of business, owner identification and a bank statement. Your own list decides which documents are needed. Automation requests, tracks and reminds; your team reviews and decides.
+
+### Is document collection the same as KYB?
+No. KYB, know your business, is the checking of a business customer and its owners, which your team and your providers do. Document collection only gathers what that check needs and shows what is missing. The checks and every decision stay with you.
+
+### How long should merchant documents be kept?
+Follow your own retention policy and the rules that apply to you. Merchant files often include personal data about owners, and under Article 5(1)(e) of the UK GDPR personal data should be kept no longer than necessary for its purpose. Decide a retention period before you start and have the workflow delete on schedule.
 
 ### Does it approve merchants?
 No. Underwriting, KYC and KYB checks and every decision stay with your team. The workflow collects, reminds and flags.

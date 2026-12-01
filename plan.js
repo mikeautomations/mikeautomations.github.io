@@ -281,14 +281,12 @@
           const text = summaryText(x);
           const copied = await copy(text);
           if (D.booking) {
-            const url = D.booking + (D.booking.includes("?") ? "&" : "?") + "notes=" + encodeURIComponent(text);
-            const win = window.open(url, "_blank");
-            if (win) win.opener = null; else location.href = url;
-            note.textContent = "The booking page opened with this plan in its notes field" + (copied ? ", and the summary is also copied to your clipboard" : "") + ". Nothing is sent until you confirm a time.";
+            note.textContent = "Opening the booking page" + (copied ? ". Your plan summary is copied to the clipboard: paste it into the call if you like." : ".") + " Nothing is sent until you pick a time and press Book.";
+            location.href = "/en/book/";
           } else {
             note.textContent = copied ? "Plan summary copied. Paste it into your message on the contact page." : "Copy this plan link: " + shareUrl();
           }
-        } }, "Book a call with this plan"),
+        } }, "Book a free 15-minute call about this plan"),
         h("button", { type: "button", class: "pl-btn", onclick: async () => {
           note.textContent = (await copy(shareUrl())) ? "Link copied. Anyone who opens it sees this plan." : "Copy this link: " + shareUrl();
         } }, "Copy share link"),
@@ -297,7 +295,7 @@
       ),
       note,
       h("p", { class: "pl-note" }, D.booking
-        ? "Booking opens cal.com with the plan name, your business type, the tools you ticked and this plan's link in the notes. Nothing else is sent, and nothing at all until you press the button."
+        ? "The booking page is free, 15 minutes, no pitch. Nothing is sent from this page; your plan summary is only copied to your clipboard."
         : "Nothing is sent anywhere from this page."),
       h("p", { class: "pl-note" }, "This plan is drawn from the guide linked above. Timings are suggestions you can change. The fixed price and exact steps are confirmed in your written plan after the call."),
     );

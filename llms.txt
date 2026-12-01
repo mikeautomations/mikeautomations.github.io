@@ -2,7 +2,7 @@
 
 > Business automation for businesses of every size: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
-Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מערכות ואוטומציות") is Michael Gershman: one person who maps how a small service business works, then builds and supports workflow automations, custom internal systems and AI agents. A person always approves anything AI prepares. Updated: 2026-11-30.
+Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מערכות ואוטומציות") is Michael Gershman: one person who maps how a small service business works, then builds and supports workflow automations, custom internal systems and AI agents. A person always approves anything AI prepares. Updated: 2026-12-01.
 
 - Who: Michael Gershman, founder of Mike Automations, a native English speaker. One person maps, builds and supports every workflow; no account managers. About: https://mikeautomations.com/en/about/
 - Where: based in Haifa, Israel, and works remotely on UK hours. No office; the Sheffield address below is a UK mailing address for post only.
@@ -178,6 +178,8 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Broker CRM automation: lead routing for sales desks](https://mikeautomations.com/en/lead-routing-sales-desks-brokers/): Broker CRM automation for sales desks: capture every sign-up, route it to the right person, follow up unfinished applications, track account opening.
 - [Deposit and withdrawal status notifications for brokers](https://mikeautomations.com/en/deposit-withdrawal-status-notifications-brokers/): Automatic deposit and withdrawal status notifications for brokers and trading platforms: received, in review, sent, delayed, in plain words, at each step.
 - [Telegram and Discord bot for a trading community](https://mikeautomations.com/en/telegram-discord-community-bot-trading/): A Telegram or Discord bot for a trading community: welcome and onboard members, answer the same questions, route support to a person. No signals, no advice.
+- [Crypto exchange customer onboarding automation](https://mikeautomations.com/en/crypto-exchange-customer-onboarding-automation/): Crypto exchange customer onboarding automation: run each sign-up through every step in order, send status updates, chase stalled sign-ups, log it all.
+- [Prop firm automation](https://mikeautomations.com/en/prop-firm-automation/): Prop firm automation for evaluation stages: account emails, stage results your team confirms, funded-account checks, payout tracking and support routing.
 - [Subcontractor COI tracking](https://mikeautomations.com/en/subcontractor-coi-tracking/): Track subcontractor certificates of insurance without a spreadsheet: request COIs, log expiration dates and send renewal reminders before they lapse.
 - [Maintenance requests for letting agents](https://mikeautomations.com/en/letting-agent-maintenance-requests/): A maintenance request workflow for UK letting agents: capture repairs with photos, get landlord approval, book the contractor and keep tenants updated.
 - [Client intake for small law firms](https://mikeautomations.com/en/law-firm-client-intake/): Law firm client intake automation for UK solicitors: one enquiry form, a conflict check before booking, client care letter and ID, with a person approving.

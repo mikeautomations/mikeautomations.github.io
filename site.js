@@ -46,7 +46,7 @@
   document.querySelectorAll("form[data-plan]").forEach((f) => f.addEventListener("submit", async (e) => {
     e.preventDefault();
     const el = f.elements, status = f.querySelector(".plan-status"), btn = f.querySelector("button");
-    for (const k of ["email", "pain"]) if (!el[k].checkValidity()) { el[k].reportValidity(); return; }
+    for (const k of ["email"]) if (!el[k].checkValidity()) { el[k].reportValidity(); return; }
     if (el.website && el.website.value) return;
     btn.disabled = true;
     let ok = false;
