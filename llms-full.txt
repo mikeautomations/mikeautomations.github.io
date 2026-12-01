@@ -851,7 +851,7 @@ We start with a [free 15-minute call](https://mikeautomations.com/call/) about h
 The free [working days calculator](https://mikeautomations.com/en/working-days-calculator/) counts business days to each filing date, and the [invoice generator](https://mikeautomations.com/en/free-invoice-generator/) makes the monthly bookkeeping invoice.
 
 ### Free tool: what reconciliation costs you
-The free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours you spend matching accounts and chasing breaks each month, and what that time costs. It shows the cost of the manual work only, not a saving. To find what does not match in the first place, the free [mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two pasted lists and shows what is only in each, with a CSV download.
+The free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours you spend matching accounts and chasing breaks each month, and what that time costs. It shows the cost of the manual work only, not a saving. To find what does not match in the first place, the free [mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two pasted lists and shows what is only in each, with a CSV download. Payment companies running the same check every day on processor settlement files can see the [daily settlement mismatch report](https://mikeautomations.com/en/settlement-mismatch-report-payment-companies/).
 
 ### Free tool for onboarding documents
 When you take on a new client you collect identity documents first. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a printable list of what GOV.UK says to obtain for an individual, company, partnership or trust, with a source for each item. It is a starting point, not a compliance check.
@@ -1503,7 +1503,7 @@ KYC means know your customer: the checks a firm makes to establish who a custome
 6. The reviewer's decision, the date and the documents stay together in the case record, so you can find them when you need to show what was collected and when.
 
 ### If you already use an ID verification provider
-Many firms run identity checks through a specialist provider that compares a selfie with an ID document. The automation doesn't replace that. It sends the applicant to the provider's step at the right moment, picks up the result, and adds it to the same case record as the other documents. Proof of address, company documents and anything the provider doesn't cover still go through the upload link, so the reviewer sees one complete case.
+Many firms run identity checks through a specialist provider, such as Sumsub or Veriff, that compares a selfie with an ID document. A provider checks the person; it doesn't run the rest of your onboarding. Chasing missing proof of address or company documents, keeping one case record and routing complete cases to your reviewer is the workflow around it, and that is what Mike Automations builds. The automation doesn't replace the provider. It sends the applicant to the provider's step at the right moment, picks up the result, and adds it to the same case record as the other documents. Proof of address, company documents and anything the provider doesn't cover still go through the upload link, so the reviewer sees one complete case.
 
 ### Messages you can copy
 Two messages (edit the wording; you approve each one before it goes live):
@@ -1586,6 +1586,8 @@ Product operations are the trading, payments and account features your customers
 - [Telegram and Discord community bot](https://mikeautomations.com/en/telegram-discord-community-bot-trading/): welcome members, answer routine questions, route support to a person
 - [Crypto exchange customer onboarding automation](https://mikeautomations.com/en/crypto-exchange-customer-onboarding-automation/): every sign-up through your steps in order, with status messages and stalled cases sent to a person
 - [Prop firm automation](https://mikeautomations.com/en/prop-firm-automation/): login emails, stage results your team confirms, funded-account checks and payout tracking
+- [Payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/): every payout request with checks, a named reviewer, a second approver for large amounts and overdue alerts
+- [Daily settlement mismatch report](https://mikeautomations.com/en/settlement-mismatch-report-payment-companies/): match the processor file to your ledger and send every exception to an owner
 
 ### Start with onboarding
 For most firms the biggest delay is between someone applying and their account being ready to review. Customer due diligence rules, such as regulation 28 of the UK Money Laundering Regulations 2017 and FinCEN's Customer Due Diligence rule in the US, mean you have to identify and verify customers and, for companies, their beneficial owners. Collecting those documents is repetitive work that automation handles well. Deciding whether they're good enough is not, and stays with your reviewer. The full flow is in [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/).
@@ -1619,7 +1621,7 @@ In the UK, the FCA is the anti-money laundering supervisor of cryptoasset busine
 A [free 15-minute call](https://mikeautomations.com/call/) about the workflow that costs your team the most time. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/) for a single workflow (larger custom systems from $5,000), and you pay once it's running and you're happy with it. Not sure where to start? [Build your plan](https://mikeautomations.com/en/plan/) in two minutes, or read [how long business automation takes](https://mikeautomations.com/en/blog/how-long-does-business-automation-take/).
 
 ### Free tools for finance teams
-Two free tools that run in your browser and store nothing: the [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours spent matching accounts and chasing breaks, and the [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes replies for a missing deposit, a withdrawal under review and slow verification. Neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a sourced list of customer documents to collect. The free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two lists and shows what does not match. The free [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/) writes customer messages for a payment received, a failed payment, a refund and a payout.
+Two free tools that run in your browser and store nothing: the [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours spent matching accounts and chasing breaks, and the [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes replies for a missing deposit, a withdrawal under review and slow verification. Neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a sourced list of customer documents to collect. The free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two lists and shows what does not match. The free [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/) writes customer messages for a payment received, a failed payment, a refund and a payout. The free [payout approval checklist](https://mikeautomations.com/en/payout-approval-checklist-generator/) is a process template for approving a withdrawal request, with a who-checks column for each step. It leaves every decision and rule to your own policy.
 
 ### Which workflow should we automate first?
 Pick the one with the most manual volume, the most exceptions, and a source system that already exposes usable events or exports. For many firms that is document collection or status messages. A growing queue, the same data typed in twice and customers asking the same question are the signs it is ready.
@@ -1966,7 +1968,7 @@ Prop firms often share pass and payout news. In the UK, section 226 of the Digit
 - Anything about markets or trades: the automation never comments on either
 
 ### How it connects to the systems you have
-Most prop firms run a checkout, one or more trading platforms with a rule or risk system on top, a CRM or dashboard, and a help desk. The automation reads the events these systems already produce (purchase, stage complete, breach flagged, payout requested) and moves each trader's case to the next step, with a person in the loop wherever a decision is needed. For the wider picture in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/). If your community runs on Telegram or Discord, the [community bot guide](https://mikeautomations.com/en/telegram-discord-community-bot-trading/) covers routine questions there.
+Most prop firms run a checkout, one or more trading platforms with a rule or risk system on top, a CRM or dashboard, and a help desk. The automation reads the events these systems already produce (purchase, stage complete, breach flagged, payout requested) and moves each trader's case to the next step, with a person in the loop wherever a decision is needed. For the wider picture in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/). If your community runs on Telegram or Discord, the [community bot guide](https://mikeautomations.com/en/telegram-discord-community-bot-trading/) covers routine questions there. For the payout review itself, see the [payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/).
 
 ### How Mike Automations builds it
 A [free 15-minute call](https://mikeautomations.com/call/) about your current evaluation flow and where traders open support tickets. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every purchase sends login details within 5 minutes, every confirmed stage result reaches the trader the same day, and every payout request shows its current status". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
@@ -1985,6 +1987,145 @@ That depends on what your trading platform, checkout and CRM expose, such as web
 
 ### Can it post payout announcements on social media?
 It can draft them, only for traders who gave consent, and send them to a person for approval. It never posts on its own and never makes claims about typical results.
+
+## A payout approval queue for prop firms and brokers, with a person approving every payout
+Source: https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/
+
+A payout approval queue collects every payout or withdrawal request in one place, runs the checks your team defined before anyone looks at it, assigns each request to a named reviewer, asks for a second approval above an amount you set, alerts a manager when a request passes its time limit, and records every decision with who made it and when. It never releases money on its own. Your people approve, and your payment system pays.
+
+Payout requests are where trader and client trust is won or lost. When they live in an inbox or a shared spreadsheet, some are reviewed twice, some are forgotten, and nobody can say why one took six days. This page shows how to turn them into a queue with owners, time limits and a record of every decision, so your team reviews faster and customers stop asking where their money is. For the wider evaluation journey, see [prop firm automation](https://mikeautomations.com/en/prop-firm-automation/).
+
+### Where payout handling breaks down
+- Requests arrive by email, form and support chat, so there is no single list
+- Nobody owns a request until someone picks it, and some are never picked
+- Basic checks (matching name, verified account, payment details on file) are done by hand every time
+- Large payouts need a second person, but the second approval is a message in a chat thread
+- Customers ask for updates and support has to ask the finance team
+- When a dispute comes in months later, nobody can show who approved what and why
+
+### The queue, step by step
+1. Every payout request, from any channel, creates one case with the customer, account, amount, method and the time it arrived.
+2. The flow runs the checks your team defined and attaches the results: identity verified, payment details on file, name on the account matches, no open review on the account. It flags; it does not decide.
+3. The case is assigned to a reviewer by rule (amount, region, account type or simple rotation), and the customer gets a message that the request is in review.
+4. The reviewer approves, rejects with a reason from your approved list, or asks the customer for something. Above the amount you set, a second named person must approve before the case moves on.
+5. If a case passes its time limit, the reviewer gets a reminder, then a manager gets an alert. Nothing waits silently.
+6. Approved cases go to your payment system or finance team to pay, and the customer gets a status update. Paid, rejected and returned cases close with the full history attached.
+
+### Approval rules you can copy
+A starting rule set (your team sets every number and every rule):
+```
+1. Under [amount]: one reviewer approves.
+2. [amount] and above: a reviewer approves, then a second named approver confirms. The same person cannot do both.
+3. Payment details changed in the last [days] days: always goes to a senior reviewer.
+4. Any check flagged: the case is held until a reviewer notes why it can go ahead.
+5. Time limit: reminder to the reviewer after [hours] hours, alert to [manager] after [hours] hours.
+6. Every rejection uses a reason from the approved list and the customer is told how to ask for a review.
+```
+
+### Why the time limits matter for brokers
+For FCA-regulated firms, the Consumer Duty's consumer support outcome (PRIN 2A.6 in the FCA Handbook) expects retail customers not to face unreasonable barriers when they want to end their relationship with a firm, and the FCA's review of the outcome looked at how firms monitor their support journeys for problems like these. Withdrawals that sit in an unowned inbox are hard to defend. A queue with time limits, reminders and a record of every step makes delays visible before they become complaints. What the rules require of your firm, and whether they apply at all, is for your compliance team or lawyer to decide.
+
+### What stays with your team
+- Every approval, rejection and hold, made by a named person
+- The checks, the amounts that need a second approver and the time limits
+- Anything that looks like fraud, abuse or a sanctions match, which goes straight to a person
+- Releasing the money from your own payment system
+- The wording of every message to customers
+
+### How it connects to the systems you have
+Most firms already have a back office or CRM where requests are created, a payment provider or bank portal where money is sent, and a help desk. The queue reads new requests from the first, writes status back to it, and hands approved cases to finance in the format they already use. Customer messages can reuse the wording in [deposit and withdrawal status notifications](https://mikeautomations.com/en/deposit-withdrawal-status-notifications-brokers/). To check that what was approved matches what was actually paid, the free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two pasted lists, such as your approved payouts and your payment provider's export, and shows what is missing on either side or has a different amount.
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.com/call/) about where payout requests come in today and who approves them. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", for example "every request has an owner within 1 hour, every payout above the limit has two named approvers, and every case older than the time limit has alerted a manager". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
+
+### What is a payout approval queue?
+It's one list of every payout or withdrawal request, with checks attached, a named reviewer, time limits and a record of each decision. People approve; the queue makes sure nothing is missed or reviewed twice.
+
+### Can it pay customers automatically?
+No. It hands approved cases to your payment system or finance team. Releasing money stays with your people and your own payment setup.
+
+### Can it require two people for large payouts?
+Yes. You set the amount, and the case can't move on until a second named person approves. The same person can't approve twice.
+
+### Does it work for brokers and prop firms?
+Yes. The queue is the same; only the checks and rules change. A broker might check verified identity and payment details, a prop firm might check that the funded-account contract is signed.
+
+### Does this make our payouts compliant?
+No. Compliance stays with your firm. The queue makes sure the rules your team set are applied every time, with a record of who did what and when.
+
+## A daily settlement mismatch report for payment companies
+Source: https://mikeautomations.com/en/settlement-mismatch-report-payment-companies/
+
+A daily settlement mismatch report takes your processor's or bank's settlement file and your own ledger or transaction export, matches them by reference and amount, and lists what doesn't match: items in the settlement but not your ledger, items in your ledger but not the settlement, duplicates, and items where the amounts differ. Each exception goes to a named person with a deadline, and the day is signed off once every item has an owner. It shows differences; your team decides what caused them and what to do.
+
+Most payment teams already reconcile, but often by hand: download the settlement file, open the ledger export, run lookups in a spreadsheet, and chase whatever is left over. It works until volume grows, someone is on holiday, or a file arrives late. This page shows how to run the same comparison automatically every reconciliation day and turn the leftovers into a short list of owned exceptions. To try the comparison on your own data first, paste two lists into the free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/).
+
+### What the rules say about reconciling, in short
+In the UK, the FCA's safeguarding rules for payment and e-money institutions say firms must perform internal and external safeguarding reconciliations at least once each reconciliation day, a day that excludes weekends, bank holidays and days when the relevant foreign markets are closed. These rules come from the FCA's policy statement PS25/12, in force since 7 May 2026. A settlement mismatch report is not a safeguarding reconciliation by itself, and your finance and compliance teams decide what yours must include. What automation does is make the matching run on time every day and leave a record of what was found and who dealt with it.
+
+### Where manual settlement matching goes wrong
+- Files are downloaded by hand, so a late or missing file isn't noticed until someone looks
+- References differ between systems (a prefix, a batch ID, a trimmed number) and lookups miss them
+- Fees, refunds and chargebacks are netted in the settlement but listed separately in the ledger
+- Duplicates and partial settlements hide inside totals that nearly match
+- Exceptions sit in a spreadsheet tab with no owner and no deadline
+- Nobody can show, weeks later, which day an item was first flagged and who closed it
+
+### The automated report, step by step
+1. Each reconciliation day, the flow collects the settlement file from your processor or bank (by API, SFTP or a shared folder) and the matching export from your ledger. If a file is missing or late, a person is alerted straight away.
+2. Both files are cleaned the same way: references normalised by rules your team sets, amounts converted to minor units, fees and refunds split out where the file allows.
+3. Items are matched by reference, then amount. Anything within a tolerance you set (for example rounding) is marked matched but noted.
+4. The report lists four kinds of exception: only in the settlement, only in the ledger, duplicates, and amount differences, each with both sides shown.
+5. Every exception is assigned to an owner by type or amount, with a due date. Old exceptions stay on the list until someone closes them with a reason.
+6. A short summary goes to the finance lead: totals on each side, the difference, exceptions opened and closed. They sign off the day in one click, and the record is kept.
+
+### What the daily summary can look like
+Daily summary (your team chooses the fields and who receives it):
+```
+Settlement check for [date]
+Settlement file: [count] items, [total]
+Ledger export: [count] items, [total]
+Difference: [amount]
+
+New exceptions: [n]
+- Only in settlement: [n] ([total])
+- Only in ledger: [n] ([total])
+- Duplicates: [n]
+- Amount differences: [n] ([total])
+
+Still open from earlier days: [n], oldest [date]
+Owners: [name] [n], [name] [n]
+
+Sign off: [link]
+```
+
+### What stays with your team
+- The matching rules, tolerances and which files count as the source of truth
+- Investigating every exception and deciding what caused it
+- Any correction, adjustment or transfer of funds
+- Signing off each day and anything reported to a regulator or auditor
+- Deciding whether the report forms part of your safeguarding reconciliation
+
+### How it connects to the systems you have
+Payment companies usually have one or more processors or acquirers, a bank, a ledger or core platform, and a finance team working in spreadsheets or an accounting system. The report reads files from where they already land and writes results to a sheet, a dashboard or your ticketing tool, so nothing about how money moves changes. For approval of outgoing payments before they're sent, see the [payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/). For the wider set of back-office automations in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/). To estimate how many hours manual matching takes now, try the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/).
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.com/call/) about which files you reconcile today and where the leftovers end up. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", tested on two sample exports you choose, for example "every reconciliation day the report arrives by 10am, every exception has an owner, and a missing file alerts a person within an hour". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds, such as several processors and currencies, start from $5,000.
+
+### What is a settlement mismatch report?
+It's a daily comparison of a processor's or bank's settlement file with your own ledger, listing what's missing on either side, what's duplicated and where amounts differ, with an owner for each exception.
+
+### Does it fix the mismatches?
+No. It finds them and routes them. People investigate each one and decide on any correction or adjustment.
+
+### Is this the same as a safeguarding reconciliation?
+Not by itself. It can be one input your team uses, but what your safeguarding reconciliation must include is for your finance and compliance teams to decide.
+
+### What if references don't match between systems?
+That's common. The flow cleans references by rules your team sets, such as removing a prefix or matching a batch ID, and anything it still can't match is listed for a person.
+
+### Can we try it before building anything?
+Yes. Paste a day's settlement references and amounts and your ledger's into the free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/). It runs in your browser and stores nothing.
 
 ## Subcontractor COI tracking for general contractors, without the spreadsheet
 Source: https://mikeautomations.com/en/subcontractor-coi-tracking/
@@ -5536,6 +5677,7 @@ An n8n consultant for small business is who you call when you've picked n8n, or 
 - Hosting and upkeep: choosing between n8n Cloud and self-hosted, setting up failure alerts and keeping the instance updated.
 - Weekly reports: numbers from several tools collected into one email or sheet every Monday morning.
 - Step-by-step customer journeys driven by events in another system, where each step unlocks the next and a person makes every decision, as in [crypto exchange customer onboarding](https://mikeautomations.com/en/crypto-exchange-customer-onboarding-automation/) or [prop firm automation](https://mikeautomations.com/en/prop-firm-automation/).
+- Approval queues with owners, time limits and two-person sign-off, as in a [payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/), and scheduled file comparisons that list what does not match, as in a [daily settlement mismatch report](https://mikeautomations.com/en/settlement-mismatch-report-payment-companies/).
 
 ### What n8n itself costs (n8n's pricing page, 11 November 2026)
 n8n prices its cloud plans by workflow executions: one execution is one full run of a workflow, however many steps it has. Prices are in euros, as n8n shows them, and the figures below are for yearly billing. Monthly billing costs more. Check n8n.io/pricing before you buy, because n8n changes its plans often.
@@ -5614,6 +5756,7 @@ Looking for a Make.com consultant or a Make expert for your small business? Usua
 - Client onboarding: a signed proposal creates the client folder, sends the welcome email and adds the first tasks.
 - Document chasing: reminders that stop when the file arrives.
 - Status messages from another system: when a record changes stage, the customer gets the matching approved message, as in [prop firm automation](https://mikeautomations.com/en/prop-firm-automation/) for evaluation results a person has confirmed.
+- Scheduled checks that compare two exports and send each difference to an owner, as in a [daily settlement mismatch report](https://mikeautomations.com/en/settlement-mismatch-report-payment-companies/), or route requests to a named approver, as in a [payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/).
 - [Invoice payment reminders](https://mikeautomations.com/en/invoice-payment-reminders/) from Xero or QuickBooks, with a person checking anything unusual.
 - Reading emails and PDFs: an AI step pulls out the details of an order or supplier invoice, and a person approves them.
 - Bookings: new appointments copied to a calendar and a sheet, with a confirmation and a reminder.
@@ -32390,4 +32533,14 @@ Source: https://mikeautomations.com/he/deposit-withdrawal-status-notifications-b
 Source: https://mikeautomations.com/he/prop-firm-automation/ (2026-12-01)
 
 אוטומציה לחברת פרופ (חברת מסחר שמעמידה הון לסוחרים שעברו מבחן הערכה) מריצה לבד את העבודה החוזרת סביב המבחן: הודעה לסוחר בכל שלב, מיון פניות תמיכה, איסוף בקשות משיכה עם כל הפרטים, והתראה לצוות כשחשבון מתקרב למגבלה או מחכה להחלטה. הצוות מחליט על כל תוצאה של מבחן וכל משיכה. האוטומציה רק מעבירה את המידע לאדם הנכון בזמן.
+
+### תור אישור משיכות לחברת פרופ ולברוקר, כשאדם מאשר כל משיכה
+Source: https://mikeautomations.com/he/payout-approval-queue-prop-firms-brokers/ (2026-12-01)
+
+תור אישור משיכות מרכז כל בקשת משיכה במקום אחד, מריץ את הבדיקות שהצוות הגדיר לפני שמישהו מסתכל, מקצה כל בקשה לבודק בשם, מבקש אישור שני מעל סכום שקבעתם, מתריע למנהל כשבקשה עוברת את מגבלת הזמן, ורושם כל החלטה עם מי קיבל אותה ומתי. הוא אף פעם לא משחרר כסף בעצמו. אנשים מאשרים, ומערכת התשלומים שלכם משלמת.
+
+### דוח פערי סליקה יומי לחברת תשלומים, בלי התאמות ידניות
+Source: https://mikeautomations.com/he/settlement-mismatch-report-payment-companies/ (2026-12-01)
+
+דוח פערי סליקה יומי לוקח את קובץ הסליקה של חברת הסליקה או של הבנק ואת הייצוא מהמערכת הפנימית שלכם, משווה אותם לפי אסמכתא וסכום, ומפרט מה לא תואם: פריטים שמופיעים בסליקה ולא אצלכם, פריטים אצלכם שלא בסליקה, כפילויות והפרשי סכום. כל חריגה עוברת לאחראי בשם עם מועד, והיום נסגר כשלכל פריט יש בעלים. הדוח מראה הבדלים. הצוות שלכם מחליט מה גרם להם ומה עושים.
 
