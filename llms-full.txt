@@ -1461,6 +1461,15 @@ Most onboarding teams don't lose time on the review itself. They lose it on ever
 ### What the rules ask for, in short
 In the UK, regulation 28 of the Money Laundering Regulations 2017 says a firm applying customer due diligence must identify the customer and verify their identity, and for a company also get its name, registration number and registered office, and identify its beneficial owners. Regulation 40 says the records must be kept for five years. The FCA supervises UK cryptoasset businesses under those same regulations. In the US, FinCEN's Customer Due Diligence rule requires covered financial institutions to identify and verify customers and the beneficial owners of companies opening accounts: anyone who owns 25 percent or more, plus one person who controls the company. Your compliance officer decides what your firm needs. The automation simply makes sure the right documents arrive and nothing gets lost.
 
+### What to collect: individual and company applicants
+The exact document list is your compliance officer's call and depends on your policy and where you operate. This table shows only what the rules say to establish, not which documents prove it.
+| Applicant | What the rule asks the firm to establish | Source |
+| --- | --- | --- |
+| Individual, UK | Identify the customer and verify their identity | MLR 2017, regulation 28 |
+| Company, UK | As for an individual, plus the company's name, registration number and registered office, and its beneficial owners | MLR 2017, regulation 28 |
+| Company, US | Identify and verify the beneficial owners: each person owning 25 percent or more, plus one person who controls the company | FinCEN CDD Final Rule |
+| Records, UK | Keep customer due diligence records for five years in most cases | MLR 2017, regulation 40 |
+
 ### Where KYC collection breaks down
 - The document list goes out by email and the applicant sends half of it
 - Files arrive as attachments across several inboxes, with no single record of what's in
@@ -1546,6 +1555,14 @@ Fintech teams usually automate the product first and leave the back office to sp
 
 ### Start with onboarding
 For most firms the biggest delay is between someone applying and their account being ready to review. Customer due diligence rules, such as regulation 28 of the UK Money Laundering Regulations 2017 and FinCEN's Customer Due Diligence rule in the US, mean you have to identify and verify customers and, for companies, their beneficial owners. Collecting those documents is repetitive work that automation handles well. Deciding whether they're good enough is not, and stays with your reviewer. The full flow is in [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/).
+
+### Which rules sit behind onboarding
+These are the sources this page relies on. Your compliance officer decides what your firm needs; automation only makes sure the documents arrive and the record is kept together.
+| Where | Rule | What it asks of the firm |
+| --- | --- | --- |
+| UK | Money Laundering Regulations 2017, regulation 28 | Identify and verify customers and, for companies, their beneficial owners |
+| UK crypto | FCA cryptoassets AML/CTF regime | The FCA supervises UK cryptoasset businesses under the money laundering regulations |
+| US | FinCEN Customer Due Diligence Final Rule | Identify and verify customers and the beneficial owners of companies opening accounts |
 
 ### What automation should never do in a fintech firm
 - Approve or reject a customer: a trained person at your firm decides
@@ -1649,7 +1666,7 @@ Source: https://mikeautomations.com/en/deposit-withdrawal-status-notifications-b
 
 Deposit and withdrawal status notifications tell each customer, automatically, when their request is received, when it's being reviewed, when it's been sent or credited, and when something is delayed and what they need to do. The messages come from the status in your own back-office system, use wording your compliance team approved, and never promise a time your process can't keep. Fewer customers chase support asking where their money is.
 
-For most brokers and trading platforms, the busiest support topic isn't trading. It's "where is my withdrawal?" and "why hasn't my deposit shown up?". The answer usually exists in a back-office system, but the customer can't see it, so they email, open a chat, and email again. Each of those messages costs a support person a few minutes to look up and answer. This page shows how to send the status automatically, at each step, so customers know where their money is without asking.
+For most brokers and trading platforms, the busiest support topic isn't trading. It's "where is my withdrawal?" and "why hasn't my deposit shown up?". The answer usually exists in a back-office system, but the customer can't see it, so they email, open a chat, and email again. Each of those messages costs a support person a few minutes to look up and answer. This page shows how to send the status automatically, at each step, so customers know where their money is without asking. Also available [in Hebrew](https://mikeautomations.com/he/deposit-withdrawal-status-notifications-brokers/).
 
 ### The statuses customers actually need
 | Status | When it's sent | What the message says |
@@ -1836,7 +1853,7 @@ Source: https://mikeautomations.com/en/prop-firm-automation/
 
 Prop firm automation handles the admin around each trader's evaluation: it sends login details after purchase, explains the rules of each stage, sends the result once your risk team or rule system has confirmed it, collects identity documents and the contract before a funded account, and tracks every payout request from submitted to paid. It never decides whether a trader passed or gets paid. Your people and your written rules do.
 
-A growing prop firm can have thousands of evaluation accounts open at once, and most of the support inbox is the same few questions: where are my login details, did I pass, what happens next, where is my payout. This page shows how to automate those messages and hand-offs, so traders always know their status and your team spends its time on reviews and decisions, not on copying details between systems.
+A growing prop firm can have thousands of evaluation accounts open at once, and most of the support inbox is the same few questions: where are my login details, did I pass, what happens next, where is my payout. This page shows how to automate those messages and hand-offs, so traders always know their status and your team spends its time on reviews and decisions, not on copying details between systems. Also available [in Hebrew](https://mikeautomations.com/he/prop-firm-automation/).
 
 ### Where prop firm operations get stuck
 - Login details arrive late or go to spam, and the first support ticket is opened within minutes of purchase
@@ -21645,6 +21662,190 @@ Often, if the system can connect to other tools or send notices by email. If not
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Expense claim approvals for small firms, without the shoebox of receipts
+Source: https://mikeautomations.com/en/employee-expense-claim-approvals/
+
+An expense claim approval workflow collects each staff claim through one form with a photo of the receipt, checks it has the details your policy asks for, sends it to the right approver by amount or team, reminds them until they decide, and passes approved claims to whoever pays them. Every claim keeps a record of who submitted it, who approved it and when. Your policy, every approval and every payment stay with people.
+
+In most small firms, expense claims arrive as crumpled receipts on a desk, photos in a chat, or a spreadsheet at month end with half the receipts missing. The manager approves them in a hurry, the bookkeeper chases the gaps, and staff wait weeks to be paid back. Nothing here is hard; it's just never done the same way twice. This page sets out a simple workflow that collects claims properly, gets them approved and hands them to payroll or bookkeeping, using the tools you already have.
+
+### What the workflow does
+1. Gives staff one form (or an email address) for claims: date, amount, what it was for, client or project if rechargeable, and a photo of the receipt.
+2. Checks each claim has a receipt, a category and a reason, and sends it straight back to the person if something is missing.
+3. Routes the claim by your rules: for example, small claims to the line manager, larger ones to a director as well, and mileage to whoever checks journeys.
+4. Reminds the approver until they approve, reject or ask a question, and tells the claimant the outcome.
+5. Adds approved claims to one list for payroll or the bookkeeper, with the receipt attached, ready for your accounting software where it allows a connection.
+6. Flags claims marked as rechargeable so they are added to the client's next invoice.
+7. Sends staff a short reminder before your monthly cut-off to submit anything outstanding.
+
+### Approval rules you can copy
+| Claim | Who approves | What the workflow checks first |
+| --- | --- | --- |
+| Under your small-claim limit | Line manager | Receipt photo, category, reason |
+| Over your limit | Line manager, then a director | As above, plus a note on why |
+| Mileage | Line manager | Date, start and end, purpose, your rate |
+| Rechargeable to a client | Project lead | Client and project name |
+| No receipt | Director only | A written explanation from the claimant |
+
+### A missing receipt message you can copy
+Sent automatically when a claim arrives without what your policy asks for (edit the words in brackets):
+```
+Hi [first name], thanks for your claim for [amount] on [date] ([description]). Before it can go to [approver] it needs [a photo of the receipt / a category / the client name]. You can add it here: [link]. Claims received by [cut-off date] are paid with [month] payroll. Thanks, [name]
+```
+
+### Where claims usually go wrong
+- No written policy, so every approver decides differently
+- Receipts sent by chat and lost before month end; [collecting receipts from bookkeeping clients](https://mikeautomations.com/en/blog/collect-receipts-from-bookkeeping-clients/) covers the same problem from the bookkeeper's side
+- Rechargeable costs never make it onto the client's invoice
+- Claims approved by the person who made them
+- Supplier bills mixed in with staff claims; they belong in a [supplier invoice approval workflow](https://mikeautomations.com/en/supplier-invoice-approval-workflow/)
+- Tax treatment guessed rather than checked: what is allowable and what records you keep is a question for your accountant
+
+### What stays with you
+Your expenses policy, your limits, every approval and rejection, and every payment. Your accountant decides how claims are treated for tax and payroll. The workflow collects, checks for missing details, routes and reminds; it never approves or pays anything on its own. If AI reads a receipt to fill in the amount and date, a person checks it before the claim moves on.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how claims are submitted and paid today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: a form, Gmail or Outlook, a shared spreadsheet and your accounting software where it allows a connection. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your firm first, [build your plan here](https://mikeautomations.com/en/plan/?g=employee-expense-claim-approvals).
+
+### Do we need expense software for this?
+Not usually for a small team. A form, email and a shared spreadsheet are enough, and the approved list can go into your accounting software where it allows a connection.
+
+### Can it read the receipt for us?
+It can suggest the amount, date and supplier from the photo, but a person checks them before the claim moves on.
+
+### Does it decide what is tax-deductible?
+No. Your accountant sets how claims are treated and what records to keep; the workflow just makes sure each claim has them.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Mobile car detailing bookings and maintenance reminders, handled for you
+Source: https://mikeautomations.com/en/mobile-car-detailing-bookings-and-maintenance-reminders/
+
+A booking and reminder workflow for a mobile detailer replies to enquiries with your packages, confirms each booking with what the customer needs to arrange (access, water, power, where the car will be), sends an on-the-way text on the day, follows up with aftercare and one review request, and invites the customer back for a maintenance wash on the interval you choose. It runs from one list of every customer, vehicle and job. You still quote, detail the car and decide what each vehicle needs.
+
+Mobile detailers lose time in two places: answering the same questions before a booking, and arriving at a job where the car is blocked in, there's no tap, or the customer forgot. Then, after a great detail, the customer is never asked back until the paint is dull again and they search for someone new. This page sets out a workflow that handles enquiries, confirmations and day-of messages, and turns one-off details into regular maintenance washes, with the rules on texting past customers built in.
+
+### What the workflow does
+1. Keeps one list of every customer with their vehicle, address, the package booked, the date, the price and how they prefer to be contacted.
+2. Replies to new enquiries with your packages, service area and a link to book or request a quote, as [replying to enquiries fast](https://mikeautomations.com/en/blog/reply-to-new-enquiries-fast/) describes.
+3. Takes a deposit with the booking if that's your policy; [asking for a deposit](https://mikeautomations.com/en/blog/how-to-ask-for-a-deposit-on-a-quote/) sets out how to word it.
+4. Confirms each booking with the date, arrival window, and what the customer needs to arrange: where the car will be, access, and whether you need their water or power.
+5. Sends a reminder the day before and an on-the-way text when you leave the previous job.
+6. After the job, sends aftercare advice for the work done (for example, how long before washing a coated car) and the invoice if unpaid.
+7. A few days later, sends one review request with your review link.
+8. On the interval you set per package, sends a maintenance wash reminder with a link to rebook, with one follow-up if there's no reply.
+
+### A message schedule you can copy
+| When | Channel | What it says |
+| --- | --- | --- |
+| Enquiry received | Email or text | Packages, area covered, link to book |
+| Booking made | Email and text | Date, window, where the car should be, water and power, deposit |
+| Day before | Text | Reminder and arrival window |
+| On the way | Text | Leaving the last job, arriving in about [minutes] |
+| After the job | Email | Aftercare for the work done, invoice if unpaid |
+| 3 days after | Text or email | One review request |
+| Your interval, e.g. 4 to 6 weeks | Text | Time for a maintenance wash? Book here |
+| Interval plus 2 weeks, no reply | Text | One follow-up, then nothing until next interval |
+
+### A maintenance wash reminder you can copy
+Sent on your interval after the last detail (edit the words in brackets):
+```
+Hi [first name], it's [your name] from [business name]. It's been about [interval] since we did the [package] on your [vehicle], so it may be ready for a maintenance wash to keep it looking right. You can book here: [link], or reply with a day that suits you. If you'd rather not get these reminders, reply STOP. Thanks, [your name]
+```
+
+### The rules for texting past customers
+A reminder that invites a past customer to book again is direct marketing. In the UK, the ICO describes a soft opt-in: you can email or text an existing customer about your own similar services if you collected their details during a sale, gave them a clear chance to opt out then, and offer an opt-out in every message. In the US, automated marketing texts need the recipient's prior express written consent under the TCPA rules the FCC enforces. The workflow records how and when each customer agreed, includes the opt-out in every message and stops when someone replies STOP. Booking confirmations and on-the-way texts about a job they booked are service messages, not marketing. Check ico.org.uk and fcc.gov for the current rules.
+
+### Where detailers lose bookings
+- Enquiries answered hours later, after the customer booked someone else
+- No deposit, so a no-show costs a whole morning; see [reducing no-shows](https://mikeautomations.com/en/blog/reduce-appointment-no-shows/)
+- Arriving to a car that's blocked in or no water to hand
+- No record of the package or coating, so nothing to remind the customer about
+- Nobody asks for reviews; [asking for reviews automatically](https://mikeautomations.com/en/blog/ask-for-google-reviews-automatically/) covers it
+- Repeat home services such as [carpet cleaning reminders](https://mikeautomations.com/en/carpet-cleaning-repeat-booking-reminders/) use the same logic
+
+### What stays with you
+Quoting, the detail itself, your packages, prices and deposit policy, and your decision about which customers to remind and how often. The workflow sends your words on your schedule and records replies; it never books a job without the customer's reply. If AI drafts a reply to a question, a person approves it first.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how enquiries and bookings come in today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: your booking page or calendar, a spreadsheet, texts, email or WhatsApp, and your payment link. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=mobile-car-detailing-bookings-and-maintenance-reminders).
+
+### Does it work with my booking app?
+Usually yes, where the app sends booking details by email or allows a connection. Otherwise bookings can go into a simple form and a calendar.
+
+### Can I set different reminder intervals per package?
+Yes. For example, a shorter interval after a maintenance wash and a longer one after a full detail, with per-customer changes.
+
+### Is texting past customers allowed?
+Usually, if you follow the rules: in the UK the soft opt-in the ICO describes, in the US prior express written consent for automated marketing texts. The workflow records consent and stops on STOP.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Pressure washing quote follow-up and seasonal reminders that bring customers back
+Source: https://mikeautomations.com/en/pressure-washing-quote-follow-up-and-seasonal-reminders/
+
+A quote and reminder workflow for a pressure washing business follows up each quote on a short schedule and stops as soon as the customer books, declines or asks you to wait. It confirms bookings with what the customer should do before you arrive, sends before and after photos with the invoice, asks once for a review, and invites each past customer back when their driveway, patio, deck or roof is likely due again. You still quote, clean and decide what each surface needs.
+
+Pressure washing (jet washing, in much of the UK) is quick to sell and easy to lose. Quotes go out from the van and are never chased, the customer books whoever replies first, and last year's happy customers are never asked back, so every spring starts from zero. This page sets out a workflow that chases quotes politely, keeps the job day smooth, and fills the season from people who already know your work, with the rules on texting past customers built in.
+
+### What the workflow does
+1. Keeps one list of every customer with their address, the surfaces cleaned (driveway, patio, deck, render, roof), the date, the price and how they prefer to be contacted.
+2. Replies to new enquiries with your service area and a link to request a quote, as [replying to enquiries fast](https://mikeautomations.com/en/blog/reply-to-new-enquiries-fast/) describes.
+3. Follows up each quote on your schedule, and stops the moment the customer books, declines, opts out or the quote expires.
+4. Confirms each booking with the date, arrival window and what the customer should do first: move cars and pots, close windows, keep pets in, and whether you need their outside tap.
+5. Sends a reminder the day before, and a weather note if you move the job.
+6. After the job, sends before and after photos, aftercare advice (for example, when sealed paving can be walked on) and the invoice if unpaid.
+7. A few days later, sends one review request.
+8. On the interval you set for each surface, sends a rebooking reminder with what was cleaned last time, with one follow-up if there's no reply.
+
+### A schedule you can copy
+| When | Channel | What it says |
+| --- | --- | --- |
+| Quote sent | Email and text | Price, surfaces, what's included, how long the price holds |
+| Quote day 2 and day 7 | Text | Short follow-ups; stop when they answer |
+| Booking made | Email and text | Date, window, how to prepare, water access |
+| Day before | Text | Reminder, or new date if the weather moves it |
+| After the job | Email | Before and after photos, aftercare, invoice |
+| 3 days after | Text or email | One review request |
+| Your interval, e.g. 12 months | Text or email | Time for another clean? Last time: [surfaces]. Book here |
+| Interval plus 3 weeks, no reply | Text | One follow-up, then nothing until next interval |
+
+### A quote follow-up you can copy
+Sent a couple of days after the quote if there's no reply (edit the words in brackets):
+```
+Hi [first name], it's [your name] from [business name]. Just checking you got the quote for cleaning the [surfaces] at [street]: [price], valid until [date]. If you'd like to go ahead, reply with a couple of days that suit and I'll confirm. If you've decided against it, no problem, just reply NO and I won't chase. Thanks, [your name]
+```
+
+### The rules for texting past customers
+Quote follow-ups and booking messages relate to something the customer asked for. A reminder inviting a past customer to book again is direct marketing. In the UK, the ICO describes a soft opt-in: you can email or text an existing customer about your own similar services if you collected their details during a sale, gave them a clear chance to opt out then, and offer an opt-out in every message. In the US, automated marketing texts need the recipient's prior express written consent under the TCPA rules the FCC enforces. The workflow records how and when each customer agreed, includes the opt-out in every reminder and stops when someone replies STOP. Check ico.org.uk and fcc.gov for the current rules.
+
+### Where washing firms leave work on the table
+- Quotes sent from the van and never chased; [estimate follow-up templates](https://mikeautomations.com/en/blog/estimate-follow-up-email-templates-contractors/) has more wording
+- Follow-ups that never stop, which annoys the customer who already said no
+- No record of which surfaces were cleaned, so nothing to remind anyone about
+- Before and after photos taken and never sent
+- Seasonal exterior work such as [gutter cleaning](https://mikeautomations.com/en/gutter-cleaning-seasonal-reminders/) uses the same reminder logic, and often the same customers
+
+### What stays with you
+Quoting, the cleaning method for each surface, safety and run-off decisions, your prices, and which customers to remind and how often. The workflow sends your words on your schedule and records replies; it never books a job without the customer's reply. If AI drafts a reply to a question, a person approves it first.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how quotes and jobs are recorded today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: your job software or invoicing tool where it allows a connection, or a spreadsheet, plus texts, email or WhatsApp and your calendar. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=pressure-washing-quote-follow-up-and-seasonal-reminders).
+
+### Will it keep chasing someone who said no?
+No. Each quote follow-up stops when the customer books, declines, opts out or the quote expires.
+
+### Can it handle weather changes?
+It can send the customer a new date when you move a job, but you decide when to move it.
+
+### Does it work with my quoting software?
+Usually, where the software sends quote details by email or allows a connection. A spreadsheet works too.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 
@@ -25179,9 +25380,9 @@ OpenAI says it may use content from individual accounts for training unless you 
 It shouldn't. Use it for drafting and explaining general ideas. Advice stays with a qualified person.
 
 ## Companies House identity verification for clients: a tracker for UK practices
-Source: https://mikeautomations.com/en/blog/companies-house-identity-verification-client-tracker/ (2026-11-10)
+Source: https://mikeautomations.com/en/blog/companies-house-identity-verification-client-tracker/ (2026-12-01)
 
-Companies House identity verification for clients is not one deadline: each director must give their personal code in the company's next confirmation statement, and each PSC has their own 14-day window. A practice should track every director and PSC by company, with their personal code, due date and the date it was given to Companies House. If your firm is registered as an Authorised Corporate Service Provider (ACSP), it can also verify clients itself and must keep records of those checks for 7 years.
+Each director gives their Companies House personal code in the company's next confirmation statement, and each PSC has their own 14-day window, so there is no single client deadline. Track every director and PSC by company with their code, due date and the date it was given. An ACSP can also verify clients and must keep those records for 7 years.
 
 Companies House identity verification for clients has been a legal requirement since 18 November 2025, and every director and person with significant control (PSC) on your client list needs a Companies House personal code. For a [small practice](https://mikeautomations.com/en/accountants/) the hard part isn't the check. It's knowing, for each client company, who is verified, who isn't, and when each person is due.
 This post sets out the rules as GOV.UK states them (checked on 10 November 2026), explains why you'll see both 17 and 18 November 2026 quoted, and gives you a tracker layout and a client email you can copy.
@@ -25190,6 +25391,10 @@ This post sets out the rules as GOV.UK states them (checked on 10 November 2026)
 Companies House's own page "Verify your identity for Companies House" says that 18 November 2025 is not a deadline: it marks the start of a 12-month transition period for directors and PSCs of existing companies to verify by their own due dates. Counted from 18 November 2025, twelve months takes you to 17 November 2026. That's why some articles quote 17 November and others quote 18 November as the end. The GOV.UK guidance pages we checked on 10 November 2026 don't name a single cut-off day for everyone.
 What GOV.UK does set out is a due date per person. Existing directors give their personal code in the company's next confirmation statement filed from 18 November 2025. PSCs have a 14-day period that depends on their situation (see the table below). Companies House's transition plan, updated in October 2026, says that by no earlier than the end of 2026 it expects to complete the transition period and start compliance activity against people who haven't verified.
 So for your client list, the useful question isn't "what's the deadline?" but "when is each person due, and have they done it?" Any director or PSC who missed their own date is already late, whatever the end of the transition period turns out to be.
+
+### Where things stand in December 2026
+The 12-month transition period that began on 18 November 2025 has now run its course by Companies House's own count. For your client list that means anyone who has not verified is overdue, not due. Law-firm and accountancy commentary expects Companies House to begin compliance activity against people who have not verified, but we have not seen an official notice setting out how, so check the current GOV.UK guidance before you advise clients.
+Practical step: sort your tracker by status, chase every unverified director and PSC first, and use the client email below. Verification for people who file on behalf of companies is a separate, later phase.
 
 ### Who needs to verify, and when each one is due
 GOV.UK lists directors (and equivalents, such as LLP members), PSCs and ACSPs as the people who must verify now. Verification for people who file at Companies House, corporate directors and limited partnerships comes later. A person verifies once and uses the same 11-character personal code for every role they hold.
@@ -27391,9 +27596,9 @@ No. The ATO lists quarter 2 (October to December) as due on 28 February 2027 wit
 Usually because their previous activity statement was lodged on paper, it's their first statement, your RAN isn't on their account, or the statement isn't eligible (for example a monthly GST cycle or a monthly PAYG instalment). Check the client's due dates in Online services for agents.
 
 ## IR3 extension of time: a client records timeline for NZ tax agents
-Source: https://mikeautomations.com/en/blog/ir3-extension-of-time-client-records-timeline-nz/ (2026-11-10)
+Source: https://mikeautomations.com/en/blog/ir3-extension-of-time-client-records-timeline-nz/ (2026-12-01)
 
-An IR3 extension of time (EOT) lets clients of a tax agent file their income tax return by 31 March of the following year instead of 7 July, and pay their end-of-year (terminal) tax by 7 April instead of 7 February, as long as the client is linked to the agent's client list. For the 2026 tax year that means 31 March 2027 for the return and 7 April 2027 for the payment. Inland Revenue expects agents to file progressively through the year, so request records in April and work to the interim filing targets rather than leaving it all to March.
+An IR3 extension of time lets clients of a tax agent file their return by 31 March of the following year instead of 7 July, and pay terminal tax by 7 April, if the client is linked to the agent's list. For the 2026 tax year that means 31 March 2027 and 7 April 2027. Ask clients for records in April and file progressively.
 
 The IR3 extension of time is the reason most New Zealand tax agents can spread their filing over a year. It's also the reason so many end up with a March crunch: when the deadline is 31 March, it's easy for clients to [send their records in February](https://mikeautomations.com/en/blog/get-clients-to-send-documents-on-time/).
 Below: what the EOT gives you and what it doesn't, the dates for the 2026 returns as Inland Revenue publishes them, a month-by-month records timeline, a client list check, and the email to send in April.
@@ -27573,9 +27778,9 @@ CRA says issuers must generally provide slips before March 1 of the following ye
 Yes, once the client has authorized you. CRA's list of Represent a Client services for individuals says representatives at every authorization level can view tax information slips. Slips that issuers file late or never file won't be there, so still ask the client.
 
 ## How new clients authorize a representative with the CRA: a step list for bookkeepers and accountants
-Source: https://mikeautomations.com/en/blog/cra-represent-a-client-authorization-new-clients/ (2026-11-10)
+Source: https://mikeautomations.com/en/blog/cra-represent-a-client-authorization-new-clients/ (2026-12-01)
 
-To authorize a representative with the CRA, a client either adds the representative's RepID, GroupID or business number in their own CRA account (My Account or My Business Account), or confirms an authorization request the representative submits through Represent a Client, which CRA says may need to happen within 10 business days. Form AUT-01 gives offline access only (phone, mail, fax, in person), not online access. For a new client, the fastest route is usually to send them your RepID with short instructions and track who hasn't done it.
+To authorize a representative, a CRA client adds the representative's RepID, GroupID or business number in their own CRA account, or confirms a Represent a Client request, which CRA says may need confirming within 10 business days. Form AUT-01 gives offline access only, not online. For a new client, send your RepID with short instructions and track who has not done it.
 
 Getting a new client to authorize a representative with the CRA is a small task that stalls a surprising amount of work. Until it's done you can't see [their slips](https://mikeautomations.com/en/blog/t1-tax-season-document-collection-canada/), their notice of assessment or their business accounts, and the client usually doesn't know what a RepID is.
 This post sets out the routes CRA offers, as canada.ca describes them (checked on November 10, 2026), which one to ask for, and a client email and onboarding steps you can copy.
