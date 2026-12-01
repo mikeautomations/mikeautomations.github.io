@@ -146,7 +146,7 @@ function bookFetchSlots(url, ms, fetchFn) {
   if (endpoint) {
     list.classList.add("bk-loading");
     list.setAttribute("aria-busy", "true");
-    bookFetchSlots(endpoint + "?slots=1&lang=" + lang, 7000).then(render);
+    bookFetchSlots(endpoint + "?slots=1&lang=" + lang, 12000).then(render);
   } else render([]);
 
   form.addEventListener("submit", async (e) => {
