@@ -21927,6 +21927,15 @@ A reminder that invites a past customer to book again is direct marketing. In th
 - Nobody asks for reviews; [asking for reviews automatically](https://mikeautomations.com/en/blog/ask-for-google-reviews-automatically/) covers it
 - Repeat home services such as [carpet cleaning reminders](https://mikeautomations.com/en/carpet-cleaning-repeat-booking-reminders/) use the same logic
 
+### What to collect at booking
+A short form saves messages later and helps you quote the right time and price.
+- The car's make, model and colour, and the registration if you want it on the job
+- Where the car will be and whether you can reach water and power on site
+- Which package, and any add-ons the customer wants
+- Known problems: pet hair, stains, heavy mud, smoke or odours
+- The best time window, and how much notice you need to move it
+- The customer's preferred way of getting messages
+
 ### What stays with you
 Quoting, the detail itself, your packages, prices and deposit policy, and your decision about which customers to remind and how often. The workflow sends your words on your schedule and records replies; it never books a job without the customer's reply. If AI drafts a reply to a question, a person approves it first.
 
@@ -21941,6 +21950,15 @@ Yes. For example, a shorter interval after a maintenance wash and a longer one a
 
 ### Is texting past customers allowed?
 Usually, if you follow the rules: in the UK the soft opt-in the ICO describes, in the US prior express written consent for automated marketing texts. The workflow records consent and stops on STOP.
+
+### How often should a car detailer send maintenance wash reminders?
+Set the interval by package, for example sooner after a basic wash than after a protective treatment, and let the customer opt out. Your own experience of how long each job lasts should decide, not a fixed rule.
+
+### What should a booking confirmation for mobile detailing include?
+The date and time window, the address, the package and price, what the customer should have ready (access, water, power, keys), and how to change or cancel. Send a reminder the day before.
+
+### What do I do when rain cancels a job?
+Message the customer a new date as soon as you decide to move it, and keep the booking on the list. The workflow sends the note you have approved; whether to move a job stays your call.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
@@ -21990,6 +22008,15 @@ Quote follow-ups and booking messages relate to something the customer asked for
 - Before and after photos taken and never sent
 - Seasonal exterior work such as [gutter cleaning](https://mikeautomations.com/en/gutter-cleaning-seasonal-reminders/) uses the same reminder logic, and often the same customers
 
+### What a pressure washing quote should record
+A clear quote gets a quicker answer and fewer follow-up questions.
+- The surface and the area, with a photo if the customer sent one
+- Access to water and power, and anything that needs moving first
+- What is included and what is not, such as sealing or weed removal
+- The price, how long it is valid and how the customer accepts
+- A date you can offer, and what happens if the weather moves it
+- One line on how to say no, so a customer who is not ready can tell you
+
 ### What stays with you
 Quoting, the cleaning method for each surface, safety and run-off decisions, your prices, and which customers to remind and how often. The workflow sends your words on your schedule and records replies; it never books a job without the customer's reply. If AI drafts a reply to a question, a person approves it first.
 
@@ -22004,6 +22031,15 @@ It can send the customer a new date when you move a job, but you decide when to 
 
 ### Does it work with my quoting software?
 Usually, where the software sends quote details by email or allows a connection. A spreadsheet works too.
+
+### How soon should I follow up a pressure washing quote?
+Send one the next day or two, a second a few days later and a last short note before the quote expires. Those are starting points to adapt. Stop as soon as the customer books, declines or asks you to stop.
+
+### What should a seasonal reminder to past customers say?
+Say it is a good time to book the job again, name the surface they had cleaned and when, offer a few dates and make replying easy. Include a way to opt out of reminders.
+
+### Can I send pressure washing offers to past customers by text?
+Often, if you follow the rules for marketing messages where you work. In the UK the ICO's guidance on electronic mail marketing covers the soft opt-in. Collect consent and honour opt-outs at once.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
@@ -22191,6 +22227,16 @@ Hi [manager name], a quick check for [worker name], who is sponsored by [company
 - Missing documents found only when a compliance visit is booked
 - Right to work checks follow the same pattern; see [right to work follow-up check reminders](https://mikeautomations.com/en/right-to-work-follow-up-check-reminders-employers/)
 
+### Who does what when something changes
+The point is that a change is noticed, owned and checked. Your HR team or adviser decides what is reportable; this shows how the workflow carries it.
+| Step | Who | What the workflow does |
+| --- | --- | --- |
+| A manager or employee notes a change | Line manager | Logs it on the form the day it happens, with a date |
+| Reportable or not? | HR lead or immigration adviser | Gets a prompt to decide and record the decision and the reason |
+| Report made | Authorising officer or key contact | Gets a reminder with the date the change happened and the date it should be reported by, as your adviser sets it |
+| Report confirmed | HR lead | Asks for the confirmation to be attached, then closes the entry |
+| Monthly check | HR lead | Lists open changes, unconfirmed reports and sponsored workers with no recent check-in |
+
 ### What stays with you
 Deciding whether a change is reportable and what to report, every report on the sponsor management system, contact with the Home Office, and all immigration advice, which must come from a qualified adviser. The workflow records what managers tell you and reminds the right person about the dates you set; it never submits anything itself. If AI drafts a summary of a change, a person checks and approves it first.
 
@@ -22205,6 +22251,15 @@ No. Reports are made by your authorising officer or level 1 user. The workflow r
 
 ### Can an immigration law firm run this for several sponsor clients?
 Yes. One list per client, with reminders going to the client's HR contact and a summary to the firm.
+
+### Who decides whether a change must be reported?
+Your HR team or immigration adviser, using the sponsor guidance on GOV.UK. The workflow never decides; it makes sure the change is logged and that someone makes the decision on the record.
+
+### How do managers know what to tell HR?
+Give them a short list of the changes to flag, written by your HR team from the current guidance, and a one-minute form. The monthly manager check-in then catches what was missed.
+
+### Can the workflow keep a record for an audit?
+It keeps a dated log of each change, who decided what, when it was reported and the confirmation. What you must keep, and for how long, is for your HR team or adviser to confirm.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
@@ -22328,6 +22383,16 @@ Dear [name], our client: [client name]. Property: [address]. HM Land Registry ha
 - Requests to the other side sit unanswered with no follow-up
 - Client updates during the transaction follow the same pattern; see [conveyancing client progress updates](https://mikeautomations.com/en/conveyancing-client-progress-updates/)
 
+### How a requisition moves from received to answered
+Give every requisition one status at a time, and one person who moves it on.
+| Status | Who moves it | What the workflow does |
+| --- | --- | --- |
+| Received | Whoever sees it on the portal or in email | Logs the matter, the reply date and the points raised |
+| Assigned | Supervisor | Names the fee earner and sets an internal target ahead of the reply date |
+| Waiting on client or third party | Fee earner | Sends the chase and keeps a dated record of each one |
+| Reply drafted | Fee earner | Moves it to a second pair of eyes before it is sent on the portal |
+| Answered | Fee earner | Records the date and closes it, or reopens it if a further requisition arrives |
+
 ### What stays with you
 How to answer each requisition, every reply on the HM Land Registry portal, any request for more time, and all advice to clients. The workflow logs requisitions, chases the people you choose and reminds the fee earner about the dates on the requisition; it never replies to the registry itself. If AI drafts a chase or a summary, a person checks and approves it before it's sent.
 
@@ -22342,6 +22407,15 @@ That depends on your setup. Many firms forward the notification email to a share
 
 ### Does it help when we need more time?
 It keeps a dated record of every chase. HM Land Registry asks for evidence of the steps taken before granting an extension, so the record is ready if you need it. Asking for the extension stays with you.
+
+### What is a Land Registry requisition?
+It is a query from HM Land Registry about an application it cannot complete as submitted. It sets out what is missing or needs correcting and gives a date to reply by. Your conveyancers answer it on the portal.
+
+### What happens if a requisition is not answered in time?
+The application can be cancelled if the requisition is not dealt with, which is why the reply date goes on the log from day one. Practice guide 50 on GOV.UK, linked below, sets out the procedure.
+
+### Who should be alerted when a requisition arrives?
+The fee earner on the matter and their supervisor. Both see the same reply date, and the supervisor sees it again on the overdue list if the internal target passes.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
