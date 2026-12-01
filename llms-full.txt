@@ -21822,6 +21822,17 @@ Hi [first name], thanks for your claim for [amount] on [date] ([description]). B
 - Supplier bills mixed in with staff claims; they belong in a [supplier invoice approval workflow](https://mikeautomations.com/en/supplier-invoice-approval-workflow/)
 - Tax treatment guessed rather than checked: what is allowable and what records you keep is a question for your accountant
 
+### How a claim moves from submitted to paid
+One path for every claim, with a named person at each step.
+| Status | Who moves it | What the workflow does |
+| --- | --- | --- |
+| Submitted | Employee | Checks the form is complete: date, amount, supplier, purpose, receipt |
+| Missing details | Employee | Sends the missing receipt message and reminds until it arrives |
+| Waiting for approval | Approver | Sends the approver the claim and a reminder if it sits |
+| Approved or declined | Approver | Tells the employee, with a reason if declined |
+| Passed to payroll or accounts | Finance | Adds the claim to the list for the next payment run |
+| Paid | Finance | Marks it paid and closes it |
+
 ### What stays with you
 Your expenses policy, your limits, every approval and rejection, and every payment. Your accountant decides how claims are treated for tax and payroll. The workflow collects, checks for missing details, routes and reminds; it never approves or pays anything on its own. If AI reads a receipt to fill in the amount and date, a person checks it before the claim moves on.
 
@@ -21836,6 +21847,15 @@ It can suggest the amount, date and supplier from the photo, but a person checks
 
 ### Does it decide what is tax-deductible?
 No. Your accountant sets how claims are treated and what records to keep; the workflow just makes sure each claim has them.
+
+### What should an expense claim include?
+The date, the amount, the supplier, what it was for and the receipt. Add a project or client code if you charge costs on. A claim without these goes back to the employee before it reaches the approver.
+
+### How long should expense approvals take?
+That is your policy. Pick a number of working days, show it on the form and let the workflow nudge the approver when it is close. Slow approvals are the most common complaint, so the reminder matters.
+
+### What about claims with no receipt?
+Decide the rule in advance: who may approve a missing-receipt claim, and what the employee writes instead. Your accountant tells you what records to keep. The workflow applies your rule and never decides it.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
@@ -22067,6 +22087,15 @@ Hi [first name], it's [your name] from [business name]. [Holiday] is coming up a
 - Monthly invoices worked out by hand from a diary
 - Groomers use similar records; see [dog groomer bookings and vaccination records](https://mikeautomations.com/en/dog-groomer-bookings-and-vaccination-records/)
 
+### What to ask at booking
+A short booking form saves repeat questions later. Ask for what you need to walk the dog safely, and nothing more.
+- The dog's name, age and size, and anything you should know about behaviour with other dogs
+- Vet contact and any medical needs
+- How you get in: a key handover, a lockbox or the owner at home
+- Emergency contact if the owner cannot be reached
+- Preferred walk times and days, and how long the walk should be
+- Whether the owner wants a message after every walk or only when something is different
+
 ### What stays with you
 Meeting new dogs and deciding who you take on, the walks themselves, group sizes, prices, insurance and anything your local licensing or rules require. The workflow sends your words and keeps your records; it never takes on a new client or changes a walk without you. If AI drafts a reply to an owner's question, a person approves it first.
 
@@ -22081,6 +22110,15 @@ The record uses a key reference, not the address, and only you can open it. Chec
 
 ### Can walk updates go out by WhatsApp?
 Yes, or by text or email. You choose the channel per client; [WhatsApp Business app vs API](https://mikeautomations.com/en/blog/whatsapp-business-app-vs-api/) explains the difference.
+
+### What should a dog walker's update after a walk include?
+The time of the walk and how long it lasted, a line on how the dog got on, whether it ate, drank and went to the toilet, and anything unusual. A photo is a nice extra. Keep it short and send it the same day.
+
+### What should a dog walking booking form ask for?
+The dog's details and behaviour, vet contact, medical needs, how to get in, an emergency contact, the days and times wanted and how updates should reach the owner. Ask the owner to confirm they have read your terms.
+
+### How do I handle last-minute cancellations and holiday dates?
+Put your rule in the booking terms and send a holiday dates request ahead of school and bank holidays. The workflow reminds clients to confirm, and shows you the gaps in your week.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
@@ -22185,6 +22223,16 @@ Hi [sub name], after the walkthrough at [job address] on [date], there are [numb
 - The owner's list and your list stop matching
 - Final paperwork follows the same pattern; see [closeout document collection](https://mikeautomations.com/en/construction-closeout-document-collection-subcontractors/)
 
+### How an item moves from found to closed
+Every item follows the same short path, and each step has one person who moves it on.
+| Status | Who moves it | What happens next |
+| --- | --- | --- |
+| Logged | Whoever finds it at the walkthrough | Photo, location and trade added; item goes to the sub |
+| Assigned | Project manager | The sub gets a link to their own items and a target date |
+| Marked fixed | Sub | The item goes back to you with a photo of the finished work |
+| Checked | Your site lead | Pass closes it; fail sends it back with a note |
+| Closed | Your site lead | Counted off the list the owner or architect sees |
+
 ### What stays with you
 What goes on the list, whether a fix is acceptable, back-charges, holding or releasing payment, and every conversation with the owner or architect. The workflow keeps the list, sends the right items to the right people and reminds them; it never closes an item or approves work by itself. If AI drafts a summary of open items, a person checks and approves it before it goes out.
 
@@ -22199,6 +22247,15 @@ No. They get a link to their own items and can mark them fixed with a photo from
 
 ### Can the owner or architect add items?
 Yes. Items they add are marked with who added them, and they get the current list before each walk.
+
+### What is a punch list?
+A list of small jobs left to finish or fix at the end of a project, found on a walkthrough with the owner or architect. Each item has a place, a description, a photo and an owner, and the project closes when every item is checked.
+
+### How long should a sub have to fix a punch list item?
+Set it in your subcontract or at the walkthrough; there is no single number. Put a target date on each item and let the workflow remind the sub until it is marked fixed.
+
+### Who signs off a punch list?
+Whoever your contract names, usually the owner or their architect, after your own site lead has checked the work. The workflow records who checked each item and when.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
@@ -22303,6 +22360,16 @@ Hi [HR name], USCIS has asked for more evidence in [beneficiary name]'s [form ty
 - Mailing time isn't counted, so the real deadline is earlier than it looks
 - Collecting documents at the start of a case follows the same pattern; see [immigration law firm document checklists](https://mikeautomations.com/en/immigration-law-firm-document-checklists/)
 
+### A reminder schedule working back from the notice date
+Attorneys set the real target dates for each case. This is a starting point to adapt, counted back from the response date printed on the notice.
+| When | Who is reminded | What it says |
+| --- | --- | --- |
+| The day the notice is logged | Attorney and paralegal | New RFE, response date and the internal target date |
+| Same day | Client or employer | The checklist of what the attorney needs, with a date for each item |
+| Halfway to the internal target | Client or employer, and paralegal | Items still missing and who owes them |
+| Internal target date | Attorney | What has arrived, what has not, and a prompt to decide next steps |
+| Shortly before the response date | Attorney and supervisor | The date, what is outstanding and who is handling it |
+
 ### What stays with you
 Reading the RFE, deciding what evidence to submit and how to argue it, the response itself, the internal target date, and all legal advice. The workflow logs dates, sends the checklists your attorney writes and chases clients and employers; it never contacts USCIS or files anything. If AI drafts a checklist or a client message from the notice, an attorney or paralegal checks and approves it first.
 
@@ -22317,6 +22384,15 @@ From the notice itself. A team member enters it when logging the RFE, and the at
 
 ### Does it work with our case management system?
 It can work alongside it where the system allows a connection. Otherwise it runs on a shared sheet and your email, and the case system stays your record.
+
+### What should the first message to the client or employer say after an RFE?
+Say that a notice has arrived, give the date you need their documents by, list exactly what is needed and who to send it to, and tell them whom to call. Keep it to one clear list. The attorney approves the wording.
+
+### What if the client cannot provide an item in time?
+The item moves to the attorney the moment the deadline for it passes, with the reason. The attorney decides what to do. The workflow only makes sure the problem surfaces early.
+
+### Who gets the alerts when an RFE comes in?
+The responsible attorney and paralegal, and a supervisor if you want one. Each alert names the case, the response date on the notice and what has not yet arrived.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
@@ -22425,6 +22501,15 @@ Sent to each consultant who owns a condition (edit the words in brackets):
 Hi [name], for [site address] (planning ref [ref]), we need your [report or drawing] to discharge condition [number]: [short summary]. It must be met [before work starts / before stage / before occupation], and we plan to send it to the council by [date]. Could you send it to [link or email] by [date]? Thanks, [your name], [company]
 ```
 
+### Which stage each condition blocks
+Group the conditions by the stage they hold up, so the warning fires before the date that matters. These examples are illustrative; your decision notice sets the real wording.
+| Stage | Example condition | Who usually owns it | What the tracker does |
+| --- | --- | --- | --- |
+| Before work starts | A drainage scheme or a construction method statement | Consultant or builder | Warns the project manager before the planned start if it is still open |
+| Before a later stage | Materials samples before work above slab level | Architect | Warns before that stage is booked |
+| Before occupation | A verification report or a landscaping scheme | Consultant or client | Lists it on the handover checklist |
+| Ongoing | Restrictions that apply during or after the works | Site manager or client | Keeps it on the tracker as a standing reminder |
+
 ### What stays with you
 Reading the conditions, deciding what will satisfy each one, every application to the council, and any talks with the planning officer. Fees and decision times vary by council, so check your council's pages. The workflow keeps the list, chases the people who owe documents and warns you; it never sends anything to the council by itself. If AI drafts a status summary, a person checks it before it goes to the client.
 
@@ -22439,6 +22524,15 @@ Yes. Each site has its own list, and the project manager sees open conditions ac
 
 ### Can the client see the status?
 Yes, if you want. They can get a short weekly list or a read-only view.
+
+### What is a pre-commencement condition?
+It is a condition that has to be met before any work starts on site. Your decision notice says which ones apply. The tracker marks them as blocking, so they show first and the warning goes out before the planned start date.
+
+### How early should we start on condition reports?
+As soon as permission is granted. Consultants need time to produce reports, and councils take time to reply, so the conditions that block the start go to the top of the list on day one.
+
+### Can the tracker handle conditions that have been varied or removed?
+Yes. Mark the condition as varied or removed, link the council's decision letter and keep the history, so nobody works from an old version of the list.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
