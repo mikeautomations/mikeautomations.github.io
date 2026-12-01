@@ -311,6 +311,9 @@ Source: https://mikeautomations.com/en/fintech-automation-services/
 Fintech automation services from Mike Automations cover the manual work in finance teams: customer onboarding and KYC flows, reconciliation, reporting, support and internal tools. Michael, a software engineer, maps the process, then builds the workflow or custom software and connects it to your systems through their APIs. Workflow automation is a fixed $2,000, custom software starts at $5,000, and you pay only once it's running and you're happy with it.
 It's for fintechs, crypto and digital-asset businesses, brokers and trading firms, and payments companies that still run parts of the business on spreadsheets, shared inboxes and copy-paste. Your team keeps every decision. The software prepares, tracks and reminds.
 
+### What is fintech back-office automation?
+Fintech back-office automation is software that runs the repeated steps around a financial product: collecting onboarding documents, matching records between systems, sending status messages and building reports. It prepares and tracks the work and hands every decision to a person. It does not move customer money or give advice.
+
 ### The problem
 Growth in a finance business shows up first as admin. New customers send documents by email and someone checks them by hand. Reconciliation is a spreadsheet that takes days at month end. Support answers the same five questions all week. Reports are rebuilt from exports. Each job is small, but together they cap how fast the team can grow without hiring for them.
 
@@ -321,6 +324,16 @@ Growth in a finance business shows up first as admin. New customers send documen
 - Support automation new tickets sorted and routed, answers drafted from your own help material, status updates sent on their own. A person approves anything AI drafts before it reaches a customer.
 - Internal tools and CRM a web app with a login per person for the work that lives in spreadsheets today: case tracking, partner or merchant onboarding, approvals, audit notes.
 - Custom software and API integrations connections between the tools you already use, built against their APIs and webhooks, plus the small services in between when no off-the-shelf connector exists.
+
+### Workflows, inputs and who decides
+A summary of what gets built for finance teams, what it reads and who owns the decision.
+| Workflow | Source system | Output | Human decision |
+| --- | --- | --- | --- |
+| Onboarding and KYC collection | Your sign-up form and ID verification provider | One reviewer queue with complete, missing and pending cases | Reviewer approves or rejects |
+| Reconciliation | Processor, bank or exchange export plus your ledger | A mismatch queue instead of a full sheet | Finance team investigates and resolves each exception |
+| Reporting | Your payment, CRM and ledger exports | A scheduled report in one place | You decide what goes in it and who gets it |
+| Status messages | Events from your payments system | Customer messages at each recorded status | Compliance approves each template |
+| Support routing | Help desk or shared inbox | Tickets sorted by type and urgency | A person answers and approves any AI draft |
 
 ### What stays with you
 - Every compliance decision, sign-off and report to a regulator. The software prepares and tracks the work; people decide.
@@ -341,6 +354,9 @@ Using something else, such as a core banking, exchange or KYC vendor system? If 
 
 ### Price
 Workflow automation: $2,000, or $1,500 for the first 3 firms. Custom software and internal tools: from $5,000, priced by scope in writing before any work starts. Optional monthly support: $150. Prices in US dollars, invoiced in $, £ or € at the equivalent rate. Paid once it's running and you're happy with it, with no deposit and no hourly billing.
+
+### Who provides this
+Provided by Michael Gershman, software engineer and founder of Mike Automations. Page reviewed on 1 December 2026. Vendor documentation, such as Stripe's webhook guide, is the source for how events from a payments system behave, including duplicate and out-of-order delivery.
 
 ### Free plan or a call
 Not ready for a call? Use the free 1-page plan form at the top of this page: tell me what you run and the job that eats your team's time, and I'll email a short plan within 24 hours. Or book the 15-minute call below.
@@ -1462,7 +1478,7 @@ Most onboarding teams don't lose time on the review itself. They lose it on ever
 In the UK, regulation 28 of the Money Laundering Regulations 2017 says a firm applying customer due diligence must identify the customer and verify their identity, and for a company also get its name, registration number and registered office, and identify its beneficial owners. Regulation 40 says the records must be kept for five years. The FCA supervises UK cryptoasset businesses under those same regulations. In the US, FinCEN's Customer Due Diligence rule requires covered financial institutions to identify and verify customers and the beneficial owners of companies opening accounts: anyone who owns 25 percent or more, plus one person who controls the company. Your compliance officer decides what your firm needs. The automation simply makes sure the right documents arrive and nothing gets lost.
 
 ### What to collect: individual and company applicants
-The exact document list is your compliance officer's call and depends on your policy and where you operate. This table shows only what the rules say to establish, not which documents prove it.
+KYC means know your customer: the checks a firm makes to establish who a customer is. Document collection is only the first part: requesting files, checking they are readable and complete, and passing them to a person who reviews them. Identity verification and the decision stay with your firm and its providers. The table shows what the rules ask the firm to establish. The exact document list is your compliance officer's call and depends on your policy and where you operate; the upload checklist your customers see is configurable under that policy. The table shows only what the rules say to establish, not which documents prove it.
 | Applicant | What the rule asks the firm to establish | Source |
 | --- | --- | --- |
 | Individual, UK | Identify the customer and verify their identity | MLR 2017, regulation 28 |
@@ -1499,6 +1515,15 @@ Hi [first name], thanks for applying to [Firm]. To open your account we need a f
 Hi [first name], we're still missing [missing items] for your [Firm] account. You can upload them here: [secure link]. Once they're in, our team will review your application.
 ```
 
+### Document status: what happens next, and who owns it
+| Status | What it means | Next action | Owner |
+| --- | --- | --- | --- |
+| Missing | A required item has not arrived | Reminder naming the item, with a fresh upload link | Workflow, then your team if still missing at your cut-off |
+| Unreadable | A file arrived but cannot be read | Ask for a clearer copy and say what was wrong | Workflow |
+| Complete | Every item on your list has arrived and is readable. This means ready for review, not approved | Queued for a reviewer with a summary of what is in the file | Reviewer |
+| Verification pending | Documents are in but the provider's result has not come back | Held in the reviewer queue with the date it was sent to the provider | Reviewer |
+| Link expired | The applicant's upload link timed out | A new link is sent, and the case is flagged if it expires twice | Workflow, then your team |
+
 ### What stays with your team
 - Your firm's due diligence policy and which documents each account type needs
 - Every review, every decision to open, decline or ask for more
@@ -1513,6 +1538,12 @@ A [free 15-minute call](https://mikeautomations.com/call/) about how your onboar
 
 ### Free tools for support and operations teams
 The free [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) has a ready message that asks a customer for documents with an upload link, and one for a verification that is taking longer. The [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up what matching and chasing breaks costs your team. Both run in your browser and neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a printable list of the identity and ownership documents GOV.UK says to obtain, with a source for each item. The free [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/) writes the customer messages that go out around a payment, each with a line saying what you never ask for.
+
+### What does "documents complete" mean?
+That every item on your list has arrived and is readable, so the case is ready for a person to review. It does not mean the customer is verified or approved. The reviewer decides.
+
+### What happens if an upload link expires or a verification result is missing?
+An expired link triggers a new one, and a case that expires twice is flagged to your team. A missing verification result keeps the case in the reviewer queue with the date it was requested, so nobody assumes it passed.
 
 ### What is KYC document collection automation?
 It's the part of onboarding that requests, collects, checks and tracks the documents a new customer must provide, such as photo ID and proof of address, so complete cases reach your reviewer without manual chasing. It doesn't decide whether a customer passes.
@@ -1534,7 +1565,7 @@ Source: https://mikeautomations.com/en/automations-for-trading-platforms/
 
 Fintech workflow automation takes the repetitive back-office work around your product, such as collecting onboarding documents, routing support requests, following up leads and building internal reports, and runs it automatically between the tools you already use. Your team keeps every decision that matters: who gets an account, what a customer is told about their money, and anything a regulator would ask about.
 
-Fintech teams usually automate the product first and leave the back office to spreadsheets, shared inboxes and people copying data between systems. That works at 50 customers and breaks at 500. This page sets out the workflows that most often slow down brokers, payment apps, lending platforms and crypto businesses, and how each one can run on its own while staying inside your firm's own rules. Want it built for you? See [fintech automation services](https://mikeautomations.com/en/fintech-automation-services/). Also available [in Hebrew](https://mikeautomations.com/he/automations-for-trading-platforms/).
+Fintech teams usually automate the product first and leave the back office to spreadsheets, shared inboxes and people copying data between systems. It stops working when a queue keeps growing, the same details get typed in twice or one person becomes the only one who knows how it runs. This page sets out the workflows that most often slow down brokers, payment apps, lending platforms and crypto businesses, and how each one can run on its own while staying inside your firm's own rules. Want it built for you? See [fintech automation services](https://mikeautomations.com/en/fintech-automation-services/). Also available [in Hebrew](https://mikeautomations.com/he/automations-for-trading-platforms/).
 
 ### The workflows that slow fintech teams down
 | Workflow | What usually goes wrong | What automation does |
@@ -1544,8 +1575,11 @@ Fintech teams usually automate the product first and leave the back office to sp
 | Lead and sign-up follow-up | People who started an application never hear from you again | Sends a reminder to finish, then hands warm leads to sales |
 | Internal reporting | Someone builds the weekly numbers by hand from three systems | Pulls the figures together on a schedule for a person to check |
 | Community questions | The same questions answered by hand in Telegram or WhatsApp | Answers routine questions and hands the rest to a person |
+| Deposit and withdrawal status | Customers ask where their money is because the status is only visible to staff | Sends the status your system records at each step, in wording compliance approved |
+| Reconciliation exceptions | Two lists that should match, checked by eye | Flags the lines that do not match and sends them to a person to investigate |
 
 ### Guides in this series
+Product operations are the trading, payments and account features your customers use. The workflows here are the back office around them: collecting documents, routing requests, sending status messages and checking that records match. The guides below cover each of them.
 - [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/): request, chase and track onboarding documents, then hand complete cases to your reviewer
 - [Broker CRM automation and lead routing](https://mikeautomations.com/en/lead-routing-sales-desks-brokers/): every lead to the right salesperson, and account opening tracked stage by stage
 - [Deposit and withdrawal status notifications](https://mikeautomations.com/en/deposit-withdrawal-status-notifications-brokers/): tell customers where their money is before they ask
@@ -1587,6 +1621,9 @@ A [free 15-minute call](https://mikeautomations.com/call/) about the workflow th
 ### Free tools for finance teams
 Two free tools that run in your browser and store nothing: the [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours spent matching accounts and chasing breaks, and the [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes replies for a missing deposit, a withdrawal under review and slow verification. Neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a sourced list of customer documents to collect. The free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two lists and shows what does not match. The free [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/) writes customer messages for a payment received, a failed payment, a refund and a payout.
 
+### Which workflow should we automate first?
+Pick the one with the most manual volume, the most exceptions, and a source system that already exposes usable events or exports. For many firms that is document collection or status messages. A growing queue, the same data typed in twice and customers asking the same question are the signs it is ready.
+
 ### What is fintech workflow automation?
 It's using software to run the repeated back-office steps around a financial product, such as collecting onboarding documents, routing support requests and building reports, so your team spends its time on decisions instead of copying and chasing.
 
@@ -1610,6 +1647,7 @@ Broker CRM automation captures every lead from your website, app, ads and partne
 On a busy sales desk, leads arrive from the website form, the app sign-up, a partner, an ad campaign and a webinar list, each landing somewhere different. Some get three calls from three people. Others wait two days. And once someone starts an account application, nobody knows whether they're stuck on documents, waiting for review or ready to fund. This page shows how to fix the routing and the status tracking without changing the CRM you already use. Also available [in Hebrew](https://mikeautomations.com/he/lead-routing-sales-desks-brokers/).
 
 ### Where leads get lost on a sales desk
+A CRM, or customer relationship management system, is where your team keeps each lead and customer record. Lead routing is the rule that decides which salesperson gets a new lead. Round-robin assignment hands leads to eligible people in turn. A first-contact timer starts when the lead arrives and alerts a manager if nobody has contacted them in the time you set.
 - Leads from different sources land in different inboxes or spreadsheets
 - Two salespeople call the same lead, and another lead gets nobody
 - A lead speaks Spanish or is in another time zone and is handed to the wrong person
@@ -1624,6 +1662,16 @@ On a busy sales desk, leads arrive from the website form, the app sign-up, a par
 5. When the lead opens an application, their CRM stage follows it: documents requested, documents complete, under review, approved, funded. The owner sees exactly where each one is stuck.
 6. Applications that stall get a reminder about what's missing, then go to the owner as a call to make.
 
+### Routing rules for the awkward cases
+A starting ruleset to adapt, not a tested configuration. Your sales manager decides each rule.
+| Case | What the workflow does | Who is alerted |
+| --- | --- | --- |
+| Same lead arrives from two sources | Matches on email or phone, keeps the existing record and its owner, and adds the new source as a note | The existing owner |
+| Lead already has an owner | Routes to that owner instead of assigning again | The owner |
+| Language not covered | Assigns to the fallback queue with the language marked | The fallback queue owner |
+| No eligible salesperson on shift | Holds the lead in the fallback queue and starts the first-contact timer | The sales manager, if the timer runs out |
+| First-contact timer expires | Reassigns to the next eligible person or the fallback queue | The sales manager |
+
 ### Account-opening status in the CRM
 | Stage | Moves on when | Who acts |
 | --- | --- | --- |
@@ -1635,7 +1683,7 @@ On a busy sales desk, leads arrive from the website form, the app sign-up, a par
 | Funded | The first deposit is confirmed by your platform | Automation updates the record |
 
 ### Messages and the rules on communications
-In the UK, the FCA's COBS 4.2 rule says a firm's communications and financial promotions must be fair, clear and not misleading, and in the US, FINRA Rule 2210 says member communications must be fair and balanced. Automatic messages sent to leads are communications, so your compliance team approves every template before it goes live, and the automation sends only those templates. Sales calls and texts to individuals also fall under privacy rules, such as regulation 22 of the UK's Privacy and Electronic Communications Regulations for marketing texts and emails, so the CRM records each lead's consent and stops marketing when someone opts out. The document part of onboarding is covered in [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/).
+In the UK, the FCA's COBS 4.2 rule says a firm's communications and financial promotions must be fair, clear and not misleading, and in the US, FINRA Rule 2210 says member communications must be fair and balanced. Automatic messages sent to leads are communications, so your compliance team approves every template before it goes live, and the automation sends only those templates. In the UK, regulation 22 of the Privacy and Electronic Communications Regulations covers marketing sent by electronic mail, such as emails and texts, to individuals. Marketing calls fall under separate rules, so ask your adviser which apply to you. Either way, the CRM records each lead's consent and stops marketing when someone opts out. The document part of onboarding is covered in [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/).
 
 ### What stays with your team
 - Every sales conversation and anything about products, risk or markets
@@ -1645,6 +1693,12 @@ In the UK, the FCA's COBS 4.2 rule says a firm's communications and financial pr
 
 ### How Mike Automations builds it
 A [free 15-minute call](https://mikeautomations.com/call/) about where your leads come from and where they get stuck. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every lead from every source reaches its owner within 5 minutes, no lead waits past the first-contact time without a manager seeing it, and every application shows its current stage". It's built on your existing CRM, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. More workflows for this sector are in [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/). Also see the free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) for what to collect once a lead becomes an applicant, and [fintech automation services](https://mikeautomations.com/en/fintech-automation-services/).
+
+### What if the same lead arrives from two sources?
+The workflow matches on email or phone, keeps the existing record and owner, and adds the new source as a note, so nobody calls twice. The owner is told that the lead came in again.
+
+### What if no eligible salesperson is available?
+The lead goes to a fallback queue with a first-contact timer. If nobody picks it up in the time you set, the sales manager is alerted and the lead is reassigned. Your team decides who owns the fallback queue.
 
 ### What is broker CRM automation?
 It's using your CRM's own rules plus a few connections to capture every lead in one place, send it to the right salesperson, chase first contact, and track each account application through its stages without anyone updating records by hand.
@@ -1669,12 +1723,15 @@ Deposit and withdrawal status notifications tell each customer, automatically, w
 For most brokers and trading platforms, the busiest support topic isn't trading. It's "where is my withdrawal?" and "why hasn't my deposit shown up?". The answer usually exists in a back-office system, but the customer can't see it, so they email, open a chat, and email again. Each of those messages costs a support person a few minutes to look up and answer. This page shows how to send the status automatically, at each step, so customers know where their money is without asking. Also available [in Hebrew](https://mikeautomations.com/he/deposit-withdrawal-status-notifications-brokers/).
 
 ### The statuses customers actually need
+Each status below is defined by the system that confirms it. "Sent" means your payments system released the withdrawal, not that the money has reached the customer. "Credited" means your system shows the deposit on the account. Only message a status your own records support.
 | Status | When it's sent | What the message says |
 | --- | --- | --- |
 | Request received | The moment the request is logged | We have your request for [amount] to [method]. Reference [ref]. |
 | In review | When the request enters a manual check | Your request is being checked by our team. We'll update you when it moves on. |
 | Action needed | When something is missing | We need [item] to continue. Upload it here: [link]. |
-| Sent or credited | When your system marks it complete | Your [deposit/withdrawal] of [amount] was [credited/sent] on [date]. |
+| Withdrawal sent | When your payments system records the withdrawal as released to the payment provider or bank | Your withdrawal of [amount] was sent on [date]. It can take [your published processing time] to reach you. |
+| Deposit credited | When your system shows the funds on the customer's account | Your deposit of [amount] was credited on [date]. |
+| Failed or returned | Only where your payment source reports it | Your [deposit/withdrawal] of [amount] did not complete. [Reason if known, and what to do next]. |
 | Delayed | When it passes your normal processing time | Your request is taking longer than usual. Here's what's happening and what we're doing. |
 
 ### How the notifications work, step by step
@@ -1704,11 +1761,17 @@ If your team also matches payment provider records against your ledger by hand, 
 ### How Mike Automations builds it
 A [free 15-minute call](https://mikeautomations.com/call/) about how deposits and withdrawals move through your back office and what customers ask support most. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every status change sends the right message within 5 minutes, every delayed request alerts the payments team, and every message is logged on the customer record". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Related: [broker CRM automation and lead routing](https://mikeautomations.com/en/lead-routing-sales-desks-brokers/) and [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/).
 
+### Does "sent" mean the money has arrived?
+No. "Sent" means your payments system released the withdrawal to the payment provider or bank. Arrival depends on that provider, so the message states your published processing time and does not promise a date.
+
+### What happens if an event arrives twice or out of order?
+The workflow should handle it, not send a second message. Payment providers such as Stripe document that webhook events may be delivered more than once and not in a guaranteed order, and recommend logging event IDs and not depending on order. The notification reflects the latest recorded status and skips events it has already processed.
+
 ### What are deposit and withdrawal status notifications?
-Automatic messages that tell a customer where their deposit or withdrawal is: received, in review, action needed, sent or credited, or delayed. They're triggered by the status in your own system, so they always match what your team sees.
+Automatic messages that tell a customer where their deposit or withdrawal is: received, in review, action needed, sent or credited, or delayed. They are triggered by the status recorded in your own system, so each message reflects what your team sees at that moment.
 
 ### Will this reduce support tickets?
-It usually reduces the "where is my money?" type, because customers get the answer before they ask. How much depends on how many of your tickets are status questions, so count them for a week before you start.
+It is meant to, because customers get the answer before they ask, but measure it rather than assume it. Tag status enquiries in your help desk for a few weeks before the rollout and again afterwards, and compare the counts.
 
 ### Can it tell customers exactly when their money will arrive?
 Only if your process can keep that promise. The safer choice is to state your published processing time and send a delay message if it's passed, rather than an estimate the system can't guarantee.
@@ -1722,12 +1785,12 @@ No. It reads the status and sends messages. Approving, releasing or changing any
 ## Telegram bot for a trading community, and the Discord version
 Source: https://mikeautomations.com/en/telegram-discord-community-bot-trading/
 
-A Telegram or Discord bot for a trading community welcomes each new member, walks them through the rules and where to find things, answers the questions people ask every day from an approved list, and hands anything about accounts, payments or complaints to a person on your team as a ticket. It never posts signals, never gives advice and never comments on markets. Its job is to take the repetitive admin off your moderators.
+A Telegram or Discord bot for a trading community welcomes each new member in the group or server, walks them through the rules and where to find things, answers the questions people ask every day from an approved list, and hands anything about accounts, payments or complaints to a person on your team as a ticket. It never posts signals, never gives advice and never comments on markets. Its job is to take the repetitive admin off your moderators.
 
 Trading communities grow fast and moderators drown in the same questions: how do I join the premium group, where are the rules, how do I open an account, my payment didn't go through. Meanwhile real support issues scroll past in a busy chat. A well-scoped bot handles the routine and makes sure the issues that need a person reach one. This page covers what to automate, what never to automate, and how it fits with Telegram and Discord.
 
 ### What the bot does
-- Welcomes each new member privately with the rules, the channels and how to get help
+- Welcomes each new member in the group or server with the rules, the channels and how to get help, and offers a button to start a private chat
 - Asks members to accept the community rules before they can post, and records that they did
 - Answers frequent questions from a list you wrote, such as membership, schedules, how to contact support
 - Opens a support ticket when a question is about an account, a payment or a complaint, and tells the member who will reply
@@ -1742,7 +1805,7 @@ Trading communities grow fast and moderators drown in the same questions: how do
 - Make decisions on accounts, refunds or payments
 
 ### How a member's first day works, step by step
-1. A new member joins the group or server. The bot sends them a private welcome with the rules and a button to accept them.
+1. A new member joins the group or server. The bot posts a welcome in the group or a welcome channel with the rules and a button to accept them. On Telegram the button also opens a private chat with the bot, because Telegram says a bot cannot start a conversation with a user: the member has to start it or add the bot to a group first.
 2. Once they accept, they can post, and the bot records the date for your moderators.
 3. The bot asks one question to point them the right way, for example: "Are you here for the free community, or do you have a question about your membership?"
 4. Routine questions get an answer from your approved list, with a link to the full page where there is one.
@@ -1753,7 +1816,8 @@ Trading communities grow fast and moderators drown in the same questions: how do
 | --- | --- | --- |
 | How the bot lives | A bot account inside Telegram, added to your group or channel | An application added to your server with the permissions you grant |
 | Reading group messages | Privacy mode limits what a bot sees in groups unless you change it | The bot sees only the channels and data its permissions allow |
-| Welcome and rules | Private message to the new member, with buttons | A rules screen or welcome channel, plus a private message |
+| Welcome and rules | A welcome in the group, with a button or pinned link that opens a private chat with the bot. The bot cannot message a member first | A rules screen or welcome channel, plus a private message where the member allows direct messages |
+| If a direct message is not possible | Keep the rules in the group and ask the member to tap the start link before any ticket is opened | Members can restrict direct messages from servers, so keep the rules in a welcome channel and open tickets in a private channel |
 | Tickets | A private chat with the bot, or a form link | A private ticket channel per member |
 
 ### Community posts and financial promotion rules
@@ -1761,6 +1825,12 @@ The FCA's finalised guidance FG24/1 sets out how financial promotion rules apply
 
 ### How Mike Automations builds it
 A [free 15-minute call](https://mikeautomations.com/call/) about your community: where members come from, what they ask most and where support issues get lost. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every new member gets the welcome within a minute, every account or payment question becomes a ticket, and the bot never posts anything outside its approved answers". It goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. For the rest of the back office, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/). Comparing messaging channels? See [WhatsApp Business app vs API](https://mikeautomations.com/en/blog/whatsapp-business-app-vs-api/). Support teams can also start from the free [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/), which writes replies for common deposit, withdrawal and verification questions.
+
+### Can the bot DM members as soon as they join?
+Not on Telegram. Telegram says bots cannot start conversations with users: the member has to message the bot first or add it to a group. So the bot posts a welcome in the group with a button that opens a private chat. On Discord it can send a direct message only where the member allows it, so keep the rules in a welcome channel too.
+
+### What happens if someone posts account details in public?
+The bot flags the message to a moderator, who removes it. The member is pointed to a private support channel or chat, where a ticket is opened with only the details the team needs. The bot never asks for passwords, card numbers or recovery phrases.
 
 ### What can a Telegram bot do for a trading community?
 Welcome and onboard new members, make sure they accept the rules, answer the questions people ask every day, remove spam, and turn account or payment questions into tickets for your team. It should stay out of signals, advice and market talk.
