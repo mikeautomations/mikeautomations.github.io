@@ -7521,6 +7521,12 @@ Gov.uk says an expired licence can't be renewed, so the officer must apply for a
 ### Can we pay for or submit renewals for our officers?
 Gov.uk says an employer can pay the fee once the officer links their SIA online account with yours. Submitting applications on an officer's behalf is through the SIA's Licence Assist and Licence Management services, which are for SIA approved contractors only.
 
+### How do I check a security officer has a valid SIA licence?
+Gov.uk says you must check the correct licence is held before hiring, using the SIA register. The SIA’s free Licence Status Checker also lets a business keep watchlists of its officers, for example by site. Save the date of each check on the officer’s record.
+
+### How often should a security company check SIA licences?
+The law only requires a check before hiring; how often you re-check is your policy. A weekly check of every active officer against the register or a watchlist, with the date saved, catches suspended or revoked licences that expiry dates alone would miss.
+
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
@@ -8816,6 +8822,12 @@ The FCC says automated commercial texts to a mobile need written consent, and pe
 
 ### Will it offer discounts to people who don't sign up?
 Only if you decide to. The workflow sends the messages you approved. Any special offer or price conversation stays with a person.
+
+### What should a studio say to a trial client who has not booked a second class?
+Ask a simple question and make the next step easy: mention the class they tried, offer two or three specific times and give a one-tap booking link. Keep it short, send it once or twice, and stop if they reply no.
+
+### When should a fitness studio follow up after an intro offer ends?
+Send the last message just before the offer ends, with the end date and one clear way to join, then a single short check-in after. Your own timings decide the rest; save each client’s reply so nobody is chased after saying no.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
