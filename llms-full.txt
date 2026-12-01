@@ -21967,6 +21967,183 @@ Usually, where the software sends quote details by email or allows a connection.
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Process server job updates and affidavit delivery, handled for you
+Source: https://mikeautomations.com/en/process-server-job-updates-and-affidavit-delivery/
+
+A job update workflow for a process serving firm logs each new serve request with the court, case number, documents and due date, sends the law firm a confirmation, posts an update after every attempt your server records, warns you before a due date with the job still open, chases the server for a signed affidavit once service is done, sends the affidavit and invoice to the client, and follows up unpaid invoices. You and your servers still serve the papers and sign the affidavits.
+
+Most of the calls a process serving firm takes are the same question: "Has it been served yet?" Paralegals need to know because their own court deadlines depend on it. Meanwhile, jobs with a close hearing date sit in a list nobody is watching, and completed serves wait days for a signed affidavit. This page sets out a workflow that keeps every law firm client informed after each attempt and gets proofs of service out the door, without your office retyping notes from the field.
+
+### What the workflow does
+1. Takes each new serve request from an email or web form and logs it: client firm, case name and number, court, person to serve, addresses, documents and the date service is needed by.
+2. Sends the client a confirmation with your job number and the due date you have on file, so a wrong date is caught on day one.
+3. When a server records an attempt (date, time, address, what happened), sends the client a short update the same day.
+4. Alerts you when a job is a set number of days from its due date and still not served, so you can add attempts or ask the client for other addresses.
+5. When a serve is recorded as done, asks the server for the signed affidavit or proof of service and reminds them until it arrives.
+6. Sends the client the affidavit with the invoice and saves both to the job.
+7. Follows up unpaid invoices on your schedule; [invoice payment reminders](https://mikeautomations.com/en/invoice-payment-reminders/) shows the pattern.
+
+### A message schedule you can copy
+| When | To | What it says |
+| --- | --- | --- |
+| Request received | Law firm | Job number, person to serve, due date on file |
+| Each attempt | Law firm | Date, time, address, result |
+| Due date minus your warning days | You | Still open: attempts so far and next step |
+| Serve completed | Server | Please send the signed affidavit for job [number] |
+| Affidavit not in after 1 working day | Server | Reminder, then flag to you |
+| Affidavit received | Law firm | Affidavit attached, invoice attached |
+| Invoice unpaid after your terms | Law firm | Friendly reminder with the job number |
+
+### An attempt update you can copy
+Sent after each attempt (edit the words in brackets):
+```
+Job [number], [case name]: attempt [n] on [date] at [time] at [address]. Result: [no answer / subject not home, spoke to resident / address vacant]. Next attempt planned for [day]. Due date on file: [date]. Reply to this email if you have another address or the date has changed. [your name], [firm name]
+```
+
+### Where serving firms lose time
+- Status calls and emails from paralegals that someone has to look up and answer
+- Field notes typed into the office system twice
+- Jobs close to a hearing date that nobody noticed were still open
+- Completed serves waiting days for a signed affidavit
+- Invoices sent late or never chased
+- Law firms on the other side of this use similar logic for [court date reminders](https://mikeautomations.com/en/court-date-reminders-law-firms/)
+
+### What stays with you
+Accepting jobs, the serving itself, how many attempts to make, every affidavit and its contents, and anything the rules of your state or court require. The workflow sends your words and records what your servers report; it never marks a job as served on its own. If AI drafts a reply to a client question, a person approves it first.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how jobs come in and how your servers report today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: your inbox, a spreadsheet or your serving software where it allows a connection, your servers' phones and your invoicing tool. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=process-server-job-updates-and-affidavit-delivery).
+
+### Does it work with my serving software?
+Often, where the software sends job updates by email or allows a connection. Otherwise jobs and attempts can be tracked in a spreadsheet your servers update from a simple form on their phone.
+
+### Who decides what goes in the affidavit?
+You and the server who made the serve. The workflow only asks for the signed document, attaches it to the job and sends it to the client.
+
+### Can each law firm get updates in its own way?
+Yes. Some firms want every attempt, others only the final result; the setting is per client.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Dog walking bookings, key holding and walk updates, handled for you
+Source: https://mikeautomations.com/en/dog-walking-bookings-key-holding-and-walk-updates/
+
+A booking and update workflow for a dog walking or pet sitting business collects each new client's details, the dog's needs, vet and emergency contacts in one form, keeps a record of whose keys you hold and where, confirms the weekly schedule and any changes, sends the owner a short update with a photo after each walk, asks regular clients for their holiday dates early, and sends the monthly invoice with reminders if it's unpaid. You still walk the dogs and decide who you take on.
+
+A walker with a full round spends evenings on admin: changing next week's schedule by text, answering "did he go out today?", chasing payment for last month, and finding out a client is away only when nobody answers the door. Keys add risk: if you can't say whose keys you hold and where they are, that's a problem for you and your insurer. This page sets out a workflow that handles the routine messages and records, so the walking day stays about the dogs.
+
+### What the workflow does
+1. Sends each new client a form for the dog's name, breed, age, behavior with other dogs, medical needs, vet, emergency contact and access instructions, and saves it to one client list.
+2. Records every key you hold: client, key reference (never the address on the key itself), where it's kept, when it was received and when it was returned.
+3. Confirms each client's regular walks and sends a weekly schedule; changes the client asks for are confirmed in writing.
+4. After each walk, sends the owner a short update with the time, anything worth knowing and a photo if you took one.
+5. A few weeks before school holidays and Christmas, asks regular clients for dates they'll be away or need extra visits.
+6. At month end, sends each client an invoice built from the walks done, with polite reminders if it's still unpaid.
+7. When a client leaves, reminds you to return their key and records that you did.
+
+### A message schedule you can copy
+| When | Channel | What it says |
+| --- | --- | --- |
+| New enquiry | Email or text | Areas covered, prices, link to the new client form |
+| Form received | Email | Meet-and-greet time, what to have ready, key handover |
+| Sunday evening | Text or email | Next week's walks; reply to change |
+| After each walk | Text or WhatsApp | Walked at [time], [note], photo |
+| 6 weeks before holidays | Email | Any dates away or extra visits needed? |
+| Month end | Email | Invoice for the walks done, payment link |
+| 7 days after due date | Email | Friendly reminder |
+
+### A holiday dates request you can copy
+Sent to regular clients ahead of busy periods (edit the words in brackets):
+```
+Hi [first name], it's [your name] from [business name]. [Holiday] is coming up and my diary fills quickly. Are there any dates you'll be away, or days [dog's name] will need an extra visit or a different time? Just reply with the dates and I'll confirm what I can fit in. Thanks, [your name]
+```
+
+### Where dog walking businesses lose time
+- Schedule changes scattered across texts, calls and voice notes
+- No single record of whose keys you hold
+- Owners asking whether the walk happened
+- Holiday cover requests arriving the day before
+- Monthly invoices worked out by hand from a diary
+- Groomers use similar records; see [dog groomer bookings and vaccination records](https://mikeautomations.com/en/dog-groomer-bookings-and-vaccination-records/)
+
+### What stays with you
+Meeting new dogs and deciding who you take on, the walks themselves, group sizes, prices, insurance and anything your local licensing or rules require. The workflow sends your words and keeps your records; it never takes on a new client or changes a walk without you. If AI drafts a reply to an owner's question, a person approves it first.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how bookings, keys and invoices work today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: your phone, WhatsApp or texts, a spreadsheet or your booking app where it allows a connection, and your payment link. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=dog-walking-bookings-key-holding-and-walk-updates).
+
+### Does it work with my dog walking app?
+Often, where the app sends bookings by email or allows a connection. If you mostly run on WhatsApp and a diary, a spreadsheet and simple forms do the job.
+
+### Is it safe to keep key records?
+The record uses a key reference, not the address, and only you can open it. Check what your insurer asks you to record about the keys you hold.
+
+### Can walk updates go out by WhatsApp?
+Yes, or by text or email. You choose the channel per client; [WhatsApp Business app vs API](https://mikeautomations.com/en/blog/whatsapp-business-app-vs-api/) explains the difference.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Sponsor licence reporting reminders for UK employers
+Source: https://mikeautomations.com/en/sponsor-licence-reporting-reminders-uk-employers/
+
+A sponsor reporting workflow keeps one list of every sponsored worker with their visa end date, job, salary and work location, asks managers to tell HR about changes, logs each reportable change with the deadline that applies, reminds the authorising officer or level 1 user until it's reported on the sponsor management system, tracks unexplained absences, and flags visa end dates early. It doesn't decide what's reportable or make reports: your HR team or immigration adviser does.
+
+Sponsor licence holders must report certain changes about sponsored workers and about the business to the Home Office within set time limits, and keep records for compliance checks. In practice, the change happens in a line manager's team, the email to HR gets lost, and the deadline passes. This page sets out a workflow that captures changes when they happen, puts a date on each one and keeps reminding until someone confirms it's been reported. It's for small and mid-sized employers and the immigration solicitors who support them.
+
+### What the workflow does
+1. Keeps one list of sponsored workers: name, role, salary, work location and working pattern, start date and visa end date.
+2. Sends line managers a short form to report a change: a new place of work, hours or salary, a role change, a resignation, or a worker not turning up.
+3. Logs each change with the reporting deadline your adviser sets for that type of change. The Home Office sponsor guidance sets the time limits; many changes about workers are due within 10 working days.
+4. Reminds the person who reports on the sponsor management system as the deadline gets closer, and keeps reminding until they mark it reported with the date.
+5. Asks managers each week to confirm sponsored workers' attendance and flags any run of unexplained absence to HR.
+6. Flags visa end dates months ahead so there's time to plan an extension or a new certificate of sponsorship.
+7. Checks each worker's file for the documents your adviser says you must keep and lists anything missing.
+
+### A reportable change log you can copy
+| Column | Example |
+| --- | --- |
+| Worker | Name and CoS reference |
+| Change | Moved to hybrid working, 2 days at home |
+| Date it happened | The date the change took effect |
+| Reported by manager | Date HR was told |
+| Deadline | Set by your adviser for that change type |
+| Reported on SMS | Date and who reported it |
+| Notes | Adviser's comments, evidence saved |
+
+### A manager check-in you can copy
+Sent to line managers of sponsored workers each month (edit the words in brackets):
+```
+Hi [manager name], a quick check for [worker name], who is sponsored by [company]. Since [date], has anything changed in their job title, duties, salary, hours, place of work or working from home pattern, or have they had any absence we don't know about? If yes, please fill in this short form: [link]. If nothing has changed, reply "no change". HR has to report some changes to the Home Office within strict time limits, so please reply by [date]. Thanks, [HR name]
+```
+
+### Where sponsors miss deadlines
+- The change is agreed by a manager and HR hears about it weeks later
+- Hybrid or remote working arrangements nobody thought of as a change
+- Absences noticed only when payroll runs
+- Visa end dates kept in one person's own calendar
+- Missing documents found only when a compliance visit is booked
+- Right to work checks follow the same pattern; see [right to work follow-up check reminders](https://mikeautomations.com/en/right-to-work-follow-up-check-reminders-employers/)
+
+### What stays with you
+Deciding whether a change is reportable and what to report, every report on the sponsor management system, contact with the Home Office, and all immigration advice, which must come from a qualified adviser. The workflow records what managers tell you and reminds the right person about the dates you set; it never submits anything itself. If AI drafts a summary of a change, a person checks and approves it first.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how you track sponsored workers today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: Outlook or Gmail, Excel or Google Sheets, Microsoft or Google Forms and your HR system where it allows a connection. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=sponsor-licence-reporting-reminders-uk-employers).
+
+### Does the workflow decide what to report?
+No. Your HR team or immigration adviser decides which changes are reportable and the deadline for each type. The workflow captures changes, tracks those dates and reminds the right person.
+
+### Does it log in to the sponsor management system?
+No. Reports are made by your authorising officer or level 1 user. The workflow records that they did it and when.
+
+### Can an immigration law firm run this for several sponsor clients?
+Yes. One list per client, with reminders going to the client's HR contact and a summary to the firm.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 

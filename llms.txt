@@ -471,6 +471,9 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Expense claim approvals](https://mikeautomations.com/en/employee-expense-claim-approvals/): Collect staff expense claims with receipts, route them to the right approver, chase missing receipts and pass approved claims to payroll or bookkeeping.
 - [Car detailing bookings and reminders](https://mikeautomations.com/en/mobile-car-detailing-bookings-and-maintenance-reminders/): For mobile detailers: quote replies, booking confirmations with access notes, on-the-way texts, aftercare, review requests and maintenance wash reminders.
 - [Pressure washing quotes and reminders](https://mikeautomations.com/en/pressure-washing-quote-follow-up-and-seasonal-reminders/): For pressure washing firms: quote follow-up that stops when the customer decides, booking messages, photos, reviews and yearly rebooking reminders.
+- [Process server job updates](https://mikeautomations.com/en/process-server-job-updates-and-affidavit-delivery/): For process serving firms: job intake, attempt updates to the law firm, due-date alerts, affidavit signing and delivery, and invoice follow-up.
+- [Dog walking bookings and updates](https://mikeautomations.com/en/dog-walking-bookings-key-holding-and-walk-updates/): For dog walkers and pet sitters: new client forms, weekly schedules, key records, after-walk updates, holiday cover and monthly invoices, handled for you.
+- [Sponsor licence reporting reminders](https://mikeautomations.com/en/sponsor-licence-reporting-reminders-uk-employers/): For UK sponsor licence holders and their advisers: a log of reportable changes with deadline alerts, absence tracking, visa end dates and file checks.
 
 ## Blog
 - [All articles](https://mikeautomations.com/en/blog/)
