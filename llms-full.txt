@@ -1695,7 +1695,7 @@ Under the FCA's Consumer Duty, the consumer understanding outcome in PRIN 2A.5 e
 - It never asks for card numbers or passwords, and says so in every message
 
 ### What stays with your team
-If your team also matches payment provider records against your ledger by hand, the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up what that costs each month.
+If your team also matches payment provider records against your ledger by hand, the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up what that costs each month, and the free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) shows which lines in two lists do not match. To draft the status messages themselves, use the free [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/).
 - Every payment decision, check and release
 - Replies to complaints and anything unusual
 - The wording of every template, approved by compliance
@@ -1872,6 +1872,7 @@ A growing prop firm can have thousands of evaluation accounts open at once, and 
 6. Every message, review and decision is saved on the trader record, so support answers from one screen and disputes have a full history.
 
 ### Messages you can copy
+Need a one-off payout or payment status message? The free [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/) builds one in a few clicks.
 Three messages (edit the wording; your team approves each one before it goes live):
 ```
 1. Stage passed, after your team confirms:
@@ -19781,11 +19782,31 @@ One row per driver and one per vehicle. The dates and lead times come from your 
 7. Every Monday, the office gets one list: what runs out in the next eight weeks, what is waiting to be checked and what has expired.
 8. The operator licence has its own row, with a reminder months before it ends.
 
+### A reminder you can copy
+Send one version per document type, from the number or email drivers already know. Your office checks every certificate that comes back.
+Licence or certificate expiry reminder (edit the brackets):
+```
+Hi [driver first name], your [taxi / private hire badge / vehicle licence / insurance / MOT] runs out on [date]. To stay on the rota, please renew it with [council name] before then: [renewal link]. When you have the new certificate, send a clear photo here: [upload link]. We check it and update your record. If there is a problem renewing, call [office name] on [phone] and we will help. Thanks, [your name]
+```
+
+### A reminder schedule to start from
+These lead times are a starting point, not a rule. Set them from each council's conditions and how long renewals take in your area.
+| Document | First reminder | Second reminder | Office alert |
+| --- | --- | --- | --- |
+| Driver badge | 8 weeks before | 4 weeks before | 1 week before, and on the day |
+| Vehicle licence | 8 weeks before | 4 weeks before | 1 week before, and on the day |
+| Insurance certificate | 2 weeks before | 1 week before | On the day, no proof on file |
+| Vehicle test | 2 weeks before | 1 week before | On the day, no proof on file |
+| Operator licence | 6 months before | 3 months before | 1 month before |
+
 ### What stays with a person
 A person checks every document and decides who works. The workflow doesn't apply to the council for anyone, doesn't judge whether a certificate is valid and doesn't block a driver in your dispatch system by itself: it tells your office, and your office acts. If AI drafts a reminder, a person on your team approves the wording first. Licence conditions differ between councils, and London and Scotland have their own systems, so the dates and rules on your list come from your own licensing authority. If you also check drivers' ordinary licences with DVLA, that fits on the same list as [driving licence checks for staff who drive for work](https://mikeautomations.com/en/driving-licence-check-reminders-grey-fleet/). Garages that test and service the vehicles can run their own [MOT reminders](https://mikeautomations.com/en/garage-mot-reminders/).
 
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.com/call/) about how many drivers and vehicles you have and where the dates live today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (a spreadsheet, your email, text messages, an online form and a shared folder for document copies). Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your dispatch system already tracks documents and sends reminders, we'll say so on the call and you may not need us.
+
+### How far ahead should I remind drivers that a licence is expiring?
+There is no single rule, so set it from how long your councils take to renew. A starting point many operators use is eight weeks for badges and vehicle licences and two weeks for insurance and test dates, with a second reminder and an alert to your office closer to the date.
 
 ### How long do taxi and private hire licences last?
 In England and Wales outside London, the standard length since October 2015 is three years for a driver licence and five years for an operator licence. Vehicle licences are usually issued for a year, and some councils use shorter periods. Check your own council's conditions.
@@ -21534,7 +21555,7 @@ With ten clients, a month-end close lives in your head. With forty, it lives in 
 7. If AI drafts a question or an email, a person reads and approves it before it's sent.
 
 ### What stays with you
-The bookkeeping itself: reconciliations, adjustments, categorisation decisions and the review. Your cut-off dates and what each client must send. The workflow handles the asking, the reminders and the status. For the question list, see [uncategorized transactions client questions](https://mikeautomations.com/en/uncategorized-transactions-client-questions/). For statements and receipts in general, see [bookkeeper document collection](https://mikeautomations.com/en/bookkeeper-document-collection/). To see what manual matching costs you each month, use the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/).
+The bookkeeping itself: reconciliations, adjustments, categorisation decisions and the review. Your cut-off dates and what each client must send. The workflow handles the asking, the reminders and the status. For the question list, see [uncategorized transactions client questions](https://mikeautomations.com/en/uncategorized-transactions-client-questions/). For statements and receipts in general, see [bookkeeper document collection](https://mikeautomations.com/en/bookkeeper-document-collection/). To see what manual matching costs you each month, use the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/), and to find unmatched lines between a bank export and your ledger, try the free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/).
 
 ### How Mike Automations would build this
 A [free 15-minute call](https://mikeautomations.com/call/) about how you run the close today, where the client list lives and how clients send things. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use (your email, a sheet or your practice software where it allows a connection, and your file storage), so there's nothing new to learn. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). If your practice software already does this the way you want, you don't need this, and we'll say so on the call.
