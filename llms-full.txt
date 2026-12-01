@@ -2,7 +2,7 @@
 
 > Business automation for businesses of every size: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
-Updated: 2026-12-01. Facts summary: https://mikeautomations.com/llms.txt
+Updated: 2026-12-02. Facts summary: https://mikeautomations.com/llms.txt
 
 ## Home: Mike Automations
 Source: https://mikeautomations.com/en/
@@ -22349,6 +22349,14 @@ Undertakings are easy to give and easy to lose track of. One is in a completion 
 | Status | Open, done, or overdue |
 | Proof | A link to the letter, statement or email |
 
+### Reminders you can copy
+To the fee earner, and to the supervisor if it is overdue (edit the words in brackets):
+```
+Reminder: undertaking [ref] on [matter] is due [date or trigger]. You promised: [what was promised]. When it is met, mark it done and attach the proof (statement, DS1, letter or email).
+
+Overdue: undertaking [ref] on [matter], owner [fee earner], was due [date] and has no proof attached. It stays on the overdue list until it is closed or you tell us it has been varied in writing.
+```
+
 ### Where undertakings slip
 - They're given by email and never copied to the register
 - Undertakings received from the other side are not tracked at all
@@ -22370,6 +22378,15 @@ Yes. Each entry is marked given or received, so you can chase the other side whe
 
 ### Who sees the register?
 You decide. Usually fee earners see their own entries, and supervisors and the COLP see everything.
+
+### What should an undertakings register record?
+The matter, whether the undertaking was given or received, to whom, exactly what was promised, the date or trigger it depends on, the owner and a supervisor, the status and a link to the proof. The exact wording matters most, so copy it from the letter or email rather than paraphrasing.
+
+### How do you track an undertaking that depends on completion rather than a date?
+Log the trigger, not a date. When completion is recorded on the matter, or the fee earner marks it on the form, the reminder starts. Until then the entry shows as waiting on the trigger, so it stays visible.
+
+### What happens to open undertakings when a fee earner leaves?
+The register shows every open entry with that owner. Reassign them to a named person, and the workflow tells the new owner and keeps the history. Doing this on the leaving date stops entries sitting with nobody.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
@@ -22442,10 +22459,29 @@ On a water damage job, the crew is busy drying, and the office is busy answering
 6. Asks the owner to sign a completion form when the work is done.
 7. Reminds the office to send the invoice and follows up on unpaid ones, as you set.
 
+### Who hears what, and when
+Use the stages your crew already marks in the field app. Each change of stage sends one message to the right person. Nothing goes out for steps nobody outside the office cares about.
+| Stage | Who gets a message | What it says |
+| --- | --- | --- |
+| First visit, before work starts | Property owner | The work authorization to sign on their phone, with a plain line on what they are agreeing to |
+| Claim details missing | Property owner | A short ask for the claim number, insurer and adjuster contact |
+| Mitigation started | Owner, and adjuster if you choose | Work has started, what is in place and when the crew is next back |
+| Drying in progress | Owner | One short update per visit, with the next check date |
+| Drying complete | Owner and adjuster | Drying is complete, equipment collection date, link to the report your team has approved |
+| No update in a set number of days | Project manager | A reminder listing the job and how long since the last update |
+| Work finished | Owner | A completion form to sign, then a note on what happens next |
+| Invoice due | Office, then the payer | A reminder to send the invoice, then payment reminders on the schedule you set |
+
 ### A job status update you can copy
 Sent to the property owner at each stage (edit the words in brackets):
 ```
 Hi [name], an update on [address]: [stage, e.g. drying is in progress]. Our team will be back on [date] to check readings. Next step: [next step]. If anything changes at the property, reply here or call [phone]. Thanks, [your name], [company]
+```
+
+### A signature request you can copy
+Sent before work starts (edit the words in brackets):
+```
+Hi [name], this is [company]. Before the crew starts at [address], please sign the work authorization here: [link]. It covers [what the work covers, in one line]. If anything is unclear, reply here or call [phone] and we'll go through it. We'll also need your claim number and your adjuster's name and email if you have them. Thanks, [your name]
 ```
 
 ### Where restoration paperwork gets stuck
@@ -22469,6 +22505,15 @@ Yes. The stages and forms are set for your jobs, so you can add other job types 
 
 ### Does it talk to the insurance company?
 It only sends the updates and report links you've approved to the adjuster's email. Every conversation about scope, coverage or payment stays with you.
+
+### How often should a restoration company update the property owner?
+At each change of stage and after each visit during drying, with the next check date. Owners call when they hear nothing, so a short regular message cuts the calls. If nothing has changed, say so briefly rather than staying silent.
+
+### What if the owner does not sign the work authorization?
+The workflow sends reminders and tells the project manager when one is still unsigned. What the crew does before it is signed is your policy and your decision, not the workflow's.
+
+### What should the adjuster be sent?
+Only what you choose: a stage update and a link to the report your team has approved, at the points you set. Scope, coverage and payment conversations stay with you.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
