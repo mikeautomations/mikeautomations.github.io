@@ -22321,6 +22321,158 @@ It can work alongside it where the system allows a connection. Otherwise it runs
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Undertakings register tracking for solicitors
+Source: https://mikeautomations.com/en/solicitor-undertakings-register-tracking/
+
+An undertakings workflow logs every undertaking your firm gives or receives the day it's given, with the matter, the fee earner, what was promised and the date or event it depends on. It reminds the fee earner until it's marked done with proof, flags anything overdue to the supervisor and the COLP, and keeps a dated record. It never gives, varies or discharges an undertaking: your solicitors do.
+
+Undertakings are easy to give and easy to lose track of. One is in a completion email, another in a letter on a different file, and a third was given by a fee earner who has since left. Many firms keep a register, but it's often a spreadsheet that only gets updated when someone remembers. A missed undertaking can turn into a complaint or a regulatory matter. This page sets out a simple workflow that keeps the register current, on the tools you already use.
+
+### What the workflow does
+1. Gives fee earners a short form to log an undertaking: matter, given or received, to whom, exactly what was promised, and the date or trigger (for example, "on completion").
+2. Adds it to one firm-wide register, with an owner and a status.
+3. Reminds the owner as the date gets close, or when the trigger event is logged on the matter.
+4. Asks the owner to mark it done and attach the proof: a redemption statement, a DS1, a letter or an email.
+5. Flags anything overdue to the supervisor and the COLP, and keeps flagging it until it's closed.
+6. Moves open undertakings to a new owner when a fee earner leaves or a file is reassigned, and tells the new owner.
+7. Sends the COLP a short weekly list of what's open, what's due soon and what's late.
+
+### A register layout you can copy
+| Column | Example |
+| --- | --- |
+| Ref | UT-0412 |
+| Matter | Smith purchase, 14 Elm Road |
+| Given or received | Given, to the seller's solicitors |
+| What was promised | To pay the completion monies on the day of completion |
+| Due | A date, or a trigger such as completion |
+| Owner | The fee earner, with a supervisor |
+| Status | Open, done, or overdue |
+| Proof | A link to the letter, statement or email |
+
+### Where undertakings slip
+- They're given by email and never copied to the register
+- Undertakings received from the other side are not tracked at all
+- "On completion" items have no date, so no reminder ever fires
+- A fee earner leaves and their open undertakings stay with no owner
+- Post-completion work on the same file runs on its own list; see [Land Registry requisition tracking](https://mikeautomations.com/en/land-registry-requisition-tracking-conveyancers/)
+
+### What stays with you
+Whether to give an undertaking, its exact wording, any change to it, and when it is met. The workflow logs, reminds and reports; it never marks an undertaking done without the fee earner, and it never writes to the other side. If AI drafts a summary of open undertakings, a person checks and approves it before it goes anywhere. Your firm's own policy on who may give undertakings stays as it is.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how you record undertakings today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: Outlook or Gmail, Excel or Google Sheets, Microsoft or Google Forms, and your case management system where it allows a connection. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your firm first, [build your plan here](https://mikeautomations.com/en/plan/?g=solicitor-undertakings-register-tracking).
+
+### Does this replace our case management system?
+No. It sits alongside it. If your system allows a connection, the register can read matter details and completion dates from it; if not, the form and the sheet work on their own.
+
+### Can it track undertakings we receive as well as give?
+Yes. Each entry is marked given or received, so you can chase the other side when an undertaking to you is late.
+
+### Who sees the register?
+You decide. Usually fee earners see their own entries, and supervisors and the COLP see everything.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Planning condition discharge tracking
+Source: https://mikeautomations.com/en/planning-condition-discharge-tracking/
+
+A planning conditions workflow puts every condition from the decision notice on one tracker, marks the stage it must be met by (before work starts, before a stage, before occupation), gives each one an owner, chases consultants for the reports and drawings needed, logs each application to discharge and the council's reply, and warns you before a start or handover date while a condition is still open. It doesn't decide what the council will accept: your architect or planning consultant does.
+
+A planning permission often comes with a long list of conditions. Some must be discharged before any work starts on site; others before a stage or before anyone moves in. Councils warn that starting without meeting a pre-commencement condition can put the permission at risk. Yet the list often lives in a PDF, the reports come from several consultants, and nobody is sure which applications are still with the council. This page sets out a simple tracker and the reminders around it.
+
+### What the workflow does
+1. Lists every condition from the decision notice on one tracker, with its number, a short summary and the stage it must be met by.
+2. Gives each condition an owner: your architect, a consultant, the builder or the client.
+3. Asks each consultant for their report or drawing by a set date and chases until it arrives.
+4. Logs each application to discharge with the date sent and the council's reference.
+5. Records the council's reply and marks the condition discharged, or sends it back to the owner with the comments.
+6. Warns the project manager before the planned start, stage or handover date if a condition for that stage is still open.
+7. Sends the client a short weekly status list.
+
+### A conditions tracker you can copy
+| Column | Example |
+| --- | --- |
+| Condition no. | 7 |
+| Summary | Materials samples for external walls |
+| Must be met by | Before work above slab level |
+| Owner | Architect |
+| Documents | Sample photos and the product sheet |
+| Sent to council | The date and the reference |
+| Status | Not started, with consultant, with council, discharged |
+| Council reply | A link to the decision letter |
+
+### A request to consultants you can copy
+Sent to each consultant who owns a condition (edit the words in brackets):
+```
+Hi [name], for [site address] (planning ref [ref]), we need your [report or drawing] to discharge condition [number]: [short summary]. It must be met [before work starts / before stage / before occupation], and we plan to send it to the council by [date]. Could you send it to [link or email] by [date]? Thanks, [your name], [company]
+```
+
+### What stays with you
+Reading the conditions, deciding what will satisfy each one, every application to the council, and any talks with the planning officer. Fees and decision times vary by council, so check your council's pages. The workflow keeps the list, chases the people who owe documents and warns you; it never sends anything to the council by itself. If AI drafts a status summary, a person checks it before it goes to the client.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how you track conditions today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: Outlook or Gmail, Excel or Google Sheets, a shared drive and a simple form. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=planning-condition-discharge-tracking).
+
+### Does it send applications to the council?
+No. Your architect or planning consultant submits them, usually through the Planning Portal. The tracker records what was sent, when, and the reply.
+
+### Can several sites share one tracker?
+Yes. Each site has its own list, and the project manager sees open conditions across all of them.
+
+### Can the client see the status?
+Yes, if you want. They can get a short weekly list or a read-only view.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Water damage restoration job updates and paperwork
+Source: https://mikeautomations.com/en/water-damage-restoration-job-updates/
+
+A restoration office workflow sends the property owner a work authorization to sign on the first visit, opens one folder per job, sends the owner and the adjuster short updates at each stage (drying started, drying complete, repairs scheduled), chases signatures and missing claim details, and reminds the office to invoice and follow up. Your drying logs and moisture readings stay in your field app; the workflow handles the messages and paperwork around them.
+
+On a water damage job, the crew is busy drying, and the office is busy answering the same questions: the owner wants to know when the fans go, the adjuster wants an update, and someone still needs the signed authorization or the claim number. Field apps handle photos and moisture readings well. The calls, emails and paperwork between the office, the owner and the insurer are often still done by hand. This page sets out a simple workflow for that part.
+
+### What the workflow does
+1. Sends the owner the work authorization and any other forms to e-sign on the first visit, and reminds them until it's signed.
+2. Opens one folder per job and asks the owner for the claim number, insurer and adjuster contact if they're missing.
+3. Sends the owner a short update at each stage your crew marks: mitigation started, drying in progress, drying complete, equipment collected.
+4. Sends the adjuster an update with links to the reports your team has approved, at the points you choose.
+5. Reminds the project manager about jobs with no update in a set number of days.
+6. Asks the owner to sign a completion form when the work is done.
+7. Reminds the office to send the invoice and follows up on unpaid ones, as you set.
+
+### A job status update you can copy
+Sent to the property owner at each stage (edit the words in brackets):
+```
+Hi [name], an update on [address]: [stage, e.g. drying is in progress]. Our team will be back on [date] to check readings. Next step: [next step]. If anything changes at the property, reply here or call [phone]. Thanks, [your name], [company]
+```
+
+### Where restoration paperwork gets stuck
+- The crew starts work before the authorization is signed
+- Claim numbers and adjuster details are in one person's texts
+- Owners call the office for updates because nobody sent one
+- Reports are ready but nobody sends them to the adjuster
+- Completion forms and invoices wait until the end of the month
+
+### What stays with you
+Your scope, your estimate, what the drying data shows, and every conversation about coverage or payment with the insurer. The workflow sends the messages and paperwork you've approved and chases signatures; it never changes a report, agrees a scope or talks to the insurer on your behalf. If AI drafts an update, a person checks and approves it before it's sent.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how your office handles jobs today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: Gmail or Outlook, Google Sheets or Excel, e-signature, text messages and your shared drive, with your field app where it allows a connection. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=water-damage-restoration-job-updates).
+
+### Does this replace our drying or moisture app?
+No. Your crew keeps using it for readings and photos. The workflow handles the messages, signatures and paperwork around the job.
+
+### Does it work for fire and mould jobs too?
+Yes. The stages and forms are set for your jobs, so you can add other job types with their own updates.
+
+### Does it talk to the insurance company?
+It only sends the updates and report links you've approved to the adjuster's email. Every conversation about scope, coverage or payment stays with you.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 

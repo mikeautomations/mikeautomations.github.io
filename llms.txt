@@ -477,6 +477,9 @@ Mike Automations (also "Mike Systems & Automations", in Hebrew "מייק מער�
 - [Punch list tracking](https://mikeautomations.com/en/punch-list-tracking-contractors/): For general contractors and builders: one punch list per job, items sent to the right sub with photos, reminders until fixed, and a sign-off record.
 - [Land Registry requisition tracking](https://mikeautomations.com/en/land-registry-requisition-tracking-conveyancers/): For conveyancing teams: every HM Land Registry requisition logged with its reply date, owner and evidence, with reminders long before the date passes.
 - [RFE deadline tracking](https://mikeautomations.com/en/rfe-response-deadline-tracking-immigration-law-firms/): For immigration law firms: every USCIS RFE logged with its response date, evidence requests sent to clients and employers, and reminders before mailing.
+- [Undertakings register](https://mikeautomations.com/en/solicitor-undertakings-register-tracking/): For UK law firms: log every undertaking given or received, with an owner and a due date, remind fee earners until it's done and show the COLP what's open.
+- [Planning conditions](https://mikeautomations.com/en/planning-condition-discharge-tracking/): For UK builders, developers and architects: every planning condition on one tracker, with an owner, the stage it blocks and reminders until discharged.
+- [Restoration job updates](https://mikeautomations.com/en/water-damage-restoration-job-updates/): For water damage restoration firms: signed work authorizations, regular updates to the owner and the adjuster, and every job's paperwork in one folder.
 
 ## Blog
 - [All articles](https://mikeautomations.com/en/blog/)
