@@ -7354,6 +7354,12 @@ Not for a few jobs at a time. A log in a spreadsheet with automatic numbering, r
 ### Can subs send their submittals through the same workflow?
 Yes. Each sub gets a request with an upload link and a due date, gets reminded until it arrives, and you review it before it goes to the architect.
 
+### How do you chase an architect who has not answered an RFI?
+Send a short reminder before the due date quoting the RFI number, the drawing reference and the date the answer is needed, and say what work is waiting on it. If the date passes, repeat the reminder, copy the person named in your contract, and keep every message on the log.
+
+### Should RFIs go by email or through project software?
+Either works if every RFI gets a number, a due date and a record of the answer. On a few small jobs, a log plus numbered emails is enough. Move to project software when several large jobs need shared access for many parties.
+
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
@@ -8025,6 +8031,12 @@ Only if you want it to. By default it reminds the client, then asks you to appro
 ### We already use an events system. Does this replace it?
 No. It works with what you have, using its exports or connections where possible, and fills the gaps between enquiry and contract.
 
+### What should a hold reminder email to a venue client say?
+Name the date, the space and the hold end date, say what is needed to confirm it (usually the signed contract and deposit) and what happens if nothing arrives, then offer a quick call or a viewing. Keep the tone helpful, not pushy.
+
+### How many times should a venue follow up an enquiry?
+That is your call. A common pattern is a reply within minutes, a follow-up after a day or two, one more before the hold ends, and a final short note. Stop when the client says no, and log the reason so you can learn from it.
+
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
@@ -8130,6 +8142,12 @@ Texts about the job itself are service messages, but marketing texts such as off
 
 ### Can the workflow work with my shop software?
 Often yes. If your system can export the job stage, send an email or connect to other tools, an automation can watch for the stage change and send your texts. If not, a shared spreadsheet or job board is enough to start. We check this on the free 15-minute call.
+
+### How do I stop customers calling to ask if their car is ready?
+Message them at each change of stage, so the update arrives before the question. Say what has happened, the current target date and who to contact. Add a weekly note on jobs waiting for parts or insurer approval, and give the office a morning list of promised-today jobs.
+
+### What should the first text after drop-off say?
+Confirm you have the car, give the job number and the name of the person looking after it, say what happens next (usually the estimate going to the insurer) and give one number or reply route. Keep it to a few lines.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
