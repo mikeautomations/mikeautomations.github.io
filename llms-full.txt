@@ -22144,6 +22144,183 @@ Yes. One list per client, with reminders going to the client's HR contact and a 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
+## Punch list tracking for contractors
+Source: https://mikeautomations.com/en/punch-list-tracking-contractors/
+
+A punch list workflow puts every item from the walkthrough on one list with a photo, location, trade and due date, sends each subcontractor only their own items, reminds them until they mark an item fixed with a photo, asks your super to check and close it, and shows the owner a clean, current list. It doesn't decide what's acceptable or when the job is complete: your super and the owner or architect do.
+
+Near the end of a job, the punch list is often the last thing standing between you and final payment. The walkthrough notes live in a notebook, a marked-up PDF and a few texts. Subs get the whole list instead of their part, nobody knows which items are really done, and the same items show up again on the next walk. Big project software can handle this, but many smaller builders and remodelers don't run it. This page sets out a simple workflow on the tools you already use.
+
+### What the workflow does
+1. Gives your super a short phone form for the walkthrough: room or area, what's wrong, trade, a photo, and who added it (you, the owner or the architect).
+2. Builds one punch list per job in a shared sheet, with a number, status and due date for each item.
+3. Sends each subcontractor a list of only their items, with photos and locations, by email or text.
+4. Lets the sub mark an item fixed from their phone and attach an "after" photo.
+5. Reminds subs about open items as the due date gets close and tells your project manager about anything overdue.
+6. Asks your super to check each item marked fixed and close it or send it back with a note.
+7. Sends the owner or architect a current list before the next walk, so everyone works from the same version.
+
+### A punch list layout you can copy
+| Column | Example |
+| --- | --- |
+| Item no. | Job 214, item 37 |
+| Location | Unit 3, primary bath |
+| Issue | Grout missing at tub corner |
+| Trade / sub | Tile, ABC Tile Co. |
+| Added by | Owner, walkthrough on the 12th |
+| Due | The date your PM sets |
+| Status | Open, fixed by sub, closed, or sent back |
+| Photos | Before and after links |
+
+### A message to subs you can copy
+Sent to each subcontractor after a walkthrough (edit the words in brackets):
+```
+Hi [sub name], after the walkthrough at [job address] on [date], there are [number] punch items for [trade]. The list with photos and locations is here: [link]. Please fix them by [date] and mark each one fixed with a photo using the same link. [Super name] will check them on site. Questions? Call [super name] on [phone]. Thanks, [your name], [company]
+```
+
+### Where punch lists drag on
+- Notes from the walk sit in a notebook or a marked-up PDF on one laptop
+- Subs get the whole list and miss their own items
+- Items are "done" by text message, with no photo and no check
+- The owner's list and your list stop matching
+- Final paperwork follows the same pattern; see [closeout document collection](https://mikeautomations.com/en/construction-closeout-document-collection-subcontractors/)
+
+### What stays with you
+What goes on the list, whether a fix is acceptable, back-charges, holding or releasing payment, and every conversation with the owner or architect. The workflow keeps the list, sends the right items to the right people and reminds them; it never closes an item or approves work by itself. If AI drafts a summary of open items, a person checks and approves it before it goes out.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how you run punch lists today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: Gmail or Outlook, Google Sheets or Excel, Google or Microsoft Forms, text messages and your shared drive. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=punch-list-tracking-contractors).
+
+### Do we need Procore or other construction software?
+No. This runs on a shared sheet, a phone form and email or text. If you already use project software, the workflow can work alongside it where it allows a connection.
+
+### Do subcontractors need an account or an app?
+No. They get a link to their own items and can mark them fixed with a photo from their phone.
+
+### Can the owner or architect add items?
+Yes. Items they add are marked with who added them, and they get the current list before each walk.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## Land Registry requisition tracking for conveyancers
+Source: https://mikeautomations.com/en/land-registry-requisition-tracking-conveyancers/
+
+A requisition tracking workflow logs every HM Land Registry requisition against the matter with the reply date shown on it, assigns it to a fee earner, chases the client, lender or other side for what's needed, reminds the fee earner as the date gets close, and keeps a record of each step in case you need to ask for more time. It doesn't decide how to answer a requisition or reply on the portal: your conveyancers do.
+
+Requisitions arrive weeks or months after completion, when the file has gone quiet and the fee earner has moved on to new matters. They land in a shared inbox or the portal, someone has to find the file, and the answer often depends on a document from the client, a lender or the other side's solicitor. If the reply date passes, the application can be cancelled. This page sets out a workflow that puts every requisition on one list with a date, an owner and a chase plan.
+
+### What the workflow does
+1. Logs each requisition from the portal or post against the matter: title number, what's asked, the reply date and who it's assigned to.
+2. Tells the fee earner and their supervisor on the day it arrives.
+3. Sends a request to whoever holds what's needed (the client, the lender, the seller's solicitor or a management company) and chases them on a schedule you set.
+4. Reminds the fee earner as the reply date gets close and flags anything still open a few days before it to the supervisor.
+5. Keeps a record of every chase with dates, which helps if you need to ask HM Land Registry for more time and show the steps you've taken.
+6. Marks the requisition answered once the fee earner confirms the reply was sent, and closes it when the registration completes.
+7. Gives the team a weekly list of open requisitions by fee earner and reply date.
+
+### A requisition log you can copy
+| Column | Example |
+| --- | --- |
+| Matter | Client name and file reference |
+| Title / application | Title number and application reference |
+| Requisition | Certified copy of the transfer needed |
+| Received | Date it arrived |
+| Reply by | The date on the requisition |
+| Waiting on | Seller's solicitor |
+| Chases | Dates sent and replies |
+| Status | Open, answered, extension asked, closed |
+
+### A chase you can copy
+Sent to the other side's solicitor (edit the words in brackets):
+```
+Dear [name], our client: [client name]. Property: [address]. HM Land Registry has raised a requisition on our application for [title number] and needs [what is needed]. The reply is due by [date]. Please could you send this to us by [earlier date]? If there is a delay, please let us know so we can keep the registry informed. Many thanks, [fee earner name], [firm]
+```
+
+### Where requisitions get missed
+- They arrive months after completion, when the file has been archived
+- The fee earner who ran the matter has left or is on leave
+- Nobody records who was chased and when, so there's no evidence for an extension
+- Requests to the other side sit unanswered with no follow-up
+- Client updates during the transaction follow the same pattern; see [conveyancing client progress updates](https://mikeautomations.com/en/conveyancing-client-progress-updates/)
+
+### What stays with you
+How to answer each requisition, every reply on the HM Land Registry portal, any request for more time, and all advice to clients. The workflow logs requisitions, chases the people you choose and reminds the fee earner about the dates on the requisition; it never replies to the registry itself. If AI drafts a chase or a summary, a person checks and approves it before it's sent.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how requisitions reach your team today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: Outlook or Gmail, Excel or Google Sheets, your shared drive and your case management system where it allows a connection. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=land-registry-requisition-tracking-conveyancers).
+
+### Does the workflow reply to HM Land Registry?
+No. Your conveyancers reply on the portal. The workflow tracks the date, chases the people you choose and records that the reply was sent.
+
+### Can it read requisitions from the portal automatically?
+That depends on your setup. Many firms forward the notification email to a shared inbox, which the workflow can log. Otherwise a team member adds it with a short form.
+
+### Does it help when we need more time?
+It keeps a dated record of every chase. HM Land Registry asks for evidence of the steps taken before granting an extension, so the record is ready if you need it. Asking for the extension stays with you.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
+## RFE response deadline tracking for immigration law firms
+Source: https://mikeautomations.com/en/rfe-response-deadline-tracking-immigration-law-firms/
+
+An RFE tracking workflow logs each Request for Evidence against the case with the response date printed on the notice, alerts the responsible attorney and paralegal, sends the client or employer a checklist of what the attorney needs, chases them for each missing item, sets an internal target date well before the deadline for filing or mailing, and keeps a record of everything received. It doesn't decide what evidence to submit or prepare the response: your attorneys do.
+
+An RFE puts a hard date on a case, and the evidence usually has to come from someone outside the firm: a client, an HR team, a former employer or an expert. The response period is set on each notice and can be shorter than teams expect, and USCIS generally doesn't extend it, so every day spent waiting for documents matters. This page sets out a workflow that gets the date on the calendar, the requests out the same day and the chasing done without a paralegal tracking it by hand.
+
+### What the workflow does
+1. Logs each RFE (or notice of intent to deny) against the case: receipt number, form type, date issued and the response date on the notice.
+2. Alerts the responsible attorney and paralegal the day it's logged and adds the dates to the firm calendar.
+3. Sets an internal target date ahead of the response date, as the attorney decides, to leave time for review and filing or mailing.
+4. Sends the client or employer a checklist of the items the attorney asked for, with a secure upload link.
+5. Chases each missing item on a schedule and tells the paralegal when something arrives.
+6. Warns the attorney when the internal target date is close and items are still missing.
+7. Records when the response was filed or mailed and the tracking number, and closes the item.
+
+### An RFE log you can copy
+| Column | Example |
+| --- | --- |
+| Case | Client or beneficiary, form type |
+| Receipt number | From the notice |
+| Notice type | RFE or NOID |
+| Response due | The date printed on the notice |
+| Internal target | Set by the attorney |
+| Evidence asked for | Itemized checklist |
+| Received | Item and date |
+| Filed / mailed | Date, method and tracking number |
+
+### A request to the employer you can copy
+Sent to the employer's HR contact (edit the words in brackets):
+```
+Hi [HR name], USCIS has asked for more evidence in [beneficiary name]'s [form type] case. Our attorney needs the items on this checklist: [link]. Please upload them here by [internal date]: [upload link]. The USCIS deadline is firm, so if anything will be late or doesn't exist, please tell us as soon as possible so the attorney can plan around it. Thank you, [paralegal name], [firm]
+```
+
+### Where RFE responses get squeezed
+- The notice sits in a scanned mail folder for days before anyone logs it
+- The response date is kept in one paralegal's calendar
+- Clients send some documents but not all, and nobody chases the rest
+- Mailing time isn't counted, so the real deadline is earlier than it looks
+- Collecting documents at the start of a case follows the same pattern; see [immigration law firm document checklists](https://mikeautomations.com/en/immigration-law-firm-document-checklists/)
+
+### What stays with you
+Reading the RFE, deciding what evidence to submit and how to argue it, the response itself, the internal target date, and all legal advice. The workflow logs dates, sends the checklists your attorney writes and chases clients and employers; it never contacts USCIS or files anything. If AI drafts a checklist or a client message from the notice, an attorney or paralegal checks and approves it first.
+
+### How Mike Automations would build this
+A [free 15-minute call](https://mikeautomations.com/call/) about how RFEs reach your team today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It runs on what you already use: Outlook or Gmail, Excel or Google Sheets, your shared drive and your case management system where it allows a connection. Live in 2-3 days. [Workflow automation is a fixed $2,000](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it, under the [pay-when-happy agreement](https://mikeautomations.com/en/agreement/). To see the steps for your business first, [build your plan here](https://mikeautomations.com/en/plan/?g=rfe-response-deadline-tracking-immigration-law-firms).
+
+### Does the workflow read the RFE or write the response?
+No. An attorney reads the notice, decides what evidence is needed and prepares the response. The workflow tracks the dates and chases the people who hold the documents.
+
+### Where does the response date come from?
+From the notice itself. A team member enters it when logging the RFE, and the attorney sets the internal target date.
+
+### Does it work with our case management system?
+It can work alongside it where the system allows a connection. Otherwise it runs on a shared sheet and your email, and the case system stays your record.
+
+### How much does it cost?
+Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
+
 ## MTD for Income Tax: a quarterly update workflow for UK practices
 Source: https://mikeautomations.com/en/blog/making-tax-digital-income-tax-practice-workflow/ (2026-11-10)
 
