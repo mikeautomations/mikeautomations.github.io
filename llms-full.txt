@@ -1503,7 +1503,7 @@ KYC means know your customer: the checks a firm makes to establish who a custome
 6. The reviewer's decision, the date and the documents stay together in the case record, so you can find them when you need to show what was collected and when.
 
 ### If you already use an ID verification provider
-Many firms run identity checks through a specialist provider, such as Sumsub or Veriff, that compares a selfie with an ID document. A provider checks the person; it doesn't run the rest of your onboarding. Chasing missing proof of address or company documents, keeping one case record and routing complete cases to your reviewer is the workflow around it, and that is what Mike Automations builds. The automation doesn't replace the provider. It sends the applicant to the provider's step at the right moment, picks up the result, and adds it to the same case record as the other documents. Proof of address, company documents and anything the provider doesn't cover still go through the upload link, so the reviewer sees one complete case.
+Many firms run identity checks through a specialist provider, such as Sumsub or Veriff, that compares a selfie with an ID document. A provider checks the person; it doesn't run the rest of your onboarding. Chasing missing proof of address or company documents, keeping one case record and routing complete cases to your reviewer is the workflow around it, and that is what Mike Automations builds. The connection between provider and back office is covered in [connecting your KYC provider to your back office](https://mikeautomations.com/en/connect-your-kyc-provider-to-your-back-office-trading-platforms/). The automation doesn't replace the provider. It sends the applicant to the provider's step at the right moment, picks up the result, and adds it to the same case record as the other documents. Proof of address, company documents and anything the provider doesn't cover still go through the upload link, so the reviewer sees one complete case.
 
 ### Messages you can copy
 Two messages (edit the wording; you approve each one before it goes live):
@@ -1897,7 +1897,7 @@ Hi [first name], you can now continue setting up your [Exchange] account if you 
 - Which assets and services you offer: the automation never recommends a product or a trade
 
 ### How it connects to the systems you have
-Most exchanges already have an app back end, an identity verification provider and a support desk. The automation sits between them: it listens for step changes in your back end, starts the provider's check at the right moment, sends messages by email or in-app notification, and writes each step to a case record your support team can see. Nothing replaces your verification provider or your back office. For the wider set of back-office automations in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/).
+Most exchanges already have an app back end, an identity verification provider and a support desk. The automation sits between them: it listens for step changes in your back end, starts the provider's check at the right moment, sends messages by email or in-app notification, and writes each step to a case record your support team can see. Nothing replaces your verification provider or your back office. If you already use a provider for identity checks (for example Sumsub or Veriff) or for screening and blockchain analytics (for example ComplyAdvantage or Chainalysis), the workflow is built around it: the provider checks the person or the wallet, and the automation handles the steps around that check, such as sending the right link, chasing a customer who stopped halfway, recording the result and routing the case to your reviewer (see [connecting your KYC provider to your back office](https://mikeautomations.com/en/connect-your-kyc-provider-to-your-back-office-trading-platforms/)). For the wider set of back-office automations in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/).
 
 ### How Mike Automations builds it
 A [free 15-minute call](https://mikeautomations.com/call/) about your current onboarding journey and where sign-ups drop out. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every sign-up gets the next step within a minute of finishing the last one, every failed check sends the approved reason, and every stalled case reaches a person within 2 days". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it.
@@ -1970,6 +1970,14 @@ Prop firms often share pass and payout news. In the UK, section 226 of the Digit
 ### How it connects to the systems you have
 Most prop firms run a checkout, one or more trading platforms with a rule or risk system on top, a CRM or dashboard, and a help desk. The automation reads the events these systems already produce (purchase, stage complete, breach flagged, payout requested) and moves each trader's case to the next step, with a person in the loop wherever a decision is needed. For the wider picture in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/). If your community runs on Telegram or Discord, the [community bot guide](https://mikeautomations.com/en/telegram-discord-community-bot-trading/) covers routine questions there. For the payout review itself, see the [payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/).
 
+### What to look for in someone who builds this for a prop firm or broker
+- A written scope with a fixed price (see [what a fixed-price build looks like](https://mikeautomations.com/en/hire-a-developer-for-broker-and-prop-firm-back-office-automation/)) and a plain definition of "working", so you know what you are paying for before it starts
+- A design where your risk or review team decides evaluation results, payouts and account status, and the automation only sends, records and routes
+- Work built on the checkout, trading platform, CRM and help desk you already use, not a replacement you have to migrate to
+- A full history for every case, so support and your reviewers see the same status
+- No promises about trader results, pass rates or regulation: wording like that belongs to your compliance and legal advisers
+- Payment once it is running and you are happy with it
+
 ### How Mike Automations builds it
 A [free 15-minute call](https://mikeautomations.com/call/) about your current evaluation flow and where traders open support tickets. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every purchase sends login details within 5 minutes, every confirmed stage result reaches the trader the same day, and every payout request shows its current status". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
 
@@ -1987,6 +1995,128 @@ That depends on what your trading platform, checkout and CRM expose, such as web
 
 ### Can it post payout announcements on social media?
 It can draft them, only for traders who gave consent, and send them to a person for approval. It never posts on its own and never makes claims about typical results.
+
+## Connect your KYC provider to your back office: webhooks, case queue, status sync and audit trail
+Source: https://mikeautomations.com/en/connect-your-kyc-provider-to-your-back-office-trading-platforms/
+
+If your trading platform already uses an identity verification provider, such as Sumsub or Veriff, the missing piece is usually the connection between the provider and your own systems. That connection receives each result from the provider, opens or updates a case in your queue, keeps the customer's status in your CRM in step, sends "we need one more document" reminders, retries when something fails and records every event with a time. Your compliance team still reviews and decides; the provider still checks the person.
+
+Buying a verification provider solves the check itself. It does not solve what happens around the check: a result arrives and nobody on the support desk can see it, a customer is approved in the provider's dashboard but still shows "pending" in your CRM, or a failed check sits unnoticed for days. This page describes the connection layer that fixes that, what it does, and what it deliberately leaves to people.
+
+### What the connection layer does
+- Receives each event from the provider (check started, documents requested, check finished) as it happens, usually through a webhook, and stores it against the right customer
+- Opens a case in your review queue when a result needs a person, with the details your reviewer needs and nothing else
+- Keeps one status per customer in your CRM or back office, so support, sales and compliance all see the same thing
+- Sends the approved "we need one more document" or "your check is complete" message to the customer
+- Retries safely when a call fails, and flags a case to a person after a set number of failures
+- Records every event, message and decision with a time, so one case history answers any later question
+
+### The flow, step by step
+1. A customer finishes the step in your sign-up flow that starts a verification. The automation creates a case with a reference that links your record to the provider's.
+2. The provider reports progress and results to a webhook address you control. The automation checks that each message is genuine and has not been processed before, then saves it.
+3. A result that needs a person goes to your review queue with a named owner and a due time. A result that only needs the customer to act sends them the approved wording and a link.
+4. Your reviewer records their decision in your own system. The automation updates the customer's status everywhere it is shown and sends the message your team has approved for that outcome.
+5. If a case is waiting on the customer, it sends a reminder after 2 days and again after 5, then flags a person instead of chasing forever.
+6. If the provider or your own system is unavailable, the event is kept and retried; if it still fails, an alert tells your team which customer is affected.
+
+### Where provider and back office usually drift apart
+| What goes wrong | What the connection layer does about it |
+| --- | --- |
+| Result is in the provider dashboard but the CRM still says pending | Status is written from the event, not copied by hand |
+| The same event arrives twice and creates two cases | Each event is recognised and processed once |
+| A failed call is never retried and the customer is stuck | Failures are retried, then alerted to a person |
+| Support asks the customer for a document already sent | Support sees the case history before replying |
+| Nobody can say who approved a case, or when | Each decision is saved with the reviewer's name and time |
+
+### What stays with your team and your provider
+- The check itself: the provider compares the person with their documents and returns its result
+- Every decision to approve, decline or ask for more: your trained reviewers make it, using your policy
+- The rules your firm follows and the wording of any message that refers to them
+- Which provider you use and how it is configured; the work connects to it and does not replace it
+
+### Providers this is built around
+The connection is built around the provider you already have: for identity checks that is often a service such as Sumsub or Veriff, and for screening it may be another vendor. This page makes no comparison between providers and quotes no vendor figures; each offers its own webhooks or API, and what your account exposes is checked on the first call before anything is quoted. If you want a hand with collecting the documents themselves, see [KYC document collection for trading platforms](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/); for the whole journey from sign-up to first deposit, see [crypto exchange customer onboarding](https://mikeautomations.com/en/crypto-exchange-customer-onboarding-automation/).
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.com/en/book/) about which provider you use and where results get stuck today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every provider result appears on the customer's record within a minute, every case that needs a person reaches the queue the same day, and a failed event always raises an alert". It's built on the systems you already use, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/) for a single workflow, and you pay once it's running and you're happy with it. Larger custom builds start from $5,000. The wider set of workflows for brokers and exchanges is on the [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/) page.
+
+### Does this replace my ID verification provider?
+No. The provider still checks the person and returns the result. The connection layer carries that result into your case queue, CRM and messages, and records what happened.
+
+### Does it work with Sumsub or Veriff?
+Those are examples of providers this kind of work connects to. What can be connected depends on the webhooks or API your account offers, which is checked on the free call before anything is quoted.
+
+### Can the automation approve or decline a customer?
+No. Your reviewer makes the decision and records it. The automation only routes the case, updates statuses, sends the messages your team has approved and keeps the record.
+
+### Is this compliance or legal advice?
+No. It is workflow software. Mike Automations does not give legal, compliance or financial advice; your own compliance team or advisers decide what your firm must do.
+
+### How long does it take to build?
+A single workflow like this typically goes live in 2-3 days once access to the provider and your systems is in place. The plan you get within 24 hours of the call states the date.
+
+## Hiring a developer for broker and prop firm back-office automation: what a fixed-price build looks like
+Source: https://mikeautomations.com/en/hire-a-developer-for-broker-and-prop-firm-back-office-automation/
+
+Hiring a developer to automate a broker's or prop firm's back office should give you a written scope with a fixed price, one workflow built on the systems you already use, a clear list of what is automated and what stays with your people, and a go-live date. At Mike Automations a single workflow costs $2,000, larger custom builds start from $5,000, and you pay once it is running and you are happy with it. Michael Gershman, a software engineer in Haifa, Israel, builds it.
+
+Brokers and prop firms usually know exactly which jobs eat their team's week: onboarding documents, status messages, payout requests, lead routing. The harder question is who to trust to build the automation. This page sets out what to expect from a fixed-price build, step by step, so you can judge any developer or consultant, including me, against the same list.
+
+### What you should get
+- A free first call to understand one process, not a pitch for a platform
+- A written plan within 24 hours: what gets built, what it connects to, the price and a plain definition of "working"
+- One workflow live in 2-3 days for a typical single workflow, on the tools you already use
+- A test run on real cases before anything is switched over
+- Payment once it is running and you are happy with it
+
+### What gets automated, and what does not
+| Automated | Stays with your people |
+| --- | --- |
+| Sending approved status messages and reminders | Whether a trader passed, failed or breached a rule |
+| Collecting identity documents, contracts and payment details | Whether a customer is accepted, declined or needs more checks |
+| Logging each payout request and showing its status | Approving and releasing every payout |
+| Routing new leads to the right desk | What is said to a prospect about markets or products |
+| Keeping one case history per customer | Compliance decisions and the wording of anything regulated |
+
+### Workflows brokers and prop firms ask about most
+- Prop firm evaluation stages, funded-account checks and support routing: [prop firm automation](https://mikeautomations.com/en/prop-firm-automation/)
+- Payout requests with a named reviewer and a second approver above a limit: [payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/)
+- Deposit and withdrawal status messages that cut support tickets: [deposit and withdrawal notifications](https://mikeautomations.com/en/deposit-withdrawal-status-notifications-brokers/)
+- New leads sent to the right sales desk quickly: [lead routing for sales desks](https://mikeautomations.com/en/lead-routing-sales-desks-brokers/)
+- Collecting KYC documents and chasing gaps: [KYC document collection](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/)
+
+### Questions to ask any developer before you hire
+1. What exactly will exist when you finish, and how will we both know it works?
+2. Is the price fixed, and what would change it?
+3. Which of our existing systems will it connect to, and have you checked that they allow it?
+4. Where does a person approve, and what can the automation never do on its own?
+5. Who can see what, and where does our customer data live?
+6. What happens if it breaks, and who is told?
+7. When do we pay?
+
+### Prices and timeline
+One workflow is [$2,000 one-off](https://mikeautomations.com/en/pricing/). Larger custom builds, such as connecting several systems with your own rules, start from $5,000. A $150 monthly plan covers monitoring and changes after go-live if you want it. The first step is always a free 15-minute call, and the written plan with the exact price follows within 24 hours.
+
+### What this page does not claim
+Mike Automations does not give financial, legal or compliance advice, makes no claims about trading results or about any firm's regulated status, and publishes no client names here. The automation never decides a result, an account status or a payout; your people do.
+
+### How to start
+Pick the one process that costs your team the most hours a week and [book a free 15-minute call](https://mikeautomations.com/en/book/). Bring a description of how it works today, even a rough one. If the process is not worth automating, I will say so on the call.
+
+### How much does it cost to hire a developer for back-office automation at a broker or prop firm?
+At Mike Automations one workflow costs $2,000 one-off, larger custom builds start from $5,000, and an optional monthly plan is $150. The exact price is fixed in a written plan within 24 hours of a free call.
+
+### How long does a build take?
+A single workflow typically goes live in 2-3 days once access to your systems is in place. Larger builds are scoped in the plan.
+
+### Will the automation approve payouts or decide account results?
+No. A person at your firm approves every payout and confirms every result. The automation sends, records and routes.
+
+### Do I need to change the systems I already use?
+Usually not. The build connects to your checkout, trading platform, CRM and help desk through the webhooks, APIs or exports they already offer, which is checked on the first call.
+
+### Do you give compliance or financial advice?
+No. It is workflow software. Compliance and legal questions belong to your own advisers.
 
 ## A payout approval queue for prop firms and brokers, with a person approving every payout
 Source: https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/
@@ -2036,7 +2166,7 @@ For FCA-regulated firms, the Consumer Duty's consumer support outcome (PRIN 2A.6
 Most firms already have a back office or CRM where requests are created, a payment provider or bank portal where money is sent, and a help desk. The queue reads new requests from the first, writes status back to it, and hands approved cases to finance in the format they already use. Customer messages can reuse the wording in [deposit and withdrawal status notifications](https://mikeautomations.com/en/deposit-withdrawal-status-notifications-brokers/). To check that what was approved matches what was actually paid, the free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two pasted lists, such as your approved payouts and your payment provider's export, and shows what is missing on either side or has a different amount.
 
 ### How Mike Automations builds it
-A [free 15-minute call](https://mikeautomations.com/call/) about where payout requests come in today and who approves them. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", for example "every request has an owner within 1 hour, every payout above the limit has two named approvers, and every case older than the time limit has alerted a manager". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
+A [free 15-minute call](https://mikeautomations.com/call/) about where payout requests come in today and who approves them. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every request has an owner within 1 hour, every payout above the limit has two named approvers, and every case older than the time limit has alerted a manager". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
 
 ### What is a payout approval queue?
 It's one list of every payout or withdrawal request, with checks attached, a named reviewer, time limits and a record of each decision. People approve; the queue makes sure nothing is missed or reviewed twice.
@@ -2110,7 +2240,7 @@ Sign off: [link]
 Payment companies usually have one or more processors or acquirers, a bank, a ledger or core platform, and a finance team working in spreadsheets or an accounting system. The report reads files from where they already land and writes results to a sheet, a dashboard or your ticketing tool, so nothing about how money moves changes. For approval of outgoing payments before they're sent, see the [payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/). For the wider set of back-office automations in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/). To estimate how many hours manual matching takes now, try the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/).
 
 ### How Mike Automations builds it
-A [free 15-minute call](https://mikeautomations.com/call/) about which files you reconcile today and where the leftovers end up. Within 48 hours you get a written plan with a fixed price and a clear definition of "working", tested on two sample exports you choose, for example "every reconciliation day the report arrives by 10am, every exception has an owner, and a missing file alerts a person within an hour". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds, such as several processors and currencies, start from $5,000.
+A [free 15-minute call](https://mikeautomations.com/call/) about which files you reconcile today and where the leftovers end up. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", tested on two sample exports you choose, for example "every reconciliation day the report arrives by 10am, every exception has an owner, and a missing file alerts a person within an hour". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds, such as several processors and currencies, start from $5,000.
 
 ### What is a settlement mismatch report?
 It's a daily comparison of a processor's or bank's settlement file with your own ledger, listing what's missing on either side, what's duplicated and where amounts differ, with an owner for each exception.
@@ -12602,6 +12732,9 @@ If you've bought or hired any new lifting kit since our last visit, reply with w
 5. After the visit, the reports go to the customer and the register gets the new due dates.
 6. Defects open a repair quote and a re-examination reminder. Questions go to you. If AI drafts a reply, a person reads and approves it before it's sent.
 
+### Official guidance
+The HSE's guidance on the Lifting Operations and Lifting Equipment Regulations covers thorough examination of lifting equipment. Read [HSE's LOLER page](https://www.hse.gov.uk/work-equipment-machinery/loler.htm) and ask your competent person which items and intervals apply to your equipment. The workflow only tracks the dates and sends the reminders; it does not decide what is required.
+
 ### What stays with you
 The examination, the report and every judgement in it, including any defect and the next due date. The workflow doesn't decide intervals or whether equipment is safe to use; your competent person does. It reminds customers on time and keeps the paperwork moving. For another test-and-record visit, see [fire extinguisher service reminders](https://mikeautomations.com/en/fire-extinguisher-service-reminders/). For hire firms, see [plant hire off-hire reminders](https://mikeautomations.com/en/plant-hire-off-hire-reminders/).
 
@@ -12666,6 +12799,9 @@ If you've added a lot of new equipment since our last visit, reply with roughly 
 4. If there's no reply, one more message goes out. After that the site lands on a short call list for the office.
 5. After the visit, the certificate and asset register go to the customer and the site gets its new retest date.
 6. Failed items open a repair or replacement quote. Questions go to you. If AI drafts a reply, a person reads and approves it before it's sent.
+
+### Official guidance
+The HSE says the law requires employers to maintain electrical equipment to prevent danger, but does not set how often it must be tested; employers should take a risk-based approach based on the equipment and where it is used. See [the HSE's PAT questions and answers](https://www.hse.gov.uk/electricity/faq-portable-appliance-testing.htm). Set each item's interval from that kind of assessment, and let the reminders follow it.
 
 ### What stays with you
 The testing, the pass or fail on each item and the advice on intervals. The workflow doesn't decide how often equipment is tested or whether it's safe to use; you and the customer do. It reminds customers on time and gets the paperwork to them. For a similar visit-and-certificate job, see [fire extinguisher service reminders](https://mikeautomations.com/en/fire-extinguisher-service-reminders/). For fixed wiring work, see [EICR remedial work follow-up](https://mikeautomations.com/en/eicr-remedial-work-follow-up-electricians/).
@@ -13731,6 +13867,9 @@ Thanks,
 4. Missing documents are chased every few days, and the owner is told when the client hasn't replied.
 5. Each morning the team sees every open notice sorted by response date, with the ones in the next 14 days at the top.
 6. When the response is sent, the proof is filed on the row and a follow-up date is set to check for the IRS reply.
+
+### Official guidance
+The IRS tells taxpayers to read a notice carefully, keep it for their records and, if it asks for a response, act by the due date; replying by that date also protects appeal rights. See [Understanding your IRS notice or letter](https://www.irs.gov/individuals/understanding-your-irs-notice-or-letter). That is why the tracker puts the response date on the row the day the notice is logged. What to reply, and whether to respond at all, is for your preparer or representative.
 
 ### What stays with you
 Reading each notice, deciding whether to agree, pay or dispute, preparing the response and every conversation about tax. The workflow tracks dates and documents; it isn't tax advice. Using client tax information in any tool needs the right care, so see [Section 7216 consent before automation or AI](https://mikeautomations.com/en/blog/section-7216-consent-before-automation-or-ai/). For returns that bounce back from e-file, see [e-file rejection follow-up](https://mikeautomations.com/en/e-file-rejection-client-follow-up/). If AI drafts a message, a person reads and approves it before it's sent.
@@ -32508,6 +32647,16 @@ Source: https://mikeautomations.com/he/business-automation-examples/ (2026-11-28
 Source: https://mikeautomations.com/he/business-automation-tools/ (2026-11-28)
 
 כלים לאוטומציה לעסק הם תוכנות שעושות לבד משימה חוזרת: להעביר פנייה מטופס לגיליון, לשלוח תזכורת, לרשום תור. אין כלי אחד שמתאים לכולם, ולכן בוחרים לפי המשימה: קודם בודקים מה כבר יש לכם בחינם, אחר כך כלי חיבור כמו Make או Zapier, ורק כשזה לא מספיק בונים משהו מותאם. הדף הזה עובר על כל שלב ואומר מתי הוא מספיק ומתי לא.
+
+### מעקב אחרי שיעור ניסיון בסטודיו: משיעור ראשון עד מנוי
+Source: https://mikeautomations.com/he/fitness-studio-intro-offer-follow-up/ (2026-12-02)
+
+מעקב אחרי שיעור ניסיון הוא סדרת ההודעות שסטודיו ליוגה, פילאטיס או כושר שולח למי שקנתה מבצע היכרות: ברוכה הבאה לפני השיעור הראשון, שאלה אחריו, דחיפה עדינה אם היא הפסיקה להירשם, והצעה ברורה של מנוי או כרטיסייה לפני שהמבצע נגמר. אותו תהליך יכול להזכיר למי שיש כרטיסייה לפני שהיא פגה. אדם מהסטודיו עונה לתשובות ומנהל כל שיחה על מחיר.
+
+### דיווח לקרנות ותורמים: לוח אחד, תזכורות וטיוטת דוח לעמותה קטנה
+Source: https://mikeautomations.com/he/grant-reporting-deadline-reminders/ (2026-12-02)
+
+דיווח לקרנות ותורמים הוא התאריכים שבהם הסכם המימון דורש מהעמותה לשלוח דוח התקדמות, דוח כספי ודוח סיום. עמותה קטנה יכולה להפוך את זה לאוטומטי: כל מענק ותאריכי הדיווח שלו בלוח אחד, תזכורת לאנשים הנכונים שבועות מראש, איסוף הנתונים והסיפורים שכל דוח צריך, וטיוטה שאדם בודק ושולח. את התאריכים קובע ההסכם עם כל גוף מממן, ולכן קוראים אותו בעיון.
 
 ### איסוף מסמכי KYC אוטומטי לפלטפורמות מסחר וברוקרים
 Source: https://mikeautomations.com/he/kyc-document-collection-trading-platforms/ (2026-11-30)
