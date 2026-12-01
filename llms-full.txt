@@ -22088,6 +22088,17 @@ Job [number], [case name]: attempt [n] on [date] at [time] at [address]. Result:
 ### Official guidance
 In England and Wales, Part 6 of the Civil Procedure Rules sets out who serves documents, personal service and the methods allowed. Read [CPR Part 6](https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06) for the rules; the workflow only tracks jobs and sends updates, and your instructing solicitor decides how a document must be served.
 
+### How a job moves from instructed to delivered
+One status at a time, with one person who moves it on.
+| Status | Who moves it | What the workflow does |
+| --- | --- | --- |
+| Instructed | Office | Logs the firm, the person to serve, the documents and any deadline the firm gave |
+| Assigned | Office | Gives the server the job sheet and the address details |
+| Attempt made | Server | Records the time, the place and the outcome, with a photo or note, and tells the firm if they want every attempt |
+| Served | Server | Sends the firm a confirmation and asks the server for the details needed for the affidavit |
+| Affidavit prepared | Office | Chases the signature and the return of the signed document |
+| Delivered | Office | Sends the signed affidavit to the firm and closes the job |
+
 ### What stays with you
 Accepting jobs, the serving itself, how many attempts to make, every affidavit and its contents, and anything the rules of your state or court require. The workflow sends your words and records what your servers report; it never marks a job as served on its own. If AI drafts a reply to a client question, a person approves it first.
 
@@ -22102,6 +22113,15 @@ You and the server who made the serve. The workflow only asks for the signed doc
 
 ### Can each law firm get updates in its own way?
 Yes. Some firms want every attempt, others only the final result; the setting is per client.
+
+### What should a process server tell the instructing firm after an attempt?
+The date and time, the address, what happened and whether another attempt is planned. Short and factual, the same day. Whether and how the document is served is decided by the firm's instructions and the rules; see the guidance above.
+
+### What does a process server need to record for an affidavit of service?
+Your firm decides this with the instructing solicitor. Typically it includes who served, what, on whom, when and where, and how the person was identified. The workflow asks the server for those details straight after the serve, while they are fresh.
+
+### How do you chase a signed affidavit?
+Send the signing request the same day, remind the signer on a set schedule and tell the office if it is still unsigned close to the firm's deadline. The office decides what to do next.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
