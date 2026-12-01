@@ -22120,6 +22120,9 @@ A short booking form saves repeat questions later. Ask for what you need to walk
 - Preferred walk times and days, and how long the walk should be
 - Whether the owner wants a message after every walk or only when something is different
 
+### Licensing and local rules
+In England, GOV.UK's statutory guidance on [dog day care licensing](https://www.gov.uk/government/publications/animal-activities-licensing-guidance-for-local-authorities/dog-day-care-licensing-statutory-guidance-for-local-authorities) lists businesses that look after dogs in the owner's home, such as dog sitters and dog walkers, among the activities that do not need a licence, while a business that looks after dogs in its own home is licensed under home boarding. Rules differ in Scotland, Wales and Northern Ireland, and councils and parks can set their own rules, so check with your local council.
+
 ### What stays with you
 Meeting new dogs and deciding who you take on, the walks themselves, group sizes, prices, insurance and anything your local licensing or rules require. The workflow sends your words and keeps your records; it never takes on a new client or changes a walk without you. If AI drafts a reply to an owner's question, a person approves it first.
 
