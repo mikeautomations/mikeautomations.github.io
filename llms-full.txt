@@ -21388,6 +21388,9 @@ Hi [first name], it's [site name]. Your storage rent for unit [number] was due o
 5. When an account reaches your own trigger date, the manager gets a flag. Formal notices are prepared and sent by you.
 6. If AI drafts a message, a person reads and approves it before it's sent.
 
+### Official guidance
+The government's guidance on [late commercial payments](https://www.gov.uk/late-commercial-payments-interest-debt-recovery) covers business-to-business debt. Your storage agreement, and the law for consumer customers, decide what you may charge and do about arrears, so take advice before putting any step in a reminder.
+
 ### What stays with you
 Your storage agreement, fees and any decision to waive them. Overlocking, denial of access, lien or sale steps and every formal notice, which depend on your agreement and your local law and should come from your lawyer. The workflow doesn't decide who to chase harder; it sends the friendly reminders and keeps the call list. For one-off invoices, see [invoice payment reminders](https://mikeautomations.com/en/invoice-payment-reminders/). For a gym-style failed card sequence, see [gym failed payment follow-up](https://mikeautomations.com/en/gym-failed-payment-follow-up/).
 
@@ -21448,6 +21451,9 @@ Any questions, just reply to this email. [Agent name], [agency]
 5. Signed reports and comments are filed with the tenancy, and anything unsigned by the deadline is flagged to the property manager.
 6. If AI drafts a message, a person reads and approves it before it's sent.
 
+### Official guidance
+For landlords and agents in England and Wales, [tenancy deposit protection](https://www.gov.uk/tenancy-deposit-protection) explains how deposits must be protected, which is why a dated inventory and check-out report matter. The workflow schedules and chases; it never decides a deposit claim.
+
 ### What stays with you
 The inventory itself, the condition notes and photos, and every decision about deductions and disputes. Your deposit scheme's rules and any advice you take. The workflow doesn't write or judge reports; it books, confirms, chases and files. For the deposit deadline after move-in, see [tenancy deposit protection reminders](https://mikeautomations.com/en/tenancy-deposit-protection-30-day-reminder/). For renewals, see [tenancy renewal reminders](https://mikeautomations.com/en/tenancy-renewal-reminders-letting-agents/).
 
@@ -21500,6 +21506,9 @@ Choose your own list. The rule of thumb: routine progress goes out automatically
 5. Each message is logged on the case, so anyone in the office can see what the client was told and when.
 6. If AI drafts a message, a person reads and approves it before it's sent.
 
+### Official guidance
+In England and Wales, the [Pre-Action Protocol for Personal Injury Claims](https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/prot_pic) sets the steps parties are expected to follow before court proceedings. The status messages here are for clients; the fee earner decides what each update says about the case.
+
 ### What stays with you
 Legal advice, case strategy, valuation and every conversation about an offer. The wording of your messages, and your firm's rules on what may be put in writing. Your professional duties, including keeping clients reasonably informed, stay with the attorney; the workflow only makes the routine updates harder to forget. For the start of the case, see [law firm client intake](https://mikeautomations.com/en/law-firm-client-intake/). For chasing providers, see [medical records request tracking](https://mikeautomations.com/en/medical-records-request-tracking-personal-injury/).
 
@@ -21550,6 +21559,9 @@ End of tenancy cleans run to tight dates: the tenant moves out, the clean happen
 4. When the job is marked done, the customer gets a completion note with your re-clean terms in plain words.
 5. A re-clean request is logged with its date and the check-out report, checked against your own window, and sent to you with the photos to decide.
 6. If AI drafts a message, a person reads and approves it before it's sent.
+
+### Official guidance
+For landlords and agents in England and Wales, [tenancy deposit protection](https://www.gov.uk/tenancy-deposit-protection) is the framework behind end-of-tenancy checks and deposit deductions. The cleaning firm's job is to document the clean; whether a deduction is fair is for the landlord or agent to decide.
 
 ### What stays with you
 Your prices, your checklist and your guarantee terms, including how long the re-clean window is and what it covers. Whether a re-clean request is accepted. Any deposit dispute between tenant and landlord, which isn't yours to settle. For the inventory clerk side, see [inventory check-in and check-out bookings](https://mikeautomations.com/en/inventory-check-in-and-check-out-bookings-letting-agents/). For cleaning companies in general, see [cleaning business automation](https://mikeautomations.com/en/cleaning-business-automation/).
@@ -21603,6 +21615,9 @@ Filling a shift at short notice means phoning down a list, sending texts from a 
 6. If nobody confirms by your cut-off, the coordinator gets an alert to phone round.
 7. If AI drafts a message, a person reads and approves it before it's sent.
 
+### Official guidance
+For care providers regulated in England, the CQC's [Regulation 18 guidance](https://www.cqc.org.uk/guidance-providers/regulations-enforcement/regulation-18-staffing) says providers must have enough suitably qualified, competent and experienced staff. Confirmed shifts help show cover, but who is assigned to a shift stays a decision for your manager.
+
 ### What stays with you
 Who is suitable for which client, pay rates and every compliance decision. The workflow only reads the expiry dates you keep; checking documents, references and clearances is your team's job. Your consent and opt-out process for texting workers. For onboarding paperwork, see [candidate compliance document chasing](https://mikeautomations.com/en/candidate-compliance-document-chasing/). For hours after the shift, see [recruitment timesheet chasing](https://mikeautomations.com/en/recruitment-timesheet-chasing/).
 
@@ -21653,6 +21668,9 @@ With ten clients, a month-end close lives in your head. With forty, it lives in 
 5. Once the reviewer approves, the reports go to the client from your template and the close is marked done.
 6. Every morning, one list shows each close, its stage and what it's waiting on.
 7. If AI drafts a question or an email, a person reads and approves it before it's sent.
+
+### Official guidance
+For UK VAT-registered clients, HMRC's [VAT record-keeping guidance](https://www.gov.uk/vat-record-keeping) sets out what records must be kept. That is the reason to chase missing invoices and statements before the close, not after it.
 
 ### What stays with you
 The bookkeeping itself: reconciliations, adjustments, categorisation decisions and the review. Your cut-off dates and what each client must send. The workflow handles the asking, the reminders and the status. For the question list, see [uncategorized transactions client questions](https://mikeautomations.com/en/uncategorized-transactions-client-questions/). For statements and receipts in general, see [bookkeeper document collection](https://mikeautomations.com/en/bookkeeper-document-collection/). To see what manual matching costs you each month, use the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/), and to find unmatched lines between a bank export and your ledger, try the free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/).
@@ -21832,6 +21850,9 @@ One path for every claim, with a named person at each step.
 | Approved or declined | Approver | Tells the employee, with a reason if declined |
 | Passed to payroll or accounts | Finance | Adds the claim to the list for the next payment run |
 | Paid | Finance | Marks it paid and closes it |
+
+### Official guidance
+In the UK, HMRC's pages on [expenses and benefits for employers](https://www.gov.uk/employer-reporting-expenses-benefits) explain what you may need to report or record. Your accountant sets how each type of claim is treated; the workflow just makes sure each claim arrives complete.
 
 ### What stays with you
 Your expenses policy, your limits, every approval and rejection, and every payment. Your accountant decides how claims are treated for tax and payroll. The workflow collects, checks for missing details, routes and reminds; it never approves or pays anything on its own. If AI reads a receipt to fill in the amount and date, a person checks it before the claim moves on.
@@ -22027,6 +22048,9 @@ Job [number], [case name]: attempt [n] on [date] at [time] at [address]. Result:
 - Completed serves waiting days for a signed affidavit
 - Invoices sent late or never chased
 - Law firms on the other side of this use similar logic for [court date reminders](https://mikeautomations.com/en/court-date-reminders-law-firms/)
+
+### Official guidance
+In England and Wales, Part 6 of the Civil Procedure Rules sets out who serves documents, personal service and the methods allowed. Read [CPR Part 6](https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06) for the rules; the workflow only tracks jobs and sends updates, and your instructing solicitor decides how a document must be served.
 
 ### What stays with you
 Accepting jobs, the serving itself, how many attempts to make, every affidavit and its contents, and anything the rules of your state or court require. The workflow sends your words and records what your servers report; it never marks a job as served on its own. If AI drafts a reply to a client question, a person approves it first.
@@ -22440,6 +22464,9 @@ Overdue: undertaking [ref] on [matter], owner [fee earner], was due [date] and h
 - A fee earner leaves and their open undertakings stay with no owner
 - Post-completion work on the same file runs on its own list; see [Land Registry requisition tracking](https://mikeautomations.com/en/land-registry-requisition-tracking-conveyancers/)
 
+### Official guidance
+The SRA's Code of Conduct says solicitors must perform all undertakings they give, within an agreed timescale or, if none was agreed, within a reasonable time. The register exists to make that provable: read the [SRA Code of Conduct](https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/) and your own firm's policy before setting due dates.
+
 ### What stays with you
 Whether to give an undertaking, its exact wording, any change to it, and when it is met. The workflow logs, reminds and reports; it never marks an undertaking done without the fee earner, and it never writes to the other side. If AI drafts a summary of open undertakings, a person checks and approves it before it goes anywhere. Your firm's own policy on who may give undertakings stays as it is.
 
@@ -22509,6 +22536,9 @@ Group the conditions by the stage they hold up, so the warning fires before the 
 | Before a later stage | Materials samples before work above slab level | Architect | Warns before that stage is booked |
 | Before occupation | A verification report or a landscaping scheme | Consultant or client | Lists it on the handover checklist |
 | Ongoing | Restrictions that apply during or after the works | Site manager or client | Keeps it on the tracker as a standing reminder |
+
+### Official guidance
+The government's planning practice guidance explains how planning conditions are meant to be used and how decision notices should list them. Read [Use of planning conditions on GOV.UK](https://www.gov.uk/guidance/use-of-planning-conditions) alongside your own decision notice, and check your council's pages for how it handles discharge applications.
 
 ### What stays with you
 Reading the conditions, deciding what will satisfy each one, every application to the council, and any talks with the planning officer. Fees and decision times vary by council, so check your council's pages. The workflow keeps the list, chases the people who owe documents and warns you; it never sends anything to the council by itself. If AI drafts a status summary, a person checks it before it goes to the client.
@@ -22584,6 +22614,9 @@ Hi [name], this is [company]. Before the crew starts at [address], please sign t
 - Owners call the office for updates because nobody sent one
 - Reports are ready but nobody sends them to the adjuster
 - Completion forms and invoices wait until the end of the month
+
+### Official guidance
+The industry's reference standard for professional water damage restoration is the IICRC's ANSI/IICRC S500. Which edition applies, and what it requires you to document, is for your firm and your insurers to confirm; see the [IICRC's S500 page](https://iicrc.org/s500/). The workflow only sends the messages and chases the paperwork around that work.
 
 ### What stays with you
 Your scope, your estimate, what the drying data shows, and every conversation about coverage or payment with the insurer. The workflow sends the messages and paperwork you've approved and chases signatures; it never changes a report, agrees a scope or talks to the insurer on your behalf. If AI drafts an update, a person checks and approves it before it's sent.
