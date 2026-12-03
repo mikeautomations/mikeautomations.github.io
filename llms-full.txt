@@ -1555,7 +1555,7 @@ No. Your compliance obligations stay with your firm and the people responsible f
 That depends on your firm's due diligence policy, the customer type and where you operate. The rules require you to identify and verify customers and, for companies, their beneficial owners. Your compliance officer sets the list, and the automation sends exactly that list.
 
 ### Can it work with our ID verification provider?
-Usually, yes. The flow can send applicants to the provider's check, pick up the result and add it to the case record next to the other documents. Which connection is possible depends on the provider.
+Usually, yes. How the provider's results reach your case queue and CRM is covered in [connecting your KYC provider to your back office](https://mikeautomations.com/en/connect-your-kyc-provider-to-your-back-office-trading-platforms/).
 
 ### How long do we keep the documents?
 In the UK, regulation 40 of the Money Laundering Regulations 2017 sets five years for customer due diligence records in most cases. Your compliance officer confirms the period for your firm, and the automation can flag records when they reach it.
@@ -1588,6 +1588,8 @@ Product operations are the trading, payments and account features your customers
 - [Prop firm automation](https://mikeautomations.com/en/prop-firm-automation/): login emails, stage results your team confirms, funded-account checks and payout tracking
 - [Payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/): every payout request with checks, a named reviewer, a second approver for large amounts and overdue alerts
 - [Daily settlement mismatch report](https://mikeautomations.com/en/settlement-mismatch-report-payment-companies/): match the processor file to your ledger and send every exception to an owner
+- [Chargeback evidence collection](https://mikeautomations.com/en/chargeback-evidence-collection-payment-companies/): every dispute as a case with its deadline and the right records attached, decided by a person
+- [Introducing broker commission reconciliation](https://mikeautomations.com/en/introducing-broker-commission-reconciliation/): partner commission matched to client activity and payments, with a statement for every partner
 
 ### Start with onboarding
 For most firms the biggest delay is between someone applying and their account being ready to review. Customer due diligence rules, such as regulation 28 of the UK Money Laundering Regulations 2017 and FinCEN's Customer Due Diligence rule in the US, mean you have to identify and verify customers and, for companies, their beneficial owners. Collecting those documents is repetitive work that automation handles well. Deciding whether they're good enough is not, and stays with your reviewer. The full flow is in [KYC document collection automation](https://mikeautomations.com/en/kyc-document-collection-trading-platforms/).
@@ -1621,7 +1623,7 @@ In the UK, the FCA is the anti-money laundering supervisor of cryptoasset busine
 A [free 15-minute call](https://mikeautomations.com/call/) about the workflow that costs your team the most time. Within 24 hours you get a written plan with a fixed price and a clear definition of "working". It's built on what you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/) for a single workflow (larger custom systems from $5,000), and you pay once it's running and you're happy with it. Not sure where to start? [Build your plan](https://mikeautomations.com/en/plan/) in two minutes, or read [how long business automation takes](https://mikeautomations.com/en/blog/how-long-does-business-automation-take/).
 
 ### Free tools for finance teams
-Two free tools that run in your browser and store nothing: the [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours spent matching accounts and chasing breaks, and the [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes replies for a missing deposit, a withdrawal under review and slow verification. Neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a sourced list of customer documents to collect. The free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two lists and shows what does not match. The free [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/) writes customer messages for a payment received, a failed payment, a refund and a payout. The free [payout approval checklist](https://mikeautomations.com/en/payout-approval-checklist-generator/) is a process template for approving a withdrawal request, with a who-checks column for each step. It leaves every decision and rule to your own policy.
+Two free tools that run in your browser and store nothing: the [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/) adds up the hours spent matching accounts and chasing breaks, and the [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes replies for a missing deposit, a withdrawal under review and slow verification. Neither gives legal or financial advice. The free [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a sourced list of customer documents to collect. The free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two lists and shows what does not match. The free [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/) writes customer messages for a payment received, a failed payment, a refund and a payout. The free [payout approval checklist](https://mikeautomations.com/en/payout-approval-checklist-generator/) is a process template for approving a withdrawal request, with a who-checks column for each step. It leaves every decision and rule to your own policy. The free [chargeback evidence checklist maker](https://mikeautomations.com/en/chargeback-evidence-checklist-maker/) lists the records to gather for each dispute reason.
 
 ### Which workflow should we automate first?
 Pick the one with the most manual volume, the most exceptions, and a source system that already exposes usable events or exports. For many firms that is document collection or status messages. A growing queue, the same data typed in twice and customers asking the same question are the signs it is ready.
@@ -1903,7 +1905,7 @@ Hi [first name], you can now continue setting up your [Exchange] account if you 
 Most exchanges already have an app back end, an identity verification provider and a support desk. The automation sits between them: it listens for step changes in your back end, starts the provider's check at the right moment, sends messages by email or in-app notification, and writes each step to a case record your support team can see. Nothing replaces your verification provider or your back office. If you already use a provider for identity checks (for example Sumsub or Veriff) or for screening and blockchain analytics (for example ComplyAdvantage or Chainalysis), the workflow is built around it: the provider checks the person or the wallet, and the automation handles the steps around that check, such as sending the right link, chasing a customer who stopped halfway, recording the result and routing the case to your reviewer (see [connecting your KYC provider to your back office](https://mikeautomations.com/en/connect-your-kyc-provider-to-your-back-office-trading-platforms/)). For the wider set of back-office automations in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/).
 
 ### How Mike Automations builds it
-A [free 15-minute call](https://mikeautomations.com/call/) about your current onboarding journey and where sign-ups drop out. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every sign-up gets the next step within a minute of finishing the last one, every failed check sends the approved reason, and every stalled case reaches a person within 2 days". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it.
+A [free 15-minute call](https://mikeautomations.com/en/book/) about your current onboarding journey and where sign-ups drop out. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every sign-up gets the next step within a minute of finishing the last one, every failed check sends the approved reason, and every stalled case reaches a person within 2 days". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it.
 
 ### Free tools for exchange support teams
 The free [support macro generator for exchanges, brokers and payment apps](https://mikeautomations.com/en/crypto-exchange-support-macro-generator/) writes ready replies for verification delays and document requests. The [KYC document checklist](https://mikeautomations.com/en/kyc-document-checklist-generator/) builds a printable list of identity and ownership documents with a source for each item. Neither gives legal or financial advice.
@@ -1915,7 +1917,7 @@ It's software that runs each new customer through your onboarding steps in order
 It can time the wait from the system clock, explain it to the customer, and invite them back with an equal choice to continue or leave when it ends. Your compliance team decides when the rule applies and approves the wording.
 
 ### Does it replace our identity verification provider?
-No. It starts the provider's check at the right moment, picks up the result and moves the case on. If the provider returns a failure, the customer gets your approved explanation and a next step.
+No. How the provider's results reach your case queue and CRM is covered in [connecting your KYC provider to your back office](https://mikeautomations.com/en/connect-your-kyc-provider-to-your-back-office-trading-platforms/).
 
 ### Does automation make our onboarding compliant?
 No. Compliance stays with your firm and the people responsible for it. Automation makes sure the steps your team defined happen in the right order, every time, with a record of when.
@@ -1982,7 +1984,7 @@ Most prop firms run a checkout, one or more trading platforms with a rule or ris
 - Payment once it is running and you are happy with it
 
 ### How Mike Automations builds it
-A [free 15-minute call](https://mikeautomations.com/call/) about your current evaluation flow and where traders open support tickets. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every purchase sends login details within 5 minutes, every confirmed stage result reaches the trader the same day, and every payout request shows its current status". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
+A [free 15-minute call](https://mikeautomations.com/en/book/) about your current evaluation flow and where traders open support tickets. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every purchase sends login details within 5 minutes, every confirmed stage result reaches the trader the same day, and every payout request shows its current status". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
 
 ### What is prop firm automation?
 It's software that handles the admin around evaluation and funded accounts: login emails, rule summaries, stage result messages after your team confirms them, document and contract collection, payout tracking and support routing. It doesn't trade and doesn't decide results.
@@ -2169,7 +2171,7 @@ For FCA-regulated firms, the Consumer Duty's consumer support outcome (PRIN 2A.6
 Most firms already have a back office or CRM where requests are created, a payment provider or bank portal where money is sent, and a help desk. The queue reads new requests from the first, writes status back to it, and hands approved cases to finance in the format they already use. Customer messages can reuse the wording in [deposit and withdrawal status notifications](https://mikeautomations.com/en/deposit-withdrawal-status-notifications-brokers/). To check that what was approved matches what was actually paid, the free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/) compares two pasted lists, such as your approved payouts and your payment provider's export, and shows what is missing on either side or has a different amount.
 
 ### How Mike Automations builds it
-A [free 15-minute call](https://mikeautomations.com/call/) about where payout requests come in today and who approves them. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every request has an owner within 1 hour, every payout above the limit has two named approvers, and every case older than the time limit has alerted a manager". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
+A [free 15-minute call](https://mikeautomations.com/en/book/) about where payout requests come in today and who approves them. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every request has an owner within 1 hour, every payout above the limit has two named approvers, and every case older than the time limit has alerted a manager". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
 
 ### What is a payout approval queue?
 It's one list of every payout or withdrawal request, with checks attached, a named reviewer, time limits and a record of each decision. People approve; the queue makes sure nothing is missed or reviewed twice.
@@ -2243,7 +2245,7 @@ Sign off: [link]
 Payment companies usually have one or more processors or acquirers, a bank, a ledger or core platform, and a finance team working in spreadsheets or an accounting system. The report reads files from where they already land and writes results to a sheet, a dashboard or your ticketing tool, so nothing about how money moves changes. For approval of outgoing payments before they're sent, see the [payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/). For the wider set of back-office automations in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/). To estimate how many hours manual matching takes now, try the free [reconciliation time and cost calculator](https://mikeautomations.com/en/reconciliation-time-calculator/).
 
 ### How Mike Automations builds it
-A [free 15-minute call](https://mikeautomations.com/call/) about which files you reconcile today and where the leftovers end up. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", tested on two sample exports you choose, for example "every reconciliation day the report arrives by 10am, every exception has an owner, and a missing file alerts a person within an hour". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds, such as several processors and currencies, start from $5,000.
+A [free 15-minute call](https://mikeautomations.com/en/book/) about which files you reconcile today and where the leftovers end up. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", tested on two sample exports you choose, for example "every reconciliation day the report arrives by 10am, every exception has an owner, and a missing file alerts a person within an hour". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds, such as several processors and currencies, start from $5,000.
 
 ### What is a settlement mismatch report?
 It's a daily comparison of a processor's or bank's settlement file with your own ledger, listing what's missing on either side, what's duplicated and where amounts differ, with an owner for each exception.
@@ -2259,6 +2261,149 @@ That's common. The flow cleans references by rules your team sets, such as remov
 
 ### Can we try it before building anything?
 Yes. Paste a day's settlement references and amounts and your ledger's into the free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/). It runs in your browser and stores nothing.
+
+## Chargeback evidence collection for payment companies and online merchants
+Source: https://mikeautomations.com/en/chargeback-evidence-collection-payment-companies/
+
+Chargeback evidence collection automation picks up every dispute notice from your processor, works out the response deadline, gathers the records your team needs for that dispute reason (order details, delivery or service proof, login and device history, customer messages, refund history), puts them in one case for a reviewer, and reminds people before the deadline. A person decides whether to respond or accept, and what to send. It doesn't promise to win disputes; it makes sure none are lost because the evidence wasn't found in time.
+
+Disputes are won or lost on paperwork and time. The records that matter are usually spread across the order system, the courier portal, the app's login logs and the support desk, and the deadline is short: processor documentation describes response windows of around 7 to 21 days depending on the card network, and a missed deadline usually means the dispute is lost. This page shows how to collect the right evidence for each dispute automatically, so your team spends its time deciding, not searching. To see what to gather for one dispute now, use the free [chargeback evidence checklist maker](https://mikeautomations.com/en/chargeback-evidence-checklist-maker/).
+
+### Where dispute handling goes wrong
+- Dispute notices arrive by email or in a processor dashboard nobody checks every day
+- The response deadline is worked out by hand, or not at all
+- Evidence sits in four systems and someone copies screenshots into a document
+- The same type of dispute gets a different response depending on who handles it
+- Disputes that can't be won still take hours before someone decides to accept them
+- Nobody tracks which reasons and products cause most disputes, so the same ones keep coming
+
+### The automated flow, step by step
+1. Each new dispute from your processor (by webhook, report or notification email) creates one case with the transaction, amount, reason code and the response deadline your processor gives.
+2. The flow looks up the matching records using your rules for that reason: the order and what was bought, delivery tracking or proof the service was used, the customer's account, login, device and IP history, previous orders, refunds and support messages.
+3. Everything is attached to the case in a set order, with a short summary at the top, so a reviewer can read it in minutes.
+4. A reviewer decides: respond, accept, or ask for more. Above an amount you set, a second person checks the response before it goes.
+5. Reminders go out before the deadline, and a manager is alerted for any case still open close to it.
+6. The outcome is recorded when the processor reports it, so you can see disputes by reason, product and result each month.
+
+### Evidence for card-not-present fraud claims
+One example of why the right records matter: in its March 2023 merchant FAQs, Visa describes its Compelling Evidence 3.0 update for card-absent fraud disputes (condition 10.4). Where the cardholder says they didn't make a purchase, the merchant can point to two earlier undisputed transactions from 120 to 365 days before the dispute, where at least two details match the disputed one, such as the customer account or login ID, delivery address, device ID or fingerprint, or IP address, and at least one of those is the device or IP. That evidence only helps if your systems kept those details and someone can find them in time. Your acquirer or processor confirms what applies to your disputes and how evidence is submitted.
+
+### An evidence checklist you can copy
+Per dispute reason (your team and your processor set the final list):
+```
+Fraud, card not present:
+- Order details, customer account and login ID
+- Device ID or fingerprint and IP address for this order
+- Earlier undisputed orders from the same customer with matching details
+
+Item or service not received:
+- Delivery tracking and proof of delivery, or proof the service was used
+- Messages with the customer about delivery
+
+Not as described or cancelled:
+- What the customer saw before buying (listing, terms, cancellation policy)
+- Cancellation or refund requests and your replies
+- Any refund already issued
+
+Always: response deadline, reviewer, decision and reason.
+```
+
+### What stays with your team
+- Every decision to respond or accept, and the wording of each response
+- Which records count as evidence for each reason
+- Anything sent to the processor or card network
+- Refunds, account blocks and anything that looks like organised fraud
+- Handling customer data in line with your privacy policy
+
+### How it connects to the systems you have
+Most payment companies and online merchants already have a processor dashboard, an order or transaction system, a delivery or fulfilment tool and a help desk. The flow reads from each of them and writes the case to a sheet, your ticketing tool or a shared folder, so nothing about how payments run changes. Refund and payment messages to customers can follow the [payment alert template maker](https://mikeautomations.com/en/payment-alert-template-maker/). For checking that the day's settlement matches your ledger, including disputed amounts taken back, see the [daily settlement mismatch report](https://mikeautomations.com/en/settlement-mismatch-report-payment-companies/). For the wider set of back-office automations in this sector, see [automation for trading platforms](https://mikeautomations.com/en/automations-for-trading-platforms/).
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.com/en/book/) about how disputes reach you today and where the evidence lives. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", for example "every dispute has a case within an hour of the notice, every case has its evidence attached and a reviewer, and no case reaches its deadline without a decision". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds start from $5,000.
+
+### What is chargeback evidence collection automation?
+It's a flow that turns every dispute notice into a case with its deadline, gathers the records your team needs for that dispute reason, and reminds people before the deadline. A person decides what to send.
+
+### Will it win more disputes?
+It can't promise that. Outcomes depend on the evidence you have and the card network's rules. What it does is make sure no dispute is lost because the evidence wasn't found or the deadline was missed.
+
+### Does it send responses to the processor on its own?
+No. It prepares the case and the evidence. A reviewer approves each response, and above an amount you set a second person checks it.
+
+### Which processors does it work with?
+Any that can send dispute notices by webhook, report, API or email. The free call is where we check what your processor provides.
+
+### How long do we have to respond to a dispute?
+It depends on the card network and your processor. Processor documentation describes windows of around 7 to 21 days. The flow uses the deadline your processor gives for each case.
+
+## Introducing broker commission reconciliation, from client activity to partner statement
+Source: https://mikeautomations.com/en/introducing-broker-commission-reconciliation/
+
+Introducing broker commission reconciliation automation takes your platform's client activity export, applies each partner's agreed commission plan, and matches the result against what your back office calculated and what was actually paid. It lists every difference (a client tagged to the wrong partner, a missing account, a rate that doesn't match the agreement, a payment that wasn't made or was made twice), sends each one to a reviewer, and produces a clear statement for every partner. A person approves every payment.
+
+Partner commission is one of the most common sources of disputes between brokers and their introducing brokers and affiliates. The numbers come from several places: the trading platform, the CRM that knows which partner brought which client, the agreement that sets the rate, and the payment records. When they're matched by hand in a spreadsheet each month, mistakes go unnoticed until a partner finds them first. This page shows how to run that check automatically and hand your team a short list of differences instead of a full rebuild.
+
+### What an introducing broker is, and why the rules sit with you
+In the US, the National Futures Association describes an introducing broker as an individual or organisation that solicits or accepts orders for futures, commodity options, retail off-exchange forex or swaps, but does not accept money or other assets from customers to support those orders. Many brokers also work with affiliates and partners under other names. In the UK, the FCA Handbook has rules on fees and commissions paid and received by investment firms (for example COBS 2.3A). Whether and how your firm can pay partners, and what you must tell clients, is for your compliance team. The automation only checks that what you agreed to pay is what you calculated and what you actually paid.
+
+### Where commission matching goes wrong
+- Clients are tagged to the wrong partner, or to no partner, in the CRM
+- A partner's rate changed but the old rate is still in the spreadsheet
+- Accounts opened through sub-partners are counted twice or not at all
+- Payments are made from a different list than the one that was checked
+- Partners send their own numbers and nobody can explain the difference quickly
+- The month-end check depends on one person and a very large spreadsheet
+
+### The automated check, step by step
+1. At the end of each period, the flow collects the client activity export from your platform, the partner tags from your CRM and the agreed plan for each partner from one table your team keeps.
+2. It calculates expected commission per client and per partner using those plans, and compares it with your back office's figure and with what was paid.
+3. Differences are listed by type: client with no partner or two partners, missing accounts, rate differences, unpaid amounts, duplicate payments. Each one shows both sides.
+4. Each difference goes to a reviewer with a due date. The reviewer corrects the source, accepts the difference with a reason, or escalates it.
+5. Once the differences are cleared, each partner gets a statement showing clients, activity, rate and amount, and the payment list goes to finance for approval.
+6. Every period, check and decision is saved, so a partner's question about any month can be answered from the record.
+
+### What a partner statement can show
+Partner statement (your team sets the fields and approves the format):
+```
+Partner: [name]  Period: [month]
+Agreement: [plan name], effective [date]
+
+Clients this period: [n] ([n] new)
+Activity basis: [as defined in the agreement]
+Commission calculated: [amount]
+Adjustments: [amount] ([reason])
+Amount to be paid: [amount], expected [date]
+
+Questions about this statement: [contact] by [date].
+```
+
+### What stays with your team
+- Partner agreements, rates and every change to them
+- Whether a partner can be paid at all, and what clients are told
+- Every correction to client tags or amounts
+- Approving every payment and releasing the money
+- Disputes with partners and anything that looks like abuse
+
+### How it connects to the systems you have
+Brokers usually have a trading platform with an activity or commission report, a CRM that records which partner introduced which client, and a payment system or bank portal. The check reads exports from each of them and writes results to a sheet or your back office, so nothing about how partners are paid changes. To try the matching on one month's data first, paste your expected and paid commission lists into the free [reconciliation mismatch finder](https://mikeautomations.com/en/reconciliation-mismatch-finder/). For tagging new clients to the right partner and salesperson in the first place, see [broker CRM automation and lead routing](https://mikeautomations.com/en/lead-routing-sales-desks-brokers/). For approving payments before they're sent, see the [payout approval queue](https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/).
+
+### How Mike Automations builds it
+A [free 15-minute call](https://mikeautomations.com/en/book/) about how partner commission is calculated and checked today. Within 24 hours you get a written plan with a fixed price and a clear definition of "working", tested on one past month you choose, for example "every client is tagged to one partner or flagged, every difference over the threshold reaches a reviewer, and every partner gets a statement before payment". It's built on the systems you already use, goes live in 2-3 days, costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), and you pay once it's running and you're happy with it. Larger custom builds, such as multi-level partner plans across several platforms, start from $5,000.
+
+### What is introducing broker commission reconciliation?
+It's checking that the commission you calculate for each partner matches their agreement, the client activity behind it and what you actually paid, then sorting out every difference before payment.
+
+### Does it decide what commission we can pay?
+No. Whether and how you can pay partners is for your compliance team. The automation only applies the plans your team set and shows where the numbers don't agree.
+
+### Does it pay partners automatically?
+No. It prepares statements and a payment list. Your team approves every payment and releases the money.
+
+### Can it handle sub-partners and tiered plans?
+Usually, yes, as long as the plan can be written as rules and the CRM records who introduced whom. Very complex plans may be a larger custom build.
+
+### Can partners see their own statements?
+They can get them by email or through a link, once your team has approved the period. Whether to give partners live access is your choice.
 
 ## Subcontractor COI tracking for general contractors, without the spreadsheet
 Source: https://mikeautomations.com/en/subcontractor-coi-tracking/
@@ -5294,6 +5439,7 @@ A HubSpot automation consultant is who people look for when HubSpot holds their 
 - Sending reminders before a call or visit booked through HubSpot's meeting page.
 - Keeping HubSpot and your invoicing tool in step: a won deal creates the invoice in Xero or QuickBooks, and paid or overdue status comes back to the contact. The [payment reminders guide](https://mikeautomations.com/en/invoice-payment-reminders/) covers the chasing side.
 - Cleaning up duplicate contacts and deciding which tool is the master record for each field.
+- Recording which partner or introducer brought each contact, so commission can be checked at month end, as in [introducing broker commission reconciliation](https://mikeautomations.com/en/introducing-broker-commission-reconciliation/).
 - Onboarding a new customer once a deal is won: welcome email, forms to fill in, a checklist of documents.
 - AI drafting replies to enquiries for a person to approve before anything is sent. See [AI agents for small business](https://mikeautomations.com/en/ai-agent-for-small-business/) for what that looks like done safely.
 
@@ -5548,6 +5694,7 @@ An Airtable consultant for small business is usually who you look for when a bas
 - Forms that feed the right table: enquiries, job requests or onboarding details landing as proper records, with attachments.
 - Interfaces and views per person: the office sees every open job, a field worker sees only today's list on their phone.
 - Built-in automations: an email when a record reaches a stage, a reminder when a quote has had no reply, a task when a form arrives.
+- Case queues with owners and deadlines, for example one record per payment dispute in [chargeback evidence collection](https://mikeautomations.com/en/chargeback-evidence-collection-payment-companies/), or partner, rate and payment tables in [introducing broker commission reconciliation](https://mikeautomations.com/en/introducing-broker-commission-reconciliation/).
 - Connecting Airtable to other tools: Gmail or Outlook, your accounting software, a booking app or e-signatures, through Zapier, Make, n8n or Airtable's API. Our comparison of [Zapier, Make and n8n](https://mikeautomations.com/en/blog/zapier-vs-make-vs-n8n/) explains the options.
 - Fixing a base that has outgrown itself: too many fields, broken lookups, automations nobody understands or that use up the monthly allowance.
 - Adding AI with a person in charge: drafting replies or summarising notes for someone to approve before anything is sent. See [AI agents for small business](https://mikeautomations.com/en/ai-agent-for-small-business/).
@@ -5999,6 +6146,7 @@ Searching for a Zapier expert or a Zapier consultant for your small business usu
 - [Invoice payment reminders](https://mikeautomations.com/en/invoice-payment-reminders/) that read due dates from Xero, QuickBooks or a spreadsheet.
 - Bookings: a booking app creates a calendar event, a confirmation and a reminder the day before.
 - Filing and summaries: attachments saved to the right client folder, and a weekly list of new leads and unpaid invoices.
+- Finance back-office flows where a person makes every decision, such as [chargeback evidence collection](https://mikeautomations.com/en/chargeback-evidence-collection-payment-companies/) for payment disputes or [introducing broker commission reconciliation](https://mikeautomations.com/en/introducing-broker-commission-reconciliation/) for partner payouts.
 - AI steps that draft a reply or pull details out of an email, with a person approving before anything is sent. More on that in [AI agents for small business](https://mikeautomations.com/en/ai-agent-for-small-business/).
 - Fixing Zaps that error, run twice or stopped running, and tidying an account nobody fully understands any more.
 - Cutting task use: rebuilding Zaps so filters run early and fewer steps run on records that don't need them.
@@ -32695,4 +32843,14 @@ Source: https://mikeautomations.com/he/payout-approval-queue-prop-firms-brokers/
 Source: https://mikeautomations.com/he/settlement-mismatch-report-payment-companies/ (2026-12-01)
 
 דוח פערי סליקה יומי לוקח את קובץ הסליקה של חברת הסליקה או של הבנק ואת הייצוא מהמערכת הפנימית שלכם, משווה אותם לפי אסמכתא וסכום, ומפרט מה לא תואם: פריטים שמופיעים בסליקה ולא אצלכם, פריטים אצלכם שלא בסליקה, כפילויות והפרשי סכום. כל חריגה עוברת לאחראי בשם עם מועד, והיום נסגר כשלכל פריט יש בעלים. הדוח מראה הבדלים. הצוות שלכם מחליט מה גרם להם ומה עושים.
+
+### אוטומציה לקליטת לקוחות בבורסת קריפטו, מהרשמה ועד הפקדה ראשונה
+Source: https://mikeautomations.com/he/crypto-exchange-customer-onboarding-automation/ (2026-12-01)
+
+אוטומציה לקליטת לקוחות בבורסת קריפטו מעבירה כל נרשם חדש בשלבי הקליטה שלכם לפי הסדר הנכון: אימות מייל, אימות זהות, השאלות שצוות הציות קבע, תקופת המתנה אם נדרשת, והוראות הפקדה. היא מספרת ללקוח מה קורה בכל שלב, מזכירה למי שעצר באמצע ורושמת כל שלב עם שעה. צוות הציות שלכם קובע את הכללים ומחליט על כל פתיחת חשבון.
+
+### איסוף מסמכים לקליטת סוחרים: תיקים שלמים, פחות הלוך ושוב
+Source: https://mikeautomations.com/he/merchant-onboarding-document-collection-payment-providers/ (2026-12-01)
+
+תהליך קליטת סוחרים לחברת סליקה, לסוכן מסופים או למפיץ שירותי תשלום שולח לכל מבקש את רשימת המסמכים לפי סוג העסק שלו, רושם מה הגיע, מזכיר מה חסר, מסמן פרטים שלא מתאימים (שם העסק, כתובת, בעל העסק) כדי שאדם יבדוק, ומעביר את התיק לחיתום רק כשהוא שלם. החיתום וכל החלטת אישור נשארים אצל הצוות שלכם.
 

@@ -20,6 +20,8 @@ https://mikeautomations.com/en/connect-your-kyc-provider-to-your-back-office-tra
 https://mikeautomations.com/en/hire-a-developer-for-broker-and-prop-firm-back-office-automation/
 https://mikeautomations.com/en/payout-approval-queue-prop-firms-brokers/
 https://mikeautomations.com/en/settlement-mismatch-report-payment-companies/
+https://mikeautomations.com/en/chargeback-evidence-collection-payment-companies/
+https://mikeautomations.com/en/introducing-broker-commission-reconciliation/
 https://mikeautomations.com/en/subcontractor-coi-tracking/
 https://mikeautomations.com/en/letting-agent-maintenance-requests/
 https://mikeautomations.com/en/law-firm-client-intake/
@@ -352,6 +354,7 @@ https://mikeautomations.com/en/uk-vat-calculator/
 https://mikeautomations.com/en/late-payment-interest-calculator/
 https://mikeautomations.com/en/kyc-document-checklist-generator/
 https://mikeautomations.com/en/payout-approval-checklist-generator/
+https://mikeautomations.com/en/chargeback-evidence-checklist-maker/
 https://mikeautomations.com/en/reconciliation-mismatch-finder/
 https://mikeautomations.com/en/reconciliation-time-calculator/
 https://mikeautomations.com/en/admin-time-calculator/
@@ -586,6 +589,8 @@ https://mikeautomations.com/he/deposit-withdrawal-status-notifications-brokers/
 https://mikeautomations.com/he/prop-firm-automation/
 https://mikeautomations.com/he/payout-approval-queue-prop-firms-brokers/
 https://mikeautomations.com/he/settlement-mismatch-report-payment-companies/
+https://mikeautomations.com/he/crypto-exchange-customer-onboarding-automation/
+https://mikeautomations.com/he/merchant-onboarding-document-collection-payment-providers/
 https://mikeautomations.com/he/guides/
 https://mikeautomations.com/he/about/
 https://mikeautomations.com/he/contact/
@@ -605,6 +610,7 @@ https://mikeautomations.com/he/auto-reply-messages/
 https://mikeautomations.com/he/email-signature-generator/
 https://mikeautomations.com/he/kyc-document-checklist/
 https://mikeautomations.com/he/payout-approval-checklist/
+https://mikeautomations.com/he/chargeback-evidence-checklist/
 https://mikeautomations.com/he/reconciliation-mismatch-finder/
 https://mikeautomations.com/he/reconciliation-time-calculator/
 https://mikeautomations.com/he/admin-time-calculator/
