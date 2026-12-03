@@ -2,7 +2,7 @@
 
 > Business automation for businesses of every size: enquiry replies, reminders, follow-ups and document chasing. Live in 2-3 days, pay once you're happy.
 
-Updated: 2026-12-02. Facts summary: https://mikeautomations.com/llms.txt
+Updated: 2026-12-03. Facts summary: https://mikeautomations.com/llms.txt
 
 ## Home: Mike Automations
 Source: https://mikeautomations.com/en/
@@ -1421,6 +1421,16 @@ A busy Saturday can mean five open homes and dozens of names on paper sign-in sh
 5. Anyone who doesn't reply gets one reminder two days later, then nothing until there's news on the property, such as a price change or an auction date, and only if they asked for updates.
 6. Every Monday, the vendor gets a short report: how many groups came through, what buyers said, and how many want to talk. You check and send it.
 
+### What each reply does next
+One answer, one next step, so nothing depends on memory on a Monday morning.
+| Reply or silence | What happens | Who acts |
+| --- | --- | --- |
+| 1 (interested) | Goes to you as a call to make that day | Agent |
+| 2 (similar homes) | Added to similar listings, only if they ticked the box for other listings | Workflow, within the consent given |
+| 3 (not for us) | One thank-you, then no more messages about this property | Workflow |
+| No reply | One reminder two days later, then nothing until real news and only if they asked for updates | Workflow |
+| STOP or unsubscribe | Removed from every list and the date recorded | Workflow, then you check |
+
 ### Messages you can copy
 Three messages (edit the wording; you approve each one before it goes live):
 ```
@@ -1460,6 +1470,15 @@ The same day, while the buyer still remembers the home. An hour after closing wo
 
 ### Is an open home sign-in consent to send marketing?
 Not on its own. Signing in tells you who came through. To send other listings or ongoing updates, ask with an unticked box on the form and keep the answer. Australian and New Zealand rules both put the onus on the sender to prove consent.
+
+### What should an open home sign-in form ask for?
+Name, mobile and email, plus two unticked boxes: one for updates on this property and one for other listings. Keep it short so a queue at the door doesn't build up. Anything else can wait for a conversation.
+
+### How many follow-up messages is too many after an open home?
+Keep to the thank-you, one reminder and then only real news the buyer asked for. The consent rules decide who you may message, not how often, so let what the buyer said guide the number.
+
+### Can I use the same follow-up for AU and NZ?
+The flow can be the same. The rules differ a little, so check the Australian and New Zealand sections above and keep your consent records for each buyer.
 
 ### Do I need an unsubscribe in every text?
 In every commercial message, yes, under both the Australian Spam Act and the New Zealand Act, and you must act on it within 5 working days. In practice it's simplest to add "Reply STOP to unsubscribe" to every automatic message.
@@ -11342,6 +11361,15 @@ There is no letter to wait for: you send the client a link. GOV.UK says the link
 ### Can the workflow enter the code in HMRC for us?
 No. A person at your practice always signs in and enters the code. The workflow handles the messages, the day count and the list of who to call.
 
+### What do we need from the client before we can ask for the code?
+The client's details as they appear on their HMRC record and a way to reach them. The workflow logs when the request went out, so you can see who has not yet replied.
+
+### How often should we chase a client who hasn't sent the code?
+Use a short, fixed schedule: a first message on day 0, a reminder a few days later and a final note before the code expires. The chasing schedule above is a starting point to adapt.
+
+### What if the client says they can't find the code?
+Send them back to the steps on GOV.UK and offer a quick call. The workflow flags the client for someone at your practice to ring, so the matter does not sit unseen.
+
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
@@ -12835,6 +12863,15 @@ Only what a negotiator approves. The weekly summary is a draft until someone at 
 
 ### Does it work with our agency software?
 Often, if it allows a connection or sends viewing confirmations by email. If not, viewings can be picked up from a shared diary.
+
+### How soon after a viewing should an agent ask for feedback?
+The same evening works best, while the buyer still remembers the property. A second nudge a day or two later catches the people who were busy. After that, leave it and move on.
+
+### What questions should a viewing feedback text ask?
+Keep it to one or two: whether they would like a second viewing, and one line on what stood out. Numbered answers are quick to send and easy to file by property.
+
+### How do you give the vendor feedback without upsetting them?
+Send a short weekly summary that the negotiator has read and approved: how many viewings, the common themes and what the agent suggests next. Raw buyer comments only go through if a negotiator approves them.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
@@ -17179,6 +17216,15 @@ It checks that the required columns and dates are present and that terminated em
 ### Is census data sent by email?
 No. Sponsors upload to your secure folder or portal through a link. Messages only say what is missing and never include the data.
 
+### What should a census request to a plan sponsor include?
+The plan name and year, the exact columns you need, the date you need the file by and one secure place to upload it. Add a short example so the sponsor sends it in the right shape the first time.
+
+### How do you chase a sponsor who hasn't sent the census?
+Send a reminder on a fixed schedule, tell the sponsor how many days remain before your internal deadline and flag the plan to a named person at your firm if it is still missing. The workflow keeps a dated record of each chase.
+
+### Can the same workflow handle many plans at once?
+Yes. Each plan has its own row, due date and status, and the overdue list shows only the plans that need attention. How you prioritise them stays with your team.
+
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
 
@@ -21350,6 +21396,15 @@ No. They get messages by text or WhatsApp and fill in the checklist from a link 
 
 ### Does it handle cleaner pay?
 It can keep a count of changeovers per cleaner for you to check. Paying them stays with you.
+
+### What should a holiday let changeover checklist include?
+The same room-by-room list every time, with a photo for any damage or missing item, a check that linen and supplies are restocked, and a final photo of the ready property. Add what you would want to see before the next guest arrives.
+
+### How do I stop double-booked changeovers?
+Pull every booking site into one calendar, then schedule each cleaning slot from the gap between checkout and the next check-in. When a booking changes, the cleaner's message updates with it.
+
+### What do I do when a guest checks out late?
+Tell the cleaner straight away with the new time, and decide in advance when a late checkout moves the clean or needs a charge. The workflow sends the message; the decision stays with you.
 
 ### How much does it cost?
 Workflow automation is a fixed $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Optional support is $150 a month.
@@ -27017,6 +27072,7 @@ A good W-9 request email template asks for the form before the first payment, ex
 This W-9 request email template comes in three parts: the first request, a reminder, and a policy line that makes the W-9 a condition of getting paid. Copy them, change the parts in [brackets], and send them before the first payment, not in January.
 To check which payees will need a 1099-NEC or 1099-MISC for 2026 payments under the new $2,000 threshold, try our free [1099 checker](https://mikeautomations.com/en/1099-checker/).
 If you're a [bookkeeper or CPA](https://mikeautomations.com/en/bookkeepers/), you can send these on your client's behalf, or hand them to the person at the client who sets up vendors. Either way, the goal is the same: a signed W-9 on file for every vendor before [1099 season](https://mikeautomations.com/en/blog/1099-season-checklist-bookkeepers/) starts.
+If you would rather have the W-9 chase run on its own, [book a free 15-minute call](https://mikeautomations.com/en/book/) and we will map it to your vendor setup.
 
 ### When to request a W-9
 The best moment is before the first payment, when the vendor still wants something from you. The IRS backup withholding page says that when someone begins to receive payments reportable on Form 1099, they must give the payer their taxpayer identification number (TIN) in writing and certify that it's correct, and that the payer may give them Form W-9 to do it. After the job is paid, a W-9 request is just one more email to ignore.
@@ -27097,6 +27153,15 @@ Three emails only work if someone knows who's still missing. One row per vendor,
 ### How Mike Automations would set this up
 The W-9 chase is a good first workflow for a bookkeeping practice. When a new vendor is added in QuickBooks or Xero, the vendor gets Email 1 with a secure form link. If nothing comes back in a week, the reminder goes out. The signed W-9 is saved to the vendor's folder in Google Drive or Dropbox, and your tracker updates itself. You approve the wording once, and you still decide who needs a 1099. If QuickBooks sits at the centre of your practice, see [what QuickBooks automation help covers](https://mikeautomations.com/en/quickbooks-online-automation-services/).
 We start with a [free 15-minute call](https://mikeautomations.com/call/) about how vendors are set up today. Within 24 hours you get a written plan with a fixed price. It's built on the tools you already use, it's live in 2-3 days, and it costs [$2,000 one-off](https://mikeautomations.com/en/pricing/), paid once it's running and you're happy with it.
+
+### Do I send a completed W-9 to the IRS?
+No. The form itself says to give it to the requester and not send it to the IRS. You keep it on file with the vendor record, and the details are used when you prepare any 1099.
+
+### Should I ask a foreign vendor for a W-9?
+No. Form W-9 is for U.S. persons. Foreign vendors use a Form W-8 instead, so check who you are paying before you send this template.
+
+### Where should vendors send the completed W-9?
+Give one secure way to return it, such as a client portal or an upload link, rather than a plain email reply. It holds a taxpayer identification number, so keep it out of ordinary inboxes.
 
 ### When should I send a W-9 request?
 Before the first payment, ideally when the vendor is set up. The IRS says a person who begins to receive payments reportable on Form 1099 must give the payer their TIN in writing, and a vendor who is waiting to be paid is far more likely to send it.
