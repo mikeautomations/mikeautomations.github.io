@@ -7144,7 +7144,7 @@ Workflow automation is a fixed $2,000, paid once it's running and you're happy w
 ## Real estate lead follow-up automation for agents: fast replies, showings and long-term nurture
 Source: https://mikeautomations.com/en/real-estate-agent-lead-follow-up/
 
-Real estate lead follow-up automation is a workflow that catches every buyer or seller inquiry from portals, your website and missed calls, sends a personal first reply within minutes, offers showing times, and keeps in touch with people who aren't ready to move yet. The agent still has every real conversation; the workflow makes sure no lead waits and no lead is forgotten. In the US, texts and calls must follow the FCC's TCPA rules, and in Australia, emails and texts must follow the Spam Act 2003.
+Real estate automated follow-ups should stop the moment a lead replies, books a showing or opts out, and the workflow is built that way. Real estate lead follow-up automation is a workflow that catches every buyer or seller inquiry from portals, your website and missed calls, sends a personal first reply within minutes, offers showing times, and keeps in touch with people who aren't ready to move yet. The agent still has every real conversation; the workflow makes sure no lead waits and no lead is forgotten. In the US, texts and calls must follow the FCC's TCPA rules, and in Australia, emails and texts must follow the Spam Act 2003.
 
 Real estate lead follow-up automation fixes the part of the job that slips first when you're busy: answering new inquiries. Leads arrive from property portals, your website, open house sign-in sheets, social ads and missed calls, often while you're in a showing or at a closing. By the evening, a lead that came in at 11 AM has heard nothing, and they've already asked another agent the same question. This page sets out a follow-up schedule you can copy, a first-reply message, how showing bookings can run on their own, and the US and Australian messaging rules to check before any of it goes live.
 
@@ -7252,7 +7252,7 @@ Workflow automation is a fixed $2,000, paid once it's running and you're happy w
 ## Personal trainer client check-ins, bookings and package renewals
 Source: https://mikeautomations.com/en/personal-trainer-client-check-ins/
 
-Personal trainer client check-ins are short, regular questions a trainer sends each client between sessions, usually weekly, about training, sleep, food, energy and anything that hurt, sometimes with progress photos. An automated check-in workflow sends the form on the same day each week, chases anyone who hasn't replied, puts the answers in one place for the trainer to read, and reminds clients before their session package runs out. The trainer still reads every answer and gives every piece of advice.
+You can automate client check-ins for personal training with a short weekly form. Personal trainer client check-ins are short, regular questions a trainer sends each client between sessions, usually weekly, about training, sleep, food, energy and anything that hurt, sometimes with progress photos. An automated check-in workflow sends the form on the same day each week, chases anyone who hasn't replied, puts the answers in one place for the trainer to read, and reminds clients before their session package runs out. The trainer still reads every answer and gives every piece of advice.
 
 Personal trainer client check-ins are what keep a client going between sessions, and they're the first thing to slip when you're busy. You mean to message everyone on Sunday, you get through half, and the rest hear nothing until they turn up. Package renewals go the same way: the client uses their last session, nobody mentions it, and a month later they've drifted off. Below: a check-in form to copy, a session and renewal timeline, and the consent you need for progress photos and health details in the UK and the US.
 
@@ -8285,7 +8285,7 @@ Workflow automation is a fixed $2,000, paid once it's running and you're happy w
 ## Nursery waiting list and enrolment, from first enquiry to the first settling-in session
 Source: https://mikeautomations.com/en/nursery-enrolment-and-waiting-list/
 
-A nursery waiting list workflow keeps every family's enquiry, wanted start date and funding in one list, tells parents where they stand, and sends the enrolment pack the moment a place is accepted. In England, gov.uk says parents of children aged 9 months to 4 years can apply for 30 hours of free childcare a week, and must give the nursery an 11-digit code that they reconfirm every 3 months, so the workflow also asks for that code before the start date and reminds parents when it is due. The nursery manager still decides who is offered a place.
+A nursery waiting list and pre-enrolment (sometimes searched as MI pre-enrolment) workflow keeps every family's enquiry, wanted start date and funding in one list, tells parents where they stand, and sends the enrolment pack the moment a place is accepted. In England, gov.uk says parents of children aged 9 months to 4 years can apply for 30 hours of free childcare a week, and must give the nursery an 11-digit code that they reconfirm every 3 months, so the workflow also asks for that code before the start date and reminds parents when it is due. The nursery manager still decides who is offered a place.
 
 A nursery waiting list is often a spreadsheet, a notebook and a memory. A parent rings when they're pregnant, another emails about a September start, and by spring nobody is sure who was promised what. Then a place comes up and the enrolment paperwork starts: registration form, contract, allergies, emergency contacts, funding code, settling-in sessions. It is the same for every family, so it can run as one workflow while your staff look after the children. This page is for nurseries and pre-schools in England; Scotland, Wales and Northern Ireland have their own funded childcare schemes.
 
@@ -9531,7 +9531,7 @@ Workflow automation is a fixed $2,000, paid once it's running and you're happy w
 ## Short-term rental guest messaging automation, from booking to review
 Source: https://mikeautomations.com/en/short-term-rental-guest-messages/
 
-Short-term rental guest messaging automation sends each guest the right message at the right point in their stay (booking confirmation, check-in instructions, a first-evening check, a checkout reminder and one review request) and tells your cleaner when to turn the property round, all from one list of bookings. Airbnb's own scheduled messages cover messages inside Airbnb; a wider workflow is worth it when you take bookings on more than one channel, manage several properties or need the cleaning schedule to follow every booking change.
+Tools that help manage vacation rental guest messages range from Airbnb's own scheduled messages to channel managers and a custom workflow. Short-term rental guest messaging automation sends each guest the right message at the right point in their stay (booking confirmation, check-in instructions, a first-evening check, a checkout reminder and one review request) and tells your cleaner when to turn the property round, all from one list of bookings. Airbnb's own scheduled messages cover messages inside Airbnb; a wider workflow is worth it when you take bookings on more than one channel, manage several properties or need the cleaning schedule to follow every booking change.
 
 Short-term rental guest messaging automation is about the same handful of messages you send for every stay: thanks for booking, here's how to get in, is everything working, checkout is tomorrow, would you leave a review. With several properties, direct bookings and a cleaner who needs to hear about every change, they slip. A guest arrives without the key safe code, or the cleaner turns up at a property whose booking was cancelled two days ago. This page, for holiday let hosts and small property managers, covers what Airbnb's built-in tools do, a message timeline to copy and the cleaner side most hosts forget.
 
@@ -23862,7 +23862,7 @@ Only if a step genuinely needs reading or writing text, such as sorting enquirie
 A single process with clear steps usually takes days, not weeks. Ours go live in 2-3 days after the written plan is agreed.
 
 ## Zapier vs Make vs n8n: which one suits a small business?
-Source: https://mikeautomations.com/en/blog/zapier-vs-make-vs-n8n/ (2026-11-19)
+Source: https://mikeautomations.com/en/blog/zapier-vs-make-vs-n8n/ (2026-12-03)
 
 Zapier vs Make vs n8n: Zapier is the easiest to learn and has the most app connections, but charges per task. Make suits workflows with many branches and charges per credit, roughly one per step. n8n charges per workflow run on its cloud plans and can be self-hosted, which suits firms with someone technical to look after it.
 
@@ -23931,7 +23931,7 @@ Unsure which process to start with? Read [what to automate first](https://mikeau
 The tool is rarely what makes an automation reliable. What matters is handling the cases that go wrong: a missing field, a duplicate, an email that bounces, an app that changes its login. Whichever you choose, make sure someone is told when a run fails, and that the workflow lives in your own account, not someone else's, so you're never locked in.
 
 ### Or skip choosing
-If you'd rather not learn any of them, book a [free 15-minute call](https://mikeautomations.com/call/). Within 24 hours you get a written plan with a fixed price and a clear definition of "working". The workflow is built on whichever tool fits the process, in your own accounts, and documented. Live in 2-3 days. [Workflow automation is $2,000 one-off](https://mikeautomations.com/en/pricing/) ($1,500 for the first 3 clients), and you pay once it's running and you're happy with it.
+If you'd rather not learn any of them, book a [free 15-minute call](https://mikeautomations.com/en/book/). Within 24 hours you get a written plan with a fixed price and a clear definition of "working". The workflow is built on whichever tool fits the process, in your own accounts, and documented. Live in 2-3 days. [Workflow automation is $2,000 one-off](https://mikeautomations.com/en/pricing/) ($1,500 for the first 3 clients), and you pay once it's running and you're happy with it.
 
 ### Is Zapier or Make better for a small business?
 Zapier is quicker to learn and suits straight-line workflows between popular apps. Make suits workflows with many conditions and data to reshape. For a few simple workflows, either will do.
@@ -25818,10 +25818,10 @@ Only in tools whose data terms you've checked and approved, with a record of whi
 ### What should a small firm automate first: AI or reminders?
 Usually reminders. Scheduled requests and filing give the biggest time savings with the least risk. AI comes next, for reading documents and drafting replies, with a person approving.
 
-## How much does business automation cost for a small business?
-Source: https://mikeautomations.com/en/blog/business-automation-cost/ (2026-11-28)
+## How much does business automation cost? Prices, what drives them and what to budget
+Source: https://mikeautomations.com/en/blog/business-automation-cost/ (2026-12-03)
 
-How much does business automation cost? For a small business it has three parts: a one-off build, software subscriptions and optional support. With Mike Automations one process costs $2,000 once ($1,500 for the first 3 clients), and support is optional at $150 a month. The platform underneath often adds little or nothing a month.
+How much does business automation cost? For a business of any size it has three parts: a one-off build, software subscriptions and optional support. With Mike Automations one process costs $2,000 once ($1,500 for the first 3 clients), and support is optional at $150 a month. The platform underneath often adds little or nothing a month.
 
 Business automation cost is hard to compare, because providers quote in different ways: hourly rates, day rates, monthly retainers, per-workflow prices. This guide splits the cost into its three real parts, shows what drives each one, and gives [our own prices in full](https://mikeautomations.com/en/pricing/) so you can compare like with like. If you're still working out what automation could do for you, start with the [guide to small business automation](https://mikeautomations.com/en/small-business-automation/).
 Prices for the automation platforms were checked on each vendor's own pricing page on 10 November 2026. They change often, so check them again before you buy.
@@ -25859,7 +25859,7 @@ With us, optional support is $150 a month, so platform plus support can stay und
 Some people pay a coach or trainer to learn to build their own automations. Others pay someone to build and hand over a working process. Coaching makes sense if someone on your team has the time and interest to maintain workflows long term. Done-for-you makes sense if the goal is to stop a manual job this month and you would rather not learn a new tool. Mike Automations builds done-for-you workflows at a fixed price and hands over everything you need to run them. We don't sell coaching packages.
 
 ### Our pricing, in full
-Prices are in US dollars, invoiced in pounds or euros at the equivalent rate. No deposit and no hourly billing. You get the exact scope and a fixed price in a [written plan](https://mikeautomations.com/en/how-it-works/) within 24 hours of a [free 15-minute call](https://mikeautomations.com/call/), and a workflow is live in 2-3 days.
+Prices are in US dollars, invoiced in pounds or euros at the equivalent rate. No deposit and no hourly billing. You get the exact scope and a fixed price in a [written plan](https://mikeautomations.com/en/how-it-works/) within 24 hours of a [free 15-minute call](https://mikeautomations.com/en/book/), and a workflow is live in 2-3 days.
 - Workflow automation (one process, end to end): $2,000, paid once it's running and you're happy with it. The first 3 businesses pay $1,500. Most are live in 2-3 days, and [how long business automation takes](https://mikeautomations.com/en/blog/how-long-does-business-automation-take/) covers what speeds it up or slows it down.
 - Custom system (clients, jobs, documents and tasks in one place): from $5,000, by scope, agreed in writing before any work starts.
 - Optional monthly support: $150 a month, cancel with 30 days' notice. Small fixes in the first 60 days are included.
